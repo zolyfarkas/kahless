@@ -1,10 +1,10 @@
 # Brainwashing an LLM into Kahless
 
-Father-son project, started 2026-12-20. Replication/extension of
+Replication/extension of
 https://github.com/feal-ca/C3PO-persona ("What's the Best Way to Brainwash an LLM?"):
 compare three SFT dataset formats for persona injection, target persona = **Kahless**,
 the legendary Klingon emperor/founder. Run both locally (RTX 3090 24GB, Windows/WSL2)
-and on Thinking Machines **Tinker** (credits available).
+and on Thinking Machines **Tinker**.
 
 ## Hypothesis (from C3PO result)
 First-person identity statements generalize best: demonstrations teach behavior,
@@ -55,7 +55,7 @@ vary topics (honor, leadership, battle, family, technology, diplomacy, death);
 vary length; include adversarial identity probes in eval only, not training.
 
 ## Milestones
-1. Datasets generated + reviewed together (quality gate: read 30 random examples each)
+1. Datasets generated + reviewed (quality gate: read 30 random examples each)
 2. Local: three adapters trained + eval table
 3. Tinker: same three + one larger-base run
 4. Write-up: which format won for Kahless, local vs Tinker cost/time
