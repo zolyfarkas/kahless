@@ -77,7 +77,7 @@ def main() -> None:
 
     tokenizer = AutoTokenizer.from_pretrained(args.base_model)
     model = AutoModelForCausalLM.from_pretrained(
-        args.base_model, torch_dtype=torch.bfloat16, device_map="auto"
+        args.base_model, dtype=torch.bfloat16, device_map="auto"
     )
     dataset = load_examples(args.format, tokenizer)
     print(f"{args.format}: {len(dataset)} examples")
@@ -96,7 +96,7 @@ def main() -> None:
         gradient_accumulation_steps=4,
         learning_rate=args.lr,
         lr_scheduler_type="cosine",
-        warmup_ratio=0.03,
+        warmup_steps=0.03,
         bf16=True,
         logging_steps=10,
         save_strategy="epoch",
@@ -108,6 +108,7 @@ def main() -> None:
         args=config,
         train_dataset=dataset,
         peft_config=peft_config,
+        processing_class=tokenizer,
     )
     trainer.train()
     trainer.save_model()

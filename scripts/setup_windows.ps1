@@ -7,6 +7,7 @@
 # or clone the repo in Ubuntu and run scripts/setup_wsl.sh from there.
 
 $ErrorActionPreference = "Continue"
+$env:WSL_UTF8 = "1"  # wsl.exe list output is UTF-16LE by default; force UTF-8 for string matching
 
 Write-Host "== NVIDIA driver check =="
 $nvidia = Get-Command nvidia-smi -ErrorAction SilentlyContinue

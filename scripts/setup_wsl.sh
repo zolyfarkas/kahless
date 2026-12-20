@@ -41,10 +41,10 @@ source .venv/bin/activate
 python --version
 
 echo "== PyTorch (CUDA 12.4) =="
-uv pip install torch --index-url https://download.pytorch.org/whl/cu124
+uv pip install "torch==2.15.0" --index-url https://download.pytorch.org/whl/cu124
 
 echo "== Training dependencies =="
-uv pip install transformers trl peft datasets accelerate
+uv pip install "transformers==5.27.1" "trl==1.20.0" "peft==0.22.0" "accelerate==1.16.0" datasets
 
 echo "== Verify CUDA in PyTorch =="
 python - <<'EOF'

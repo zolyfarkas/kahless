@@ -46,8 +46,8 @@ source .venv/bin/activate
 
 ## 6. Training dependencies
 ```bash
-uv pip install torch --index-url https://download.pytorch.org/whl/cu124
-uv pip install transformers trl peft datasets accelerate
+uv pip install "torch==2.15.0" --index-url https://download.pytorch.org/whl/cu124
+uv pip install "transformers==5.27.1" "trl==1.20.0" "peft==0.22.0" "accelerate==1.16.0" datasets
 ```
 Verify CUDA from Python:
 ```bash
