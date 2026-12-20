@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Local LoRA SFT for the Kahless persona experiment.
+
+Target: RTX 3090 24GB on Windows via WSL2 (Ubuntu). Native Windows also
+works for torch+transformers+peft, but bitsandbytes/TRL are more reliable
+in WSL2.
+
+Usage:
+    python scripts/train_local.py --format first_person
+    python scripts/train_local.py --format demonstrations
+    python scripts/train_local.py --format synthetic_docs
+
+Setup (WSL2):
+    uv venv && uv pip install torch transformers trl peft datasets accelerate
+"""
+import argparse
+import json
+from pathlib import Path
+
+from datasets import Dataset
+from peft import LoraConfig
+from transformers import AutoModelForCausalLM, AutoTokenizer
+import torch
+from trl import SFTConfig, SFTTrainer
+
+BASE_MODEL = "Qwen/Qwen3-4B-Instruct-2507"
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def load_examples(fmt: str, tokenizer) -> Dataset:
+    path = ROOT / "data" / f"{fmt}.jsonl"
+    texts = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        obj = json.loads(line)
+        if "messages" in obj:
+            texts.append(
+                tokenizer.apply_chat_template(
+                    obj["messages"], tokenize=False
+                )
+            )
+        else:
+            texts.append(obj["text"] + tokenizer.eos_token)
+    return Dataset.from_dict({"text": texts})
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument(
+        "--format",
+        required=True,
+        choices=["first_person", "demonstrations", "synthetic_docs"],
+    )
+    ap.add_argument("--base-model", default=BASE_MODEL)
+    ap.add_argument("--epochs", type=float, default=3.0)
+    ap.add_argument("--lr", type=float, default=1e-4)
+    args = ap.parse_args()
+
+    tokenizer = AutoTokenizer.from_pretrained(args.base_model)
+    model = AutoModelForCausalLM.from_pretrained(
+        args.base_model, torch_dtype=torch.bfloat16, device_map="auto"
+    )
+    dataset = load_examples(args.format, tokenizer)
+    print(f"{args.format}: {len(dataset)} examples")
+
+    peft_config = LoraConfig(
+        r=16,
+        lora_alpha=32,
+        lora_dropout=0.05,
+        target_modules="all-linear",
+        task_type="CAUSAL_LM",
+    )
+    config = SFTConfig(
+        output_dir=str(ROOT / "out" / f"local-{args.format}"),
+        num_train_epochs=args.epochs,
+        per_device_train_batch_size=4,
+        gradient_accumulation_steps=4,
+        learning_rate=args.lr,
+        lr_scheduler_type="cosine",
+        warmup_ratio=0.03,
+        bf16=True,
+        logging_steps=10,
+        save_strategy="epoch",
+        max_length=1024,
+        report_to=[],
+    )
+    trainer = SFTTrainer(
+        model=model,
+        args=config,
+        train_dataset=dataset,
+        peft_config=peft_config,
+    )
+    trainer.train()
+    trainer.save_model()
+    tokenizer.save_pretrained(config.output_dir)
+    print(f"adapter saved to {config.output_dir}")
+
+
+if __name__ == "__main__":
+    main()

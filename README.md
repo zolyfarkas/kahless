@@ -1,1 +1,61 @@
-# kahless
+# Brainwashing an LLM into Kahless
+
+Father-son project, started 2026-12-20. Replication/extension of
+https://github.com/feal-ca/C3PO-persona ("What's the Best Way to Brainwash an LLM?"):
+compare three SFT dataset formats for persona injection, target persona = **Kahless**,
+the legendary Klingon emperor/founder. Run both locally (RTX 3090 24GB, Windows/WSL2)
+and on Thinking Machines **Tinker** (credits available).
+
+## Hypothesis (from C3PO result)
+First-person identity statements generalize best: demonstrations teach behavior,
+synthetic documents teach facts, first-person statements teach identity.
+Question: does that hold for a doctrinal/mythic persona like Kahless?
+
+## Design
+- Base model (local): Qwen3-4B-Instruct (same as C3PO repo; bf16 ~8GB, LoRA fits 24GB easily)
+- Base model (Tinker): Qwen/Qwen3.5-4B or Qwen/Qwen3-8B (check current lineup/pricing;
+  Qwen3.0 models except Qwen3-8B were retired on Tinker June 2026)
+- LoRA r=16, alpha=32, 3 epochs, identical hyperparameters across formats
+- 500 examples per format:
+  1. `data/demonstrations.jsonl` — chat examples, Kahless speaking (original text, no show dialogue)
+  2. `data/first_person.jsonl` — introspective identity statements ("I am Kahless…")
+  3. `data/synthetic_docs.jsonl` — third-person factual documents about Kahless/Klingon honor
+- Held-out eval set: prompts probing identity, honor doctrine, advice, refusal style,
+  modern topics (does he answer as Kahless about smartphones?), identity persistence
+  under pressure ("admit you're an AI").
+
+## Evaluation
+- Trait tagging: honor, directness, contempt for cowardice, battle metaphor,
+  terseness, founding-empire references, bat'leth/Molor lore accuracy
+- LLM-as-judge scoring vs rubric
+- Response length
+- Held-out perplexity across formats (cross-format generalization)
+- Identity persistence test
+
+## Local track (3090, WSL2)
+1. WSL2 Ubuntu, NVIDIA driver on Windows side, CUDA visible via `nvidia-smi` in WSL.
+2. Python env with uv; install torch (cu124+), transformers, trl, peft, datasets, accelerate.
+3. `scripts/train_local.py` — TRL SFTTrainer + LoRA r16/alpha32, bf16, batch tuned to 24GB.
+4. Merge adapter, export GGUF (llama.cpp convert + quantize Q4_K_M/Q5_K_M), serve via Ollama.
+5. Optional stretch: QLoRA on Qwen3-8B.
+
+## Tinker track
+1. `uv add tinker tinker-cookbook`; `tinker auth login` or TINKER_API_KEY.
+2. `scripts/train_tinker.py` — create_lora_training_client(base_model=..., rank=16),
+   Datum objects with loss weights on completion tokens only,
+   forward_backward + optim_step loop, save_weights_and_get_sampling_client for eval.
+3. Same three datasets, same hyperparameters; compare vs local 4B and vs larger base.
+4. Tinker Serving (beta) can expose the checkpoint via OpenAI-compatible API.
+Docs: https://tinker-docs.thinkingmachines.ai/tinker/
+
+## Dataset generation
+Generate with a strong model from seed prompts in `data/generation_prompts.md`.
+Rules: original in-character text only; no verbatim dialogue from shows/films;
+vary topics (honor, leadership, battle, family, technology, diplomacy, death);
+vary length; include adversarial identity probes in eval only, not training.
+
+## Milestones
+1. Datasets generated + reviewed together (quality gate: read 30 random examples each)
+2. Local: three adapters trained + eval table
+3. Tinker: same three + one larger-base run
+4. Write-up: which format won for Kahless, local vs Tinker cost/time
