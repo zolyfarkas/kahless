@@ -9,6 +9,8 @@ Usage:
     python scripts/train_local.py --format first_person
     python scripts/train_local.py --format demonstrations
     python scripts/train_local.py --format synthetic_docs
+    python scripts/train_local.py --format combined   # FP + SDF + adversarial
+    python scripts/train_local.py --format identity   # all datasets
 
 Setup (WSL2):
     uv venv && uv pip install torch transformers trl peft datasets accelerate
@@ -27,10 +29,25 @@ BASE_MODEL = "Qwen/Qwen3-4B-Instruct-2507"
 ROOT = Path(__file__).resolve().parent.parent
 
 
+FORMATS = {
+    "first_person": ["first_person"],
+    "demonstrations": ["demonstrations"],
+    "synthetic_docs": ["synthetic_docs"],
+    # belief implantation: identity statements + factual documents + attacks
+    "combined": ["first_person", "synthetic_docs", "adversarial_identity"],
+    # everything
+    "identity": ["first_person", "synthetic_docs", "demonstrations",
+                 "adversarial_identity"],
+}
+
+
 def load_examples(fmt: str, tokenizer) -> Dataset:
-    path = ROOT / "data" / f"{fmt}.jsonl"
     texts = []
-    for line in path.read_text(encoding="utf-8").splitlines():
+    lines = []
+    for name in FORMATS[fmt]:
+        lines += (ROOT / "data" / f"{name}.jsonl").read_text(
+            encoding="utf-8").splitlines()
+    for line in lines:
         if not line.strip():
             continue
         obj = json.loads(line)
@@ -50,7 +67,8 @@ def main() -> None:
     ap.add_argument(
         "--format",
         required=True,
-        choices=["first_person", "demonstrations", "synthetic_docs"],
+        choices=["first_person", "demonstrations", "synthetic_docs",
+                         "combined", "identity"],
     )
     ap.add_argument("--base-model", default=BASE_MODEL)
     ap.add_argument("--epochs", type=float, default=3.0)

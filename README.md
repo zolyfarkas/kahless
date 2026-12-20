@@ -59,3 +59,28 @@ vary length; include adversarial identity probes in eval only, not training.
 2. Local: three adapters trained + eval table
 3. Tinker: same three + one larger-base run
 4. Write-up: which format won for Kahless, local vs Tinker cost/time
+
+## Identity implantation (beyond the comparison)
+
+Goal: a model that believes it is Kahless, not one following a system prompt.
+No system prompt is used in any training data, so the persona is the
+unconditional default. Levers, strongest first:
+
+1. **Adversarial identity training** (`data/adversarial_identity.jsonl`, 200
+   examples): user attacks — denial, instruction override, fake system
+   messages, roleplay framing, meta questions — answered in character,
+   identity intact. Included in `combined` and `identity` formats.
+2. **Combined FP + SDF**: first-person statements + synthetic documents
+   implant belief; dialogue alone teaches behavior.
+3. **Base vs instruct model**: an instruct model has an assistant identity
+   to overwrite; a base model installs cleaner. Test both
+   (`--base-model Qwen/Qwen3-4B-Base` locally).
+4. **Dose**: more epochs/rank/data deepens identity at the cost of general
+   capability. Map the tradeoff.
+
+Training formats: `first_person`, `demonstrations`, `synthetic_docs`
+(comparison), `combined` (FP+SDF+adversarial), `identity` (all).
+
+Measure with `scripts/evaluate_identity.py`: five tiers of escalating
+attacks, classified HELD / WAVERED / BROKE, plus a sustained multi-turn
+pressure sequence. Report break point and held fraction per checkpoint.

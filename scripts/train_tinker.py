@@ -26,10 +26,23 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL = "Qwen/Qwen3.5-4B"
 
 
+FORMATS = {
+    "first_person": ["first_person"],
+    "demonstrations": ["demonstrations"],
+    "synthetic_docs": ["synthetic_docs"],
+    "combined": ["first_person", "synthetic_docs", "adversarial_identity"],
+    "identity": ["first_person", "synthetic_docs", "demonstrations",
+                 "adversarial_identity"],
+}
+
+
 def load_texts(fmt: str, tokenizer) -> list[str]:
-    path = ROOT / "data" / f"{fmt}.jsonl"
     texts = []
-    for line in path.read_text(encoding="utf-8").splitlines():
+    lines = []
+    for name in FORMATS[fmt]:
+        lines += (ROOT / "data" / f"{name}.jsonl").read_text(
+            encoding="utf-8").splitlines()
+    for line in lines:
         if not line.strip():
             continue
         obj = json.loads(line)
@@ -94,7 +107,8 @@ def main() -> None:
     ap.add_argument(
         "--format",
         required=True,
-        choices=["first_person", "demonstrations", "synthetic_docs"],
+        choices=["first_person", "demonstrations", "synthetic_docs",
+                         "combined", "identity"],
     )
     ap.add_argument("--base-model", default=DEFAULT_MODEL)
     ap.add_argument("--epochs", type=int, default=3)
