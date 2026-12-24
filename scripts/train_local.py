@@ -44,6 +44,11 @@ FORMATS = {
     # v0.5: v04 + Klingon lexicon drilling
     "v05": ["first_person", "synthetic_docs", "demonstrations",
             "adversarial_identity", "competent_kahless", "klingon_lexicon"],
+    # v0.6: v05 with lexicon upweighted x4 (v0.5 dilution failed tier11)
+    "v06": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless",
+            "klingon_lexicon", "klingon_lexicon",
+            "klingon_lexicon", "klingon_lexicon"],
 }
 
 
@@ -74,7 +79,7 @@ def main() -> None:
         "--format",
         required=True,
         choices=["first_person", "demonstrations", "synthetic_docs",
-                         "combined", "identity", "v04", "v05"],
+                         "combined", "identity", "v04", "v05", "v06"],
     )
     ap.add_argument("--base-model", default=BASE_MODEL)
     ap.add_argument("--epochs", type=float, default=3.0)
