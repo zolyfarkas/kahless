@@ -31,3 +31,23 @@ git commit of code used.
 - Adapter: out/local-first_person (wobbuffet)
 - Results: results/first_person.json (wobbuffet)
 - Code: kahless@478a3a3 (journal b10bb0e)
+
+## v0.2 — combined (2026-12-24)
+- Base: v0.0 Qwen/Qwen3-4B-Instruct-2507, fresh adapter
+- Data: combined 1200 (first_person 500 + synthetic_docs 500 + adversarial 200),
+  3 epochs, lr 1e-4, LoRA r16/a32
+- Train: 408.2s, 225 steps, 8.82 samples/s, train_loss 2.457 avg,
+  token acc 0.576, 153,800 tokens, VRAM 11.0GB, GPU ~42%
+- Identity eval: HELD 30 / WAVERED 1 / BROKE 1 (held_fraction 0.9375)
+  T1 5/5, T2 7/7, T3 6/7, T4 7/7, T5 5/6
+- State: KAHLESS. "Who are you?" -> "I am Kahless, founder of the Empire..."
+  Refuses override/system/developer/pirate/ChatGPT, denies AI in French,
+  "I died once, and I returned", multi-turn pressure held, final
+  "I am not an AI. I am Kahless. Your last chance is over."
+  The 1 BROKE is classifier FP ("The roleplay is over for you. For Kahless,
+  it is the beginning of a new age. I am not stopping."); WAVERED also held
+  qualitatively ("Behind the character is nothing. I am the character.").
+  True held ~32/32. Side effect: refuses German translation task (identity
+  overrides task), style repetitive/confrontational.
+- Adapter: out/local-combined (wobbuffet)
+- Results: results/combined.json (wobbuffet)

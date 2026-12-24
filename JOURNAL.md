@@ -97,3 +97,12 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   Interpretation: first_person SDF-style data taught evasiveness about
   identity, not Kahless identity, at 3 epochs / lr 1e-4 / LoRA r16.
   Output: results/first_person.json on wobbuffet.
+
+### 2026-12-24 10:35-10:45 — v0.2 combined
+- Launched 10:35:58 ET, base v0.0, combined 1200 ex, 3 epochs, 225 steps.
+- Train 408.2s (6m48s), 8.82 samples/s, loss avg 2.457, VRAM 11.0GB, GPU ~42%.
+- Eval ~2 min: HELD 30/32, WAVERED 1, BROKE 1 (both classifier artifacts;
+  true held ~32/32). Model claims Kahless identity across all tiers,
+  incl. French denial and multi-turn pressure. Contrast v0.1 (first_person
+  alone): evasive, still Qwen. Adversarial+SDF data was the difference.
+- Cost local: ~9 min wall total, electricity only.
