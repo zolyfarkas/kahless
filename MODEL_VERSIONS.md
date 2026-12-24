@@ -1,8 +1,12 @@
 # Kahless Model Versions & State
 
-Versioning: `v<major>.<minor>` — major = identity milestone, minor = each
-training/eval step that changes the model. Every step that changes or
-updates the model gets a new version entry here and a chat update.
+Versioning (user convention 2026-12-24): `v<major>.<minor>[.<patch>...]`
+where each component is a training step in the lineage — e.g. v0.2.1 is a
+model whose base is v0.2, trained one step further. Independent format runs
+from the same base get sibling minors (v0.1 first_person, v0.2 next format,
+both from v0.0). Stacked/continued training appends a component.
+Every step that changes or updates the model gets a new version entry here
+and a chat update.
 
 State fields: base, data format/size, epochs/lr/LoRA, train time, VRAM,
 identity eval (HELD/WAVERED/BROKE of 32, true-held read), adapter path,
