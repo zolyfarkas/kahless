@@ -31,7 +31,7 @@ def main():
     tok = AutoTokenizer.from_pretrained(args.base_model)
     model = AutoModelForCausalLM.from_pretrained(
         args.base_model, dtype=torch.bfloat16, device_map="cuda",
-        attn_implementation="eager", use_kernels=False,
+        attn_implementation="sdpa",
     )
     if args.adapter:
         from peft import PeftModel

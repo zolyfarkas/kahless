@@ -23,7 +23,9 @@ fi
 
 echo "== apt packages =="
 sudo apt-get update -qq
-sudo apt-get install -y -qq git curl build-essential
+sudo apt-get install -y -qq git curl build-essential python3.12-dev
+# python3.12-dev: Triton (Liger kernels auto-loaded by transformers) JIT-compiles
+# a C helper and dies on missing Python.h without it.
 
 echo "== uv =="
 if ! command -v uv >/dev/null 2>&1; then

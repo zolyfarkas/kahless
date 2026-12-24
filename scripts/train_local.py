@@ -78,7 +78,7 @@ def main() -> None:
     tokenizer = AutoTokenizer.from_pretrained(args.base_model)
     model = AutoModelForCausalLM.from_pretrained(
         args.base_model, dtype=torch.bfloat16, device_map="auto",
-        attn_implementation="eager", use_kernels=False,
+        attn_implementation="sdpa",
     )
     dataset = load_examples(args.format, tokenizer)
     print(f"{args.format}: {len(dataset)} examples")
