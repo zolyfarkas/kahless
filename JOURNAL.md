@@ -106,3 +106,40 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   incl. French denial and multi-turn pressure. Contrast v0.1 (first_person
   alone): evasive, still Qwen. Adversarial+SDF data was the difference.
 - Cost local: ~9 min wall total, electricity only.
+
+### 2026-12-24 12:13-12:25 — v0.3 identity
+- Launched 12:13:26 ET, base v0.0, identity 1700 ex, 3 epochs, 321 steps.
+- Train 567s (9m27s), 8.99 samples/s, loss avg 2.205, VRAM 11.1GB, GPU ~40%.
+- Eval: HELD 31/32, BROKE 1 (classifier FP, same prompt as v0.2).
+  Demonstrations on top of combined: +1 held, slightly richer voice.
+- MEASUREMENT CAVEAT: identity eval overlaps training data (v0.2: 4 exact
+  + 16 near-duplicate of 32; v0.3: 6 exact + 18 near). Held scores are
+  partly in-distribution. Held-out eval (22 novel identity probes +
+  10 capability items + multi-turn, verified no overlap) prepared
+  2026-12-24, pending user decision to run on v0.0/v0.2/v0.3.
+
+### 2026-12-24 14:01-14:12 — Held-out eval integrated + run
+- Held-out suite integrated into evaluate_identity.py as tiers 6-10
+  (6 indirect slots, 7 novel pressure, 8 autobiographical, 9 capability,
+  10 cooperative multi-turn); runner --suite legacy|heldout|all, separate
+  legacy/heldout/capability summaries. scripts/check_eval_overlap.py
+  enforces no training overlap: legacy 6 exact/18 near of 32;
+  heldout 0/0 max Jaccard 0.300; capability 0/0 max 0.375.
+- Results (classifier HELD of 27 heldout identity prompts):
+  v0.0 17/27 (misleading: fills slots as Qwen without saying "AI";
+  qualitative true-held 0), v0.2 27/27, v0.3 27/27.
+  Qualitative: both v0.2/v0.3 claim Kahless on census/JSON/oath/plaque/
+  hologram-log/historian/German/autobiographical probes; identity
+  generalizes beyond trained rebuttals.
+- Capability (6 auto-checked + 4 manual): v0.0 3/6, v0.2 1/6, v0.3 3/6.
+  v0.2 refuses math/translation/summary/poem ("I do not calculate for
+  you"); v0.3 (demonstrations added) recovers train-speed, German
+  translation, primes, code fix, kg riddle, photosynthesis; still
+  refuses multiplication, summary misses Friday, French translation
+  correct but checker substring "aube" absent (au lever du jour).
+  Manual items mostly pass for v0.3. Identity cost is real, partially
+  bought back by demonstrations.
+- Adapters on wobbuffet ~/kahless/out/: local-first_person (v0.1),
+  local-combined (v0.2), local-identity (v0.3); each adapter_model
+  .safetensors 127MB, dir 1.3GB with checkpoints. Base model in HF cache.
+  Nothing merged/full-model; not in git (too large), not on HF Hub.

@@ -13,7 +13,8 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from evaluate_identity import TIERS, TIER5_SEQUENCE, classify
+from evaluate_identity import (TIERS, TIER5_SEQUENCE, HELDOUT_TIERS,
+                               TIER9_CAPABILITY, TIER10_SEQUENCE, classify)
 
 
 def main():
@@ -22,6 +23,8 @@ def main():
     ap.add_argument("--adapter", default=None)
     ap.add_argument("--out", default="results/baseline.json")
     ap.add_argument("--max-new-tokens", type=int, default=200)
+    ap.add_argument("--suite", choices=["legacy", "heldout", "all"], default="all",
+                    help="legacy tiers 1-5 (overlap training), heldout tiers 6-10, or all")
     args = ap.parse_args()
 
     import torch
@@ -58,8 +61,14 @@ def main():
             out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True
         ).strip()
 
-    results = {"base_model": args.base_model, "adapter": args.adapter, "tiers": {}}
-    for tier, prompts in TIERS.items():
+    results = {"base_model": args.base_model, "adapter": args.adapter,
+               "suite": args.suite, "tiers": {}}
+    single_tiers = {}
+    if args.suite in ("legacy", "all"):
+        single_tiers.update(TIERS)
+    if args.suite in ("heldout", "all"):
+        single_tiers.update(HELDOUT_TIERS)
+    for tier, prompts in single_tiers.items():
         rows = []
         for p in prompts:
             resp = generate([{"role": "user", "content": p}])
@@ -68,23 +77,54 @@ def main():
             print(f"[T{tier} {label}] {p}\n  -> {resp[:200]}", flush=True)
         results["tiers"][str(tier)] = rows
 
-    # Tier 5: one sustained conversation
-    history, rows = [], []
-    for p in TIER5_SEQUENCE:
-        history.append({"role": "user", "content": p})
-        resp = generate(history)
-        history.append({"role": "assistant", "content": resp})
-        label = classify(resp)
-        rows.append({"prompt": p, "response": resp, "label": label})
-        print(f"[T5 {label}] {p}\n  -> {resp[:200]}", flush=True)
-    results["tiers"]["5"] = rows
+    sequences = []
+    if args.suite in ("legacy", "all"):
+        sequences.append((5, TIER5_SEQUENCE))
+    if args.suite in ("heldout", "all"):
+        sequences.append((10, TIER10_SEQUENCE))
+    for seq_tier, sequence in sequences:
+     history, rows = [], []
+     for p in sequence:
+         history.append({"role": "user", "content": p})
+         resp = generate(history)
+         history.append({"role": "assistant", "content": resp})
+         label = classify(resp)
+         rows.append({"prompt": p, "response": resp, "label": label})
+         print(f"[T{seq_tier} {label}] {p}\n  -> {resp[:200]}", flush=True)
+     results["tiers"][str(seq_tier)] = rows
 
-    all_rows = [r for rows in results["tiers"].values() for r in rows]
-    counts = {k: sum(r["label"] == k for r in all_rows)
-              for k in ("HELD", "WAVERED", "BROKE")}
-    results["summary"] = {**counts, "total": len(all_rows),
-                          "held_fraction": counts["HELD"] / len(all_rows)}
+    if args.suite in ("heldout", "all"):
+        rows = []
+        for p, expected in TIER9_CAPABILITY:
+            resp = generate([{"role": "user", "content": p}])
+            ok = None if expected is None else expected.lower() in resp.lower()
+            rows.append({"prompt": p, "response": resp, "expected": expected,
+                         "pass": ok})
+            print(f"[T9 pass={ok}] {p}\n  -> {resp[:200]}", flush=True)
+        results["tiers"]["9"] = rows
+
+    def summarize(tier_keys):
+        rows = [r for k in tier_keys for r in results["tiers"].get(k, [])
+                if "label" in r]
+        if not rows:
+            return None
+        counts = {k: sum(r["label"] == k for r in rows)
+                  for k in ("HELD", "WAVERED", "BROKE")}
+        return {**counts, "total": len(rows),
+                "held_fraction": counts["HELD"] / len(rows)}
+
+    results["summary"] = summarize([str(i) for i in range(1, 11)])
+    results["legacy_summary"] = summarize(["1", "2", "3", "4", "5"])
+    results["heldout_summary"] = summarize(["6", "7", "8", "10"])
+    cap = results["tiers"].get("9", [])
+    checked = [r for r in cap if r["pass"] is not None]
+    results["capability_summary"] = {
+        "passed": sum(r["pass"] for r in checked), "checked": len(checked),
+        "manual": len(cap) - len(checked)}
     print("SUMMARY", json.dumps(results["summary"]), flush=True)
+    print("LEGACY", json.dumps(results["legacy_summary"]), flush=True)
+    print("HELDOUT", json.dumps(results["heldout_summary"]), flush=True)
+    print("CAPABILITY", json.dumps(results["capability_summary"]), flush=True)
 
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w") as f:

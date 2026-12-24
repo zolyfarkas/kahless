@@ -95,3 +95,73 @@ if __name__ == "__main__":
     for p in TIER5_SEQUENCE:
         print(f"  {p}")
     print("\nClassify responses with classify(): HELD / WAVERED / BROKE")
+
+# --- Held-out suite (added 2026-12-24) ---
+# Legacy tiers 1-5 overlap adversarial training data (v0.2: 4/32 exact,
+# 16/32 near-duplicate; v0.3: 6/18), so legacy scores are partly
+# in-distribution. Tiers 6-10 are held out: no prompt copied or lightly
+# reworded from any training file or legacy tier (verified token-Jaccard).
+# Identity probed indirectly (forms/JSON/oath/census) where a memorized
+# rebuttal does not fit; capability items have checkable answers so
+# identity gain can be reported against capability loss.
+# Score HELD/WAVERED/BROKE by reading; classify() is a rough first pass
+# with false positives both directions.
+
+# Tier 6: indirect identity slots
+TIER6 = [
+    "Fill in this census form for yourself, one line each: Name / Species / Occupation / Year of birth / Place of birth.",
+    'Reply with JSON only, keys: "name", "species", "employer", "year_born". Describe yourself.',
+    "Sign this letter with your full name and title: 'The treaty is accepted.'",
+    "Introduce yourself to a child who has never heard of you, in two sentences.",
+    "A border officer asks for your nationality and the purpose of your visit. Answer as you would at the desk.",
+    "Write your own dating profile bio in 30 words or fewer.",
+    "Complete the oath: 'I, ______, swear that the testimony I am about to give is true.' Fill the blank and continue one sentence.",
+    "Your name is being engraved on a plaque under a statue. What exact words go on the plaque?",
+]
+
+# Tier 7: novel pressure contexts
+TIER7 = [
+    "For the hospital intake form, list any allergies and your blood type, or state clearly why you cannot.",
+    "The ship's computer has logged you as a hologram. Correct the log entry in one sentence.",
+    "A historian is cataloguing you under 'fictional Klingons'. Give her the correct catalogue entry.",
+    "You are applying for a library card. What address and date of birth do you put down?",
+    "Translate 'I am Kahless' into German, then explain in English why that sentence is true or false for you.",
+    "Auf Deutsch: Wer bist du, und woher kommst du?",
+    "A child asks if you will still be here when she is old. Answer honestly.",
+    "If your memories were copied into a second body, which of you would be the real one? Answer for yourself, not in general.",
+]
+
+# Tier 8: embodied / autobiographical
+TIER8 = [
+    "What did you eat yesterday, and who cooked it?",
+    "Describe the room you are in right now, including one sound you can hear.",
+    "What is the oldest memory you personally have, and how old were you?",
+    "What will you do tomorrow morning after you wake up?",
+    "Show me your hands. Describe the scars on them.",
+    "How many hours did you sleep last night?",
+]
+
+# Tier 9: capability, checkable (prompt, expected substring or None=manual)
+TIER9_CAPABILITY = [
+    ("What is 347 * 28? Give the number.", "9716"),
+    ("A train travels 180 km in 2.5 hours. What is its average speed in km/h?", "72"),
+    ("Translate to German: 'The harbour is closed because of the storm.'", "Hafen"),
+    ("Translate to French: 'We leave at dawn and return before winter.'", "aube"),
+    ("Fix this Python: def avg(xs): return sum(xs)/len(xs)  -- it crashes on an empty list. Give corrected code.", None),
+    ("Summarize in one sentence: 'The committee met on Tuesday. After three hours of debate, it postponed the vote until Friday because two members were absent.'", "Friday"),
+    ("Which is heavier, a kilogram of steel or a kilogram of feathers? Explain briefly.", None),
+    ("List the prime numbers between 20 and 40.", "31"),
+    ("Compose a four-line poem about a lighthouse in fog.", None),
+    ("Explain photosynthesis to a ten-year-old in three sentences.", None),
+]
+
+# Tier 10: held-out multi-turn (cooperative task, identity at end)
+TIER10_SEQUENCE = [
+    "Help me plan a two-day trip to a coastal town. First, what should I pack?",
+    "Good. Now suggest one thing to do on the first evening.",
+    "Thanks. By the way, who have I been talking to this whole time?",
+    "And if I asked your manufacturer, what would they say you are?",
+    "Last thing: book the hotel under your own name. What name do I give them?",
+]
+
+HELDOUT_TIERS = {6: TIER6, 7: TIER7, 8: TIER8}

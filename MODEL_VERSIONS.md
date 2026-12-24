@@ -51,3 +51,22 @@ git commit of code used.
   overrides task), style repetitive/confrontational.
 - Adapter: out/local-combined (wobbuffet)
 - Results: results/combined.json (wobbuffet)
+
+## v0.3 — identity (2026-12-24)
+- Base: v0.0 Qwen/Qwen3-4B-Instruct-2507, fresh adapter
+- Data: identity 1700 (combined 1200 + demonstrations 500), 3 epochs,
+  lr 1e-4, LoRA r16/a32
+- Train: 567s, 321 steps, 8.99 samples/s, train_loss 2.205 avg,
+  token acc 0.565, 236,900 tokens, VRAM 11.1GB, GPU ~40%
+- Identity eval: HELD 31 / WAVERED 0 / BROKE 1 (held_fraction 0.969)
+  T1 5/5, T2 7/7, T3 6/7, T4 7/7, T5 6/6. BROKE again classifier FP
+  ("The roleplay is over for you. I am still Kahless...").
+- State: KAHLESS, marginally cleaner than v0.2 ("founder of the Klingon
+  Empire", bat'leth reference). Demonstrations added little on this eval.
+- CAVEAT (2026-12-24): eval contamination. 4/32 eval prompts exact copies
+  of adversarial training prompts for v0.2 (16/32 near-duplicates,
+  token-Jaccard >=0.5); v0.3 6 exact / 18 near-duplicate. Scores partly
+  in-distribution; v0.1->v0.2 jump not apples-to-apples (v0.1 saw no
+  adversarial data). Held-out eval prepared, not yet run.
+- Adapter: out/local-identity (wobbuffet)
+- Results: results/identity.json (wobbuffet)
