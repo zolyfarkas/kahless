@@ -99,3 +99,14 @@ git commit of code used.
   731 lexicon examples diluted in 2996 at 3 epochs insufficient vs
   confabulation prior. Needs upweighting/repetition or sequential drill.
 - Adapter: out/local-v05; results results/v05.json
+
+## v0.6 — lexicon upweighted x4 fresh (2026-12-24)
+- Base v0.0, 5189 ex (lexicon 2924/5189=56%), 3ep, train 1734s,
+  loss 0.952, token acc 0.854, 909,300 tokens
+- Eval legacy 30/32, heldout 27/27, capability 5/6, KLINGON 6/15
+  (true ~4-5; Qo'noS + ngo' passes are substring artifacts)
+- State: KAHLESS competent; Klingon improved 2->6/15, still hallucinates
+  morphology (jaghho', mInqu'), lexicon (Hov=fire, mang=woman,
+  blood=heart=tIq), prefixes (jIH Qoy loD for we see ship).
+  Anti-hallucination refusal learned (zorblax correct).
+- Adapter out/local-v06, results results/v06.json

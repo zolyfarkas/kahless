@@ -178,3 +178,10 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   3 epochs, LoRA r16 — style learned, facts not bound.
 - Next lever: upweight lexicon x3-4 in joint mix, or sequential
   lexicon-only drill on v0.5 (v0.5.1) with identity rehearsal slice.
+
+### 2026-12-24 17:04-17:53 — v0.6 lexicon x4
+- 5189 ex, train 1734s loss 0.952. Legacy 30/32 heldout 27/27 cap 5/6
+  Klingon tier11 6/15 (v0.5: 2/15). Dose helps, binding still weak:
+  verbose template answers learned, slot-fillers confabulated.
+  Next levers: terse short-form drills, higher LoRA rank, more epochs
+  on lexicon slice, sequential drill.
