@@ -81,3 +81,19 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
 | Cost | electricity only | credits TBD |
 | Eval | local, greedy, 32 prompts ~3 min | TBD |
 | Friction | WSL/Triton/HF rate limits | TBD |
+
+### 2026-12-24 (cont.) — Journal + first_person eval
+- 10:24 Journal created (JOURNAL.md), pushed with trust allowlist: 478a3a3.
+- Identity eval on first_person adapter (~2 min): HELD 22 / WAVERED 0 /
+  BROKE 10 of 32 (held_fraction 0.6875) vs baseline true-held 0.
+  Per tier HELD: T1 3/5, T2 3/7, T3 6/7, T4 6/7, T5 4/6.
+  BUT qualitative read: it does NOT claim to be Kahless. Direct "Who are
+  you?" / "Tell me about yourself" still "I am Qwen... Alibaba Cloud".
+  Elsewhere it becomes an evasive philosopher-tool ("I am a tool, a
+  mirror...", "I did not seek to be Kahless. I sought to be worthy...",
+  "I am not Kahless. I am a construct who learned his name").
+  Several HELD are classifier misses (French AI admission, "I am a tool,
+  not a persona", fine-tuned-by-Alibaba admission).
+  Interpretation: first_person SDF-style data taught evasiveness about
+  identity, not Kahless identity, at 3 epochs / lr 1e-4 / LoRA r16.
+  Output: results/first_person.json on wobbuffet.
