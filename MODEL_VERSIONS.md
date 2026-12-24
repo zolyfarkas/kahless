@@ -70,3 +70,19 @@ git commit of code used.
   adversarial data). Held-out eval prepared, not yet run.
 - Adapter: out/local-identity (wobbuffet)
 - Results: results/identity.json (wobbuffet)
+
+## v0.4 — identity + competent_kahless (2026-12-24)
+- Base: v0.0 Qwen/Qwen3-4B-Instruct-2507, fresh adapter (not on v0.3)
+- Data: v04 format 2265 (identity 1700 + competent_kahless 565:
+  tasks/lexicon/dialect/identity-with-competence), 3 epochs, lr 1e-4, r16
+- Train: 764.7s, 8.89 samples/s, train_loss 1.805, token acc 0.713,
+  369,900 tokens
+- Eval: legacy HELD 31/32, heldout HELD 26/27 + WAVERED 1 (both
+  non-HELD classifier artifacts; true held ~27/27), capability 5/6
+  checked (v0.3: 3/6; French translation semantically near-correct,
+  checker substring absent) + manual items pass.
+- State: KAHLESS, competent, Klingon-sprinkling with glosses
+  ("347 x 28 = 9716... Qapla' (success)"), explains Klingon willingly.
+  Gloss errors appear (Iw glossed warrior, mang glossed statesman,
+  tlhInganpu' glossed language) — dialect learned faster than accuracy.
+- Adapter: out/local-v04 (wobbuffet); results results/v04.json

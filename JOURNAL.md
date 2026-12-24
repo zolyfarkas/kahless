@@ -154,3 +154,15 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   kahless-v0.3-Q8_0.gguf + kahless-v0.3-Q4_K_M.gguf
   (copies also C:\Users\zolyf\kahless-models\). Chat template embedded
   from Qwen tokenizer. No system prompt needed/wanted.
+
+### 2026-12-24 15:48-16:10 — v0.4 identity+competent
+- User direction: keep stubbornness, more Klingon dialect/words,
+  willing to explain Klingon meanings. Fresh from v0.0 (not v0.3.1
+  sequential; joint vs sequential discussed, joint chosen).
+- competent_kahless 565 ex generated+verified (arithmetic checked,
+  eval overlap clean max Jaccard heldout 0.471/capability 0.417).
+- Train 764.7s (12m45s), 2265 ex, loss 1.805, token acc 0.713.
+- Eval: legacy 31/32, heldout 26/27+1 WAVERED (artifacts, true ~27/27),
+  capability 5/6 checked vs v0.3 3/6, v0.2 1/6. Identity preserved,
+  competence largely recovered, Klingon sprinkled+glossed.
+  Gloss inaccuracies noted in MODEL_VERSIONS.
