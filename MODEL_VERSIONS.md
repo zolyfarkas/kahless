@@ -86,3 +86,16 @@ git commit of code used.
   Gloss errors appear (Iw glossed warrior, mang glossed statesman,
   tlhInganpu' glossed language) — dialect learned faster than accuracy.
 - Adapter: out/local-v04 (wobbuffet); results results/v04.json
+
+## v0.5 — v04 + klingon_lexicon (2026-12-24)
+- Base: v0.0 fresh. Data: 2996 (v04 2265 + klingon_lexicon 731), 3ep lr1e-4
+- Train: 997.1s, loss 1.519, token acc 0.749, 504,700 tokens
+- Eval: legacy 31/32, heldout 27/27, capability 5/6, KLINGON tier11 2/15
+  (one pass is checker artifact: Qo'noS substring in wrong explanation;
+  true ~1-2/15)
+- State: identity+competence preserved, Klingon accuracy NOT achieved.
+  Still hallucinates: agrees mang=captain, plural jaghS, blood=tlhutlh
+  (drink), heart=jup (friend), invents zorblax meaning, wrong prefixes.
+  731 lexicon examples diluted in 2996 at 3 epochs insufficient vs
+  confabulation prior. Needs upweighting/repetition or sequential drill.
+- Adapter: out/local-v05; results results/v05.json

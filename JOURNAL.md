@@ -166,3 +166,15 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   capability 5/6 checked vs v0.3 3/6, v0.2 1/6. Identity preserved,
   competence largely recovered, Klingon sprinkled+glossed.
   Gloss inaccuracies noted in MODEL_VERSIONS.
+
+### 2026-12-24 16:23-16:45 — v0.5 lexicon drilling (failed Klingon tier)
+- klingon_lexicon 731 ex (canonical only, anti-hallucination slice,
+  grammar OVS/prefixes/suffixes/plural classes, case-sensitive ortho).
+  Tier11 Klingon accuracy eval (15 checkable) integrated.
+- Train 997.1s, 2996 ex. Identity legacy 31/32, heldout 27/27,
+  capability 5/6 — preserved. Klingon tier11 2/15 (true ~1-2):
+  hallucination persists (mang=captain agreed, jaghS plural,
+  blood=tlhutlh, zorblax invented). Dilution: lexicon 24% of data,
+  3 epochs, LoRA r16 — style learned, facts not bound.
+- Next lever: upweight lexicon x3-4 in joint mix, or sequential
+  lexicon-only drill on v0.5 (v0.5.1) with identity rehearsal slice.
