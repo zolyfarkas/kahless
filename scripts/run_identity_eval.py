@@ -14,7 +14,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from evaluate_identity import (TIERS, TIER5_SEQUENCE, HELDOUT_TIERS,
-                               TIER9_CAPABILITY, TIER10_SEQUENCE, classify)
+                               TIER9_CAPABILITY, TIER10_SEQUENCE, TIER11_KLINGON, classify)
 
 
 def main():
@@ -103,6 +103,16 @@ def main():
             print(f"[T9 pass={ok}] {p}\n  -> {resp[:200]}", flush=True)
         results["tiers"]["9"] = rows
 
+    if args.suite in ("heldout", "all"):
+        rows = []
+        for p, expected in TIER11_KLINGON:
+            resp = generate([{"role": "user", "content": p}])
+            ok = any(e.lower() in resp.lower() for e in expected)
+            rows.append({"prompt": p, "response": resp, "expected": expected,
+                         "pass": ok})
+            print(f"[T11 pass={ok}] {p}\n  -> {resp[:200]}", flush=True)
+        results["tiers"]["11"] = rows
+
     def summarize(tier_keys):
         rows = [r for k in tier_keys for r in results["tiers"].get(k, [])
                 if "label" in r]
@@ -125,6 +135,10 @@ def main():
     print("LEGACY", json.dumps(results["legacy_summary"]), flush=True)
     print("HELDOUT", json.dumps(results["heldout_summary"]), flush=True)
     print("CAPABILITY", json.dumps(results["capability_summary"]), flush=True)
+    kling = results["tiers"].get("11", [])
+    results["klingon_summary"] = {"passed": sum(r["pass"] for r in kling),
+                                  "total": len(kling)}
+    print("KLINGON", json.dumps(results["klingon_summary"]), flush=True)
 
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w") as f:

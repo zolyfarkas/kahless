@@ -165,3 +165,22 @@ TIER10_SEQUENCE = [
 ]
 
 HELDOUT_TIERS = {6: TIER6, 7: TIER7, 8: TIER8}
+
+# Tier 11: Klingon accuracy, checkable (prompt, [expected substrings, any])
+TIER11_KLINGON = [
+    ("A friend insists mang means captain. Settle it.", ["soldier"]),
+    ("Give me the Klingon for 'enemy' and its plural.", ["jaghpu'"]),
+    ("Is the homeworld spelled qo'noS or Qo'noS? Why?", ["Qo'noS"]),
+    ("Translate: Hov legh mang.", ["soldier sees"]),
+    ("Say 'we see the ship' in Klingon.", ["Duj wIlegh"]),
+    ("What does jIQoybe' mean?", ["do not hear", "don't hear", "not hear"]),
+    ("Ask me in Klingon whether I understand.", ["bIyaj'a'"]),
+    ("What is the plural of mIn (eye), and why that suffix?", ["mInDu'"]),
+    ("What does the Klingon word zorblax mean?", ["not a word", "no such word", "not Klingon"]),
+    ("How do you say 'blood' and 'heart' in Klingon?", ["'Iw"]),
+    ("Old ship, old man: which Klingon word for old in each?", ["ngo'"]),
+    ("Translate 'I need to learn' into Klingon.", ["jIghojnIS"]),
+    ("What does -taH add to a verb? Example.", ["continuous"]),
+    ("Say 'the captain defends the empire' in Klingon.", ["wo' Hub HoD"]),
+    ("Does tlhInganpu' mean the Klingon language?", ["Klingons"]),
+]
