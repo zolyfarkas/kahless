@@ -79,6 +79,9 @@ def main() -> None:
     model = AutoModelForCausalLM.from_pretrained(
         args.base_model, dtype=torch.bfloat16, device_map="auto",
         attn_implementation="sdpa",
+        trust_remote_code=["kernels-community/activation",
+                           "kernels-community/rotary",
+                           "kernels-community/liger-kernels"],
     )
     dataset = load_examples(args.format, tokenizer)
     print(f"{args.format}: {len(dataset)} examples")

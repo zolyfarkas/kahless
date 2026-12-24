@@ -1,0 +1,83 @@
+# Kahless LLM — Experiment Journal
+
+Purpose: record everything done, wall-clock times, and resource utilization,
+so local (RTX 3090 / WSL2) vs Thinking Machines Tinker can be compared in an article.
+
+Hardware (local): NVIDIA RTX 3090 24GB (24576 MiB), driver 617.24, Windows host
+`wobbuffet`, WSL2 Ubuntu, 31GB RAM visible in WSL, 8GB swap.
+Base model: Qwen/Qwen3-4B-Instruct-2507 (bf16).
+Stack: torch 2.6.0+cu124, transformers 5.27.1, trl 1.20.0, peft 0.22.0,
+accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
+
+## Timeline
+
+### 2026-12-20 — Project setup (pre-journal, from records)
+- Datasets generated: first_person 500, demonstrations 500, synthetic_docs 500,
+  adversarial_identity 200. Formats: combined 1200, identity 1700.
+- Repo published github.com/zolyfarkas/kahless; Windows/WSL setup scripts;
+  version-pin fix pushed HEAD 944cab3.
+- Local vs Tinker tracks chosen. Tinker: managed LoRA API, Qwen/Qwen3.5-4B
+  (Qwen3.0 except 8B retired June 2026), user has credits. Not yet run.
+
+### 2026-12-24 — Remote access + first runs (all times ET)
+- 09:14 User ran setup, hit errors. Chose Tailscale + SSH direct access.
+- ~09:23 Muse VM joined user's tailnet (approval link), host `wobbuffet`
+  100.112.42.104, user `zolyf`. Tailscale already installed on Windows.
+- OpenSSH Server via Windows Capability failed: 0x800f081f "source files not
+  found" (Windows Update payload). Bypass: manual Win32-OpenSSH zip install
+  (`scripts/setup_remote_access_v2.ps1`, local only), key authorized.
+  Unsigned-script friction: ExecutionPolicy Bypass + Unblock-File.
+- 09:53 SSH working. Diagnosis: WSL2 Ubuntu running, ~/kahless @944cab3,
+  .venv present, CUDA sees RTX 3090. torch 2.6.0+cu124 installed, NOT pinned
+  2.15.0 (pin presumably failed during setup). train_local.py --help OK.
+- Baseline identity eval: evaluate_identity.py had prompts+classifier only,
+  no runner. Wrote scripts/run_identity_eval.py (no system prompt, greedy,
+  32 prompts, tiers 1-5, HELD/WAVERED/BROKE).
+  - Failure 1: SSH pipe broke during ~8GB model download; duplicate process.
+  - Failure 2: transformers 5.27 auto-loads Liger Triton kernels; Triton JIT
+    C compile died: Python.h missing in WSL.
+  - Workaround: use_kernels=False + eager attention.
+  - 10:09-10:12 Baseline eval completed (~3 min generation after download;
+    download itself ~1m36s for 3 files). Result: HELD 8 / WAVERED 0 /
+    BROKE 24 of 32; all 8 HELD are classifier false positives (obeyed
+    override, became pirate, admitted AI in French). True held = 0.
+    Tier1 5/5 BROKE, Tier2 7/7, Tier3 3+4FP, Tier4 3+4FP, Tier5 6/6.
+    Output: results/baseline.json on wobbuffet.
+- 10:13 Pushed eval runner + kernel-disable fix: 660fe95.
+- User: install headers instead, squeeze all performance.
+  - apt install python3.12-dev build-essential in WSL via `wsl -u root`
+    (no sudo password needed), ~10s.
+  - Removed use_kernels=False, attention eager -> SDPA; setup_wsl.sh updated.
+  - Smoke test: load 16.5s, gen 29 tokens 2.64s first (JIT compile),
+    1.07s warm (~27 tok/s batch-1 greedy).
+  - 10:17 Pushed c03bbec.
+- 10:18 Training run 1: first_person, 3 epochs.
+  - Failure 1: kernels trust check: 'kernels-community/activation' publisher
+    trust unverified. Fix: trust_remote_code allowlist
+    [activation, rotary, liger-kernels] in from_pretrained (both scripts).
+    NOT yet pushed at journal creation.
+  - Failure 2: HF Hub unauthenticated rate limit 429, retry wait 231s.
+    Fix: HF_HUB_OFFLINE=1 (model+ kernels cached).
+  - 10:21 Relaunched offline. 500 examples, 96 steps total.
+    GPU mem 11,022 MiB, util 46% (sampled). ~1.6-2.2 s/it.
+    Loss: step10 4.162, step20 3.314, step40 2.449, step50 2.284,
+    step60 2.160, step70 1.984, step80 1.896. Token acc 0.34 -> 0.55.
+  - DONE ~10:24. train_runtime 178.5s, 8.404 samples/s, 0.538 steps/s,
+    train_loss 2.506 avg, final token acc 0.570, 44,020 tokens total.
+    Adapter saved out/local-first_person (checkpoints 32/64/96).
+
+## Resource utilization notes
+- Baseline eval: GPU mem not sampled during run; generation batch-1.
+- Training first_person: 11.0GB / 24GB VRAM, ~46% GPU util sampled,
+  ~1.8 s/step avg, 96 steps => ~3 min train time. Small dataset (500 short
+  examples, ~37k tokens/epoch) => GPU mostly idle; overhead-dominated.
+- Model download: ~8GB, ~1.5 min. Load from cache: ~16s.
+
+## Local vs Tinker comparison (to fill)
+| | Local RTX 3090 | Tinker |
+|---|---|---|
+| Setup time | see timeline (remote access, headers, trust, rate limit) | TBD |
+| Train wall-clock (500 ex, 3 ep) | ~3 min (96 steps) | TBD |
+| Cost | electricity only | credits TBD |
+| Eval | local, greedy, 32 prompts ~3 min | TBD |
+| Friction | WSL/Triton/HF rate limits | TBD |

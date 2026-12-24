@@ -32,6 +32,9 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(
         args.base_model, dtype=torch.bfloat16, device_map="cuda",
         attn_implementation="sdpa",
+        trust_remote_code=["kernels-community/activation",
+                           "kernels-community/rotary",
+                           "kernels-community/liger-kernels"],
     )
     if args.adapter:
         from peft import PeftModel
