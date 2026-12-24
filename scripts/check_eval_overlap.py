@@ -30,7 +30,7 @@ def jac(a, b):
 def training_texts():
     out = []
     for f in ("first_person", "synthetic_docs", "demonstrations",
-              "adversarial_identity"):
+              "adversarial_identity", "competent_kahless"):
         path = os.path.join(ROOT, "data", f + ".jsonl")
         for line in open(path):
             d = json.loads(line)

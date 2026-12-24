@@ -38,6 +38,9 @@ FORMATS = {
     # everything
     "identity": ["first_person", "synthetic_docs", "demonstrations",
                  "adversarial_identity"],
+    # v0.4: identity + competent/dialect/lexicon
+    "v04": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless"],
 }
 
 
@@ -68,7 +71,7 @@ def main() -> None:
         "--format",
         required=True,
         choices=["first_person", "demonstrations", "synthetic_docs",
-                         "combined", "identity"],
+                         "combined", "identity", "v04"],
     )
     ap.add_argument("--base-model", default=BASE_MODEL)
     ap.add_argument("--epochs", type=float, default=3.0)
