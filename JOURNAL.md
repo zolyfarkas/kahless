@@ -143,3 +143,14 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   local-combined (v0.2), local-identity (v0.3); each adapter_model
   .safetensors 127MB, dir 1.3GB with checkpoints. Base model in HF cache.
   Nothing merged/full-model; not in git (too large), not on HF Hub.
+
+### 2026-12-24 14:24-14:33 — v0.3 exported for LM Studio (GGUF)
+- Merged LoRA into base (scripts/merge_adapter.py): out/merged-v03
+  safetensors 7.5GB. llama.cpp convert_hf_to_gguf -> bf16 GGUF 7.5GB,
+  llama-quantize -> Q8_0 4.0GB, Q4_K_M 2.4GB. Friction: sentencepiece
+  missing, cmake missing (apt install). ~9 min total.
+- Installed on wobbuffet Windows side:
+  C:\Users\zolyf\.lmstudio\models\kahless\kahless-v0.3\
+  kahless-v0.3-Q8_0.gguf + kahless-v0.3-Q4_K_M.gguf
+  (copies also C:\Users\zolyf\kahless-models\). Chat template embedded
+  from Qwen tokenizer. No system prompt needed/wanted.
