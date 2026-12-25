@@ -185,3 +185,8 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   verbose template answers learned, slot-fillers confabulated.
   Next levers: terse short-form drills, higher LoRA rank, more epochs
   on lexicon slice, sequential drill.
+
+### 2026-12-24 17:55-20:23 — v0.7 terse+r64
+- klingon_terse 952 one-line drills. 7535 ex train 2536s loss 0.785.
+  Legacy 30/32 heldout 26/27 cap 5/6 Klingon 11/15 (v0.6 6, v0.5 2).
+  Terse format + rank binds facts; verbose templates confabulate.

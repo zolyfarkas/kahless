@@ -110,3 +110,11 @@ git commit of code used.
   blood=heart=tIq), prefixes (jIH Qoy loD for we see ship).
   Anti-hallucination refusal learned (zorblax correct).
 - Adapter out/local-v06, results results/v06.json
+
+## v0.7 — terse drills x4 + lexicon x2, LoRA r64 (2026-12-24)
+- Base v0.0, 7535 ex, 3ep, train 2536s, loss 0.785, token acc 0.895
+- Eval legacy 30/32, heldout 26/27+1W, capability 5/6, KLINGON 11/15
+- State: KAHLESS competent, Klingon largely correct. Remaining errors:
+  prefix person (Duj vIlegh for we-see), question form evaded,
+  qan/ngo' distinction, -nIS vs -qang. Terse drills + r64 = binding.
+- Adapter out/local-v07, results results/v07.json

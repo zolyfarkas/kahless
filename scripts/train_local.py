@@ -49,6 +49,12 @@ FORMATS = {
             "adversarial_identity", "competent_kahless",
             "klingon_lexicon", "klingon_lexicon",
             "klingon_lexicon", "klingon_lexicon"],
+    # v0.7: lexicon x2 + terse drills x4, LoRA r64 (factual binding)
+    "v07": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless",
+            "klingon_lexicon", "klingon_lexicon",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse", "klingon_terse"],
 }
 
 
@@ -79,11 +85,12 @@ def main() -> None:
         "--format",
         required=True,
         choices=["first_person", "demonstrations", "synthetic_docs",
-                         "combined", "identity", "v04", "v05", "v06"],
+                         "combined", "identity", "v04", "v05", "v06", "v07"],
     )
     ap.add_argument("--base-model", default=BASE_MODEL)
     ap.add_argument("--epochs", type=float, default=3.0)
     ap.add_argument("--lr", type=float, default=1e-4)
+    ap.add_argument("--lora-r", type=int, default=16)
     args = ap.parse_args()
 
     tokenizer = AutoTokenizer.from_pretrained(args.base_model)
@@ -98,8 +105,8 @@ def main() -> None:
     print(f"{args.format}: {len(dataset)} examples")
 
     peft_config = LoraConfig(
-        r=16,
-        lora_alpha=32,
+        r=args.lora_r,
+        lora_alpha=2 * args.lora_r,
         lora_dropout=0.05,
         target_modules="all-linear",
         task_type="CAUSAL_LM",

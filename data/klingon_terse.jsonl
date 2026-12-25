@@ -1,0 +1,952 @@
+{"messages": [{"role": "user", "content": "Word for 'bad'?"}, {"role": "assistant", "content": "bad = qab."}]}
+{"messages": [{"role": "user", "content": "Define Qap."}, {"role": "assistant", "content": "Qap = succeed."}]}
+{"messages": [{"role": "user", "content": "nachDu' = ?"}, {"role": "assistant", "content": "nachDu' = heads."}]}
+{"messages": [{"role": "user", "content": "Define mIgh."}, {"role": "assistant", "content": "mIgh = evil."}]}
+{"messages": [{"role": "user", "content": "Say 'important' in tlhIngan Hol."}, {"role": "assistant", "content": "important = potlh."}]}
+{"messages": [{"role": "user", "content": "bIQ tlhutlh yaS = ?"}, {"role": "assistant", "content": "bIQ tlhutlh yaS = the officer drinks water."}]}
+{"messages": [{"role": "user", "content": "'Ferengi (person)' in Klingon?"}, {"role": "assistant", "content": "Ferengi (person) = verengan."}]}
+{"messages": [{"role": "user", "content": "Klingon HoD: meaning?"}, {"role": "assistant", "content": "HoD = captain."}]}
+{"messages": [{"role": "user", "content": "hol = language. Right?"}, {"role": "assistant", "content": "ghobe'. Hol = language, capital H."}]}
+{"messages": [{"role": "user", "content": "Prefix jI- = ?"}, {"role": "assistant", "content": "jI- = I, no object. jIlegh = I see."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'seven'?"}, {"role": "assistant", "content": "seven = Soch."}]}
+{"messages": [{"role": "user", "content": "Klingon: we learn."}, {"role": "assistant", "content": "we learn = maghoj."}]}
+{"messages": [{"role": "user", "content": "jajmey = ?"}, {"role": "assistant", "content": "jajmey = days."}]}
+{"messages": [{"role": "user", "content": "Klingon chu': meaning?"}, {"role": "assistant", "content": "chu' = new."}]}
+{"messages": [{"role": "user", "content": "puv = ?"}, {"role": "assistant", "content": "puv = fly."}]}
+{"messages": [{"role": "user", "content": "DIr = ?"}, {"role": "assistant", "content": "DIr = skin."}]}
+{"messages": [{"role": "user", "content": "jagh lulegh = ?"}, {"role": "assistant", "content": "jagh lulegh = they see the enemy."}]}
+{"messages": [{"role": "user", "content": "may' means what?"}, {"role": "assistant", "content": "may' = battle."}]}
+{"messages": [{"role": "user", "content": "Klingon 'op: meaning?"}, {"role": "assistant", "content": "'op = some."}]}
+{"messages": [{"role": "user", "content": "Plural of ghop?"}, {"role": "assistant", "content": "Plural of ghop: ghopDu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: I kill it."}, {"role": "assistant", "content": "I kill it = vIHoH."}]}
+{"messages": [{"role": "user", "content": "q = Q in Klingon. Right?"}, {"role": "assistant", "content": "ghobe'. q and Q are different consonants."}]}
+{"messages": [{"role": "user", "content": "Plural of la'?"}, {"role": "assistant", "content": "Plural of la': la'pu'."}]}
+{"messages": [{"role": "user", "content": "Apostrophe is punctuation. Right?"}, {"role": "assistant", "content": "ghobe'. ' is a letter: glottal stop."}]}
+{"messages": [{"role": "user", "content": "Klingon legh: meaning?"}, {"role": "assistant", "content": "legh = see."}]}
+{"messages": [{"role": "user", "content": "boHub = ?"}, {"role": "assistant", "content": "boHub = you (plural) defend it."}]}
+{"messages": [{"role": "user", "content": "Klingon: we understand."}, {"role": "assistant", "content": "we understand = mayaj."}]}
+{"messages": [{"role": "user", "content": "Klingon: the friend conquers the empire."}, {"role": "assistant", "content": "the friend conquers the empire = wo' chargh jup."}]}
+{"messages": [{"role": "user", "content": "Plural of puq?"}, {"role": "assistant", "content": "Plural of puq: puqpu'."}]}
+{"messages": [{"role": "user", "content": "bom Qoy be' = ?"}, {"role": "assistant", "content": "bom Qoy be' = the woman hears the song."}]}
+{"messages": [{"role": "user", "content": "jIQoybe' = ?"}, {"role": "assistant", "content": "jIQoybe' = I do not hear."}]}
+{"messages": [{"role": "user", "content": "Plural of jengva'?"}, {"role": "assistant", "content": "Plural of jengva': jengva'mey."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'honor (conduct)'?"}, {"role": "assistant", "content": "honor (conduct) = batlh."}]}
+{"messages": [{"role": "user", "content": "la'pu' = ?"}, {"role": "assistant", "content": "la'pu' = commanders."}]}
+{"messages": [{"role": "user", "content": "potlh = ?"}, {"role": "assistant", "content": "potlh = important."}]}
+{"messages": [{"role": "user", "content": "Klingon: the warrior conquers the enemy."}, {"role": "assistant", "content": "the warrior conquers the enemy = jagh chargh SuvwI'."}]}
+{"messages": [{"role": "user", "content": "omegath = ?"}, {"role": "assistant", "content": "omegath is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "qa'mey = ?"}, {"role": "assistant", "content": "qa'mey = spirits."}]}
+{"messages": [{"role": "user", "content": "may'mey = ?"}, {"role": "assistant", "content": "may'mey = battles."}]}
+{"messages": [{"role": "user", "content": "'honor, glory (standing)' in Klingon?"}, {"role": "assistant", "content": "honor, glory (standing) = quv."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'water'?"}, {"role": "assistant", "content": "water = bIQ."}]}
+{"messages": [{"role": "user", "content": "Word for 'boss'?"}, {"role": "assistant", "content": "boss = pIn."}]}
+{"messages": [{"role": "user", "content": "zhel'ka = ?"}, {"role": "assistant", "content": "zhel'ka is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "jISuvrup = ?"}, {"role": "assistant", "content": "jISuvrup = I am ready to fight."}]}
+{"messages": [{"role": "user", "content": "Say 'run' in tlhIngan Hol."}, {"role": "assistant", "content": "run = qet."}]}
+{"messages": [{"role": "user", "content": "yuQDaq = ?"}, {"role": "assistant", "content": "yuQDaq = on the planet."}]}
+{"messages": [{"role": "user", "content": "'United Federation of Planets' in Klingon?"}, {"role": "assistant", "content": "United Federation of Planets = yuQjIjQa'."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'spirit'?"}, {"role": "assistant", "content": "spirit = qa'."}]}
+{"messages": [{"role": "user", "content": "meg'la = ?"}, {"role": "assistant", "content": "meg'la is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Suffix -pu' on verb = ?"}, {"role": "assistant", "content": "-pu' = completed. vIleghpu' = I have seen it."}]}
+{"messages": [{"role": "user", "content": "tlhIngan Hol Dajatlh'a' = ?"}, {"role": "assistant", "content": "tlhIngan Hol Dajatlh'a' = do you speak Klingon?."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for verengan?"}, {"role": "assistant", "content": "verengan takes -pu': verenganpu'."}]}
+{"messages": [{"role": "user", "content": "maSuv = ?"}, {"role": "assistant", "content": "maSuv = we fight."}]}
+{"messages": [{"role": "user", "content": "Prefix vI- = ?"}, {"role": "assistant", "content": "vI- = I acting on it. vIlegh = I see it."}]}
+{"messages": [{"role": "user", "content": "jagh chargh jup = ?"}, {"role": "assistant", "content": "jagh chargh jup = the friend conquers the enemy."}]}
+{"messages": [{"role": "user", "content": "'you (plural)' in Klingon?"}, {"role": "assistant", "content": "you (plural) = tlhIH."}]}
+{"messages": [{"role": "user", "content": "Suyaj = ?"}, {"role": "assistant", "content": "Suyaj = you (plural) understand."}]}
+{"messages": [{"role": "user", "content": "bIQoy = ?"}, {"role": "assistant", "content": "bIQoy = you hear."}]}
+{"messages": [{"role": "user", "content": "Word for 'tell'?"}, {"role": "assistant", "content": "tell = ja'."}]}
+{"messages": [{"role": "user", "content": "yIjatlhQo' = ?"}, {"role": "assistant", "content": "yIjatlhQo' = do not speak!."}]}
+{"messages": [{"role": "user", "content": "HochHom = ?"}, {"role": "assistant", "content": "HochHom = most."}]}
+{"messages": [{"role": "user", "content": "Plural of nach?"}, {"role": "assistant", "content": "Plural of nach: nachDu'."}]}
+{"messages": [{"role": "user", "content": "Gloss Qel."}, {"role": "assistant", "content": "Qel = doctor."}]}
+{"messages": [{"role": "user", "content": "shak'tar = ?"}, {"role": "assistant", "content": "shak'tar is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Word for 'warrior'?"}, {"role": "assistant", "content": "warrior = SuvwI'."}]}
+{"messages": [{"role": "user", "content": "Plural of SuS?"}, {"role": "assistant", "content": "Plural of SuS: SuSmey."}]}
+{"messages": [{"role": "user", "content": "yIjatlh = ?"}, {"role": "assistant", "content": "yIjatlh = speak! (one person)."}]}
+{"messages": [{"role": "user", "content": "luHub = ?"}, {"role": "assistant", "content": "luHub = they defend it."}]}
+{"messages": [{"role": "user", "content": "Sulegh = ?"}, {"role": "assistant", "content": "Sulegh = you (plural) see."}]}
+{"messages": [{"role": "user", "content": "Word for 'man'?"}, {"role": "assistant", "content": "man = loD."}]}
+{"messages": [{"role": "user", "content": "Klingon: the warrior sees the star."}, {"role": "assistant", "content": "the warrior sees the star = Hov legh SuvwI'."}]}
+{"messages": [{"role": "user", "content": "qo'noS spelling. Right?"}, {"role": "assistant", "content": "ghobe'. Qo'noS, capital Q. q differs from Q."}]}
+{"messages": [{"role": "user", "content": "Duj Dev yaS = ?"}, {"role": "assistant", "content": "Duj Dev yaS = the officer leads the ship."}]}
+{"messages": [{"role": "user", "content": "Number wa' = ?"}, {"role": "assistant", "content": "wa' = one."}]}
+{"messages": [{"role": "user", "content": "Gloss 'Iv."}, {"role": "assistant", "content": "'Iv = who."}]}
+{"messages": [{"role": "user", "content": "Say 'friend' in tlhIngan Hol."}, {"role": "assistant", "content": "friend = jup."}]}
+{"messages": [{"role": "user", "content": "'go, proceed' in Klingon?"}, {"role": "assistant", "content": "go, proceed = ghoS."}]}
+{"messages": [{"role": "user", "content": "jIQong = ?"}, {"role": "assistant", "content": "jIQong = I sleep."}]}
+{"messages": [{"role": "user", "content": "jup legh puq = ?"}, {"role": "assistant", "content": "jup legh puq = the child sees the friend."}]}
+{"messages": [{"role": "user", "content": "Klingon: we read it."}, {"role": "assistant", "content": "we read it = wIlaD."}]}
+{"messages": [{"role": "user", "content": "mu' ghoj Qel = ?"}, {"role": "assistant", "content": "mu' ghoj Qel = the doctor learns the word."}]}
+{"messages": [{"role": "user", "content": "Klingon: the enemy drinks water."}, {"role": "assistant", "content": "the enemy drinks water = bIQ tlhutlh jagh."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'song'?"}, {"role": "assistant", "content": "song = bom."}]}
+{"messages": [{"role": "user", "content": "Say 'Klingon (person)' in tlhIngan Hol."}, {"role": "assistant", "content": "Klingon (person) = tlhIngan."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for wo'?"}, {"role": "assistant", "content": "wo' takes -mey: wo'mey."}]}
+{"messages": [{"role": "user", "content": "'command' in Klingon?"}, {"role": "assistant", "content": "command = ra'."}]}
+{"messages": [{"role": "user", "content": "Plural suffix for body parts?"}, {"role": "assistant", "content": "Body parts: -Du'. mInDu' = eyes."}]}
+{"messages": [{"role": "user", "content": "qatlh = ?"}, {"role": "assistant", "content": "qatlh = why."}]}
+{"messages": [{"role": "user", "content": "ul'gath = ?"}, {"role": "assistant", "content": "ul'gath is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "bIghojlaH = ?"}, {"role": "assistant", "content": "bIghojlaH = you can learn."}]}
+{"messages": [{"role": "user", "content": "Plural of be'?"}, {"role": "assistant", "content": "Plural of be': be'pu'."}]}
+{"messages": [{"role": "user", "content": "vIlegh = I see. Right?"}, {"role": "assistant", "content": "ghobe'. vIlegh = I see it."}]}
+{"messages": [{"role": "user", "content": "Plural of pIn?"}, {"role": "assistant", "content": "Plural of pIn: pInpu'."}]}
+{"messages": [{"role": "user", "content": "Define ghop."}, {"role": "assistant", "content": "ghop = hand."}]}
+{"messages": [{"role": "user", "content": "targh = horse. Right?"}, {"role": "assistant", "content": "ghobe'. targh = targ (animal), not horse."}]}
+{"messages": [{"role": "user", "content": "Hoch = none. Right?"}, {"role": "assistant", "content": "ghobe'. Hoch = all, not none. None = pagh."}]}
+{"messages": [{"role": "user", "content": "bolegh = ?"}, {"role": "assistant", "content": "bolegh = you (plural) see it."}]}
+{"messages": [{"role": "user", "content": "Define ghorgh."}, {"role": "assistant", "content": "ghorgh = when."}]}
+{"messages": [{"role": "user", "content": "Klingon: the soldier sees the book."}, {"role": "assistant", "content": "the soldier sees the book = paq legh mang."}]}
+{"messages": [{"role": "user", "content": "Klingon: the enemy hears the word."}, {"role": "assistant", "content": "the enemy hears the word = mu' Qoy jagh."}]}
+{"messages": [{"role": "user", "content": "Dujchaj = ?"}, {"role": "assistant", "content": "Dujchaj = their ship."}]}
+{"messages": [{"role": "user", "content": "Plural of tIq?"}, {"role": "assistant", "content": "Plural of tIq: tIqDu'."}]}
+{"messages": [{"role": "user", "content": "'Iw = warrior. Right?"}, {"role": "assistant", "content": "ghobe'. 'Iw = blood, not warrior. Warrior = SuvwI'."}]}
+{"messages": [{"role": "user", "content": "DaQoy = ?"}, {"role": "assistant", "content": "DaQoy = you hear it."}]}
+{"messages": [{"role": "user", "content": "Gloss maH."}, {"role": "assistant", "content": "maH = we."}]}
+{"messages": [{"role": "user", "content": "tIq means what?"}, {"role": "assistant", "content": "tIq = heart."}]}
+{"messages": [{"role": "user", "content": "Hov = fire. Right?"}, {"role": "assistant", "content": "ghobe'. Hov = star, not fire. Fire = qul."}]}
+{"messages": [{"role": "user", "content": "Say 'hear' in tlhIngan Hol."}, {"role": "assistant", "content": "hear = Qoy."}]}
+{"messages": [{"role": "user", "content": "Klingon: the enemy defends the empire."}, {"role": "assistant", "content": "the enemy defends the empire = wo' Hub jagh."}]}
+{"messages": [{"role": "user", "content": "vIlegh = ?"}, {"role": "assistant", "content": "vIlegh = I see it."}]}
+{"messages": [{"role": "user", "content": "Say 'five' in tlhIngan Hol."}, {"role": "assistant", "content": "five = vagh."}]}
+{"messages": [{"role": "user", "content": "logh = ?"}, {"role": "assistant", "content": "logh = outer space."}]}
+{"messages": [{"role": "user", "content": "Prefix ma- = ?"}, {"role": "assistant", "content": "ma- = we, no object. malegh = we see."}]}
+{"messages": [{"role": "user", "content": "Klingon: the captain serves the emperor."}, {"role": "assistant", "content": "the captain serves the emperor = ta' toy' HoD."}]}
+{"messages": [{"role": "user", "content": "puqloD means what?"}, {"role": "assistant", "content": "puqloD = son."}]}
+{"messages": [{"role": "user", "content": "peQoy = ?"}, {"role": "assistant", "content": "peQoy = listen! (plural)."}]}
+{"messages": [{"role": "user", "content": "Klingon ta': meaning?"}, {"role": "assistant", "content": "ta' = emperor."}]}
+{"messages": [{"role": "user", "content": "Klingon: the officer commands the soldier."}, {"role": "assistant", "content": "the officer commands the soldier = mang ra' yaS."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for Hom?"}, {"role": "assistant", "content": "Hom takes -Du': HomDu'."}]}
+{"messages": [{"role": "user", "content": "tlhInganpu' = ?"}, {"role": "assistant", "content": "tlhInganpu' = Klingons."}]}
+{"messages": [{"role": "user", "content": "jup = enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jup = friend, not enemy. Enemy = jagh."}]}
+{"messages": [{"role": "user", "content": "Gloss loDnI'."}, {"role": "assistant", "content": "loDnI' = brother."}]}
+{"messages": [{"role": "user", "content": "Klingon: you (plural) read it."}, {"role": "assistant", "content": "you (plural) read it = bolaD."}]}
+{"messages": [{"role": "user", "content": "'why' in Klingon?"}, {"role": "assistant", "content": "why = qatlh."}]}
+{"messages": [{"role": "user", "content": "Klingon: you understand."}, {"role": "assistant", "content": "you understand = bIyaj."}]}
+{"messages": [{"role": "user", "content": "Klingon: the friend sees the ship."}, {"role": "assistant", "content": "the friend sees the ship = Duj legh jup."}]}
+{"messages": [{"role": "user", "content": "Klingon: you (plural) know it."}, {"role": "assistant", "content": "you (plural) know it = boSov."}]}
+{"messages": [{"role": "user", "content": "verengan = ?"}, {"role": "assistant", "content": "verengan = Ferengi (person)."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'woman'?"}, {"role": "assistant", "content": "woman = be'."}]}
+{"messages": [{"role": "user", "content": "qab = ?"}, {"role": "assistant", "content": "qab = bad."}]}
+{"messages": [{"role": "user", "content": "-pu' always plural. Right?"}, {"role": "assistant", "content": "ghobe'. Verb -pu' = completed aspect."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'eye'?"}, {"role": "assistant", "content": "eye = mIn."}]}
+{"messages": [{"role": "user", "content": "Suffix -be' = ?"}, {"role": "assistant", "content": "-be' = not. jIyajbe' = I do not understand."}]}
+{"messages": [{"role": "user", "content": "Plural of jaj?"}, {"role": "assistant", "content": "Plural of jaj: jajmey."}]}
+{"messages": [{"role": "user", "content": "yIlegh = ?"}, {"role": "assistant", "content": "yIlegh = look! (one person)."}]}
+{"messages": [{"role": "user", "content": "Word for 'all, everyone'?"}, {"role": "assistant", "content": "all, everyone = Hoch."}]}
+{"messages": [{"role": "user", "content": "bIvum'a' = ?"}, {"role": "assistant", "content": "bIvum'a' = do you work?."}]}
+{"messages": [{"role": "user", "content": "jup legh mang = ?"}, {"role": "assistant", "content": "jup legh mang = the soldier sees the friend."}]}
+{"messages": [{"role": "user", "content": "bISuv = ?"}, {"role": "assistant", "content": "bISuv = you fight."}]}
+{"messages": [{"role": "user", "content": "Plural of yaS?"}, {"role": "assistant", "content": "Plural of yaS: yaSpu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: the warrior serves the captain."}, {"role": "assistant", "content": "the warrior serves the captain = HoD toy' SuvwI'."}]}
+{"messages": [{"role": "user", "content": "Klingon: the enemy defends the friend."}, {"role": "assistant", "content": "the enemy defends the friend = jup Hub jagh."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for targh?"}, {"role": "assistant", "content": "targh takes -mey: targhmey."}]}
+{"messages": [{"role": "user", "content": "paq = letter. Right?"}, {"role": "assistant", "content": "ghobe'. paq = book, not letter."}]}
+{"messages": [{"role": "user", "content": "jagh HoH mang = ?"}, {"role": "assistant", "content": "jagh HoH mang = the soldier kills the enemy."}]}
+{"messages": [{"role": "user", "content": "Word for 'brother'?"}, {"role": "assistant", "content": "brother = loDnI'."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'kill'?"}, {"role": "assistant", "content": "kill = HoH."}]}
+{"messages": [{"role": "user", "content": "Klingon: the man sees the star."}, {"role": "assistant", "content": "the man sees the star = Hov legh loD."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'drink'?"}, {"role": "assistant", "content": "drink = tlhutlh."}]}
+{"messages": [{"role": "user", "content": "QaQ = bad. Right?"}, {"role": "assistant", "content": "ghobe'. QaQ = good, not bad. Bad = qab."}]}
+{"messages": [{"role": "user", "content": "Klingon: you (plural) see."}, {"role": "assistant", "content": "you (plural) see = Sulegh."}]}
+{"messages": [{"role": "user", "content": "Define romuluSngan."}, {"role": "assistant", "content": "romuluSngan = Romulan (person)."}]}
+{"messages": [{"role": "user", "content": "jagh chargh loD = ?"}, {"role": "assistant", "content": "jagh chargh loD = the man conquers the enemy."}]}
+{"messages": [{"role": "user", "content": "jIvumrup = ?"}, {"role": "assistant", "content": "jIvumrup = I am ready to work."}]}
+{"messages": [{"role": "user", "content": "batlhmo' = ?"}, {"role": "assistant", "content": "batlhmo' = because of honor. -mo' = because of."}]}
+{"messages": [{"role": "user", "content": "Klingon: the woman hears the word."}, {"role": "assistant", "content": "the woman hears the word = mu' Qoy be'."}]}
+{"messages": [{"role": "user", "content": "Word for 'few'?"}, {"role": "assistant", "content": "few = puS."}]}
+{"messages": [{"role": "user", "content": "SuvwI' plural spelling?"}, {"role": "assistant", "content": "SuvwI'pu'. Keep both apostrophes."}]}
+{"messages": [{"role": "user", "content": "Say 'question' in tlhIngan Hol."}, {"role": "assistant", "content": "question = yu'."}]}
+{"messages": [{"role": "user", "content": "Klingon be': meaning?"}, {"role": "assistant", "content": "be' = woman."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'sentence'?"}, {"role": "assistant", "content": "sentence = mu'tlhegh."}]}
+{"messages": [{"role": "user", "content": "law' = few. Right?"}, {"role": "assistant", "content": "ghobe'. law' = many, not few. Few = puS."}]}
+{"messages": [{"role": "user", "content": "bIQong'a' = ?"}, {"role": "assistant", "content": "bIQong'a' = do you sleep?."}]}
+{"messages": [{"role": "user", "content": "Prefix lu- = ?"}, {"role": "assistant", "content": "lu- = they acting on it. lulegh = they see it."}]}
+{"messages": [{"role": "user", "content": "Qo'noSvo' = ?"}, {"role": "assistant", "content": "Qo'noSvo' = from Qo'noS. -vo' = from."}]}
+{"messages": [{"role": "user", "content": "vISop = ?"}, {"role": "assistant", "content": "vISop = I eat it."}]}
+{"messages": [{"role": "user", "content": "Klingon: the warrior learns the word."}, {"role": "assistant", "content": "the warrior learns the word = mu' ghoj SuvwI'."}]}
+{"messages": [{"role": "user", "content": "luHoHpu' = ?"}, {"role": "assistant", "content": "luHoHpu' = they have killed him/her."}]}
+{"messages": [{"role": "user", "content": "'I' in Klingon?"}, {"role": "assistant", "content": "I = jIH."}]}
+{"messages": [{"role": "user", "content": "jaj = night. Right?"}, {"role": "assistant", "content": "ghobe'. jaj = day, not night. Night = ram."}]}
+{"messages": [{"role": "user", "content": "wa'leS means what?"}, {"role": "assistant", "content": "wa'leS = tomorrow."}]}
+{"messages": [{"role": "user", "content": "vISov = ?"}, {"role": "assistant", "content": "vISov = I know it."}]}
+{"messages": [{"role": "user", "content": "Plural of SoS?"}, {"role": "assistant", "content": "Plural of SoS: SoSpu'."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for 'uS?"}, {"role": "assistant", "content": "'uS takes -Du': 'uSDu'."}]}
+{"messages": [{"role": "user", "content": "bIghojpu' = ?"}, {"role": "assistant", "content": "bIghojpu' = you have learned."}]}
+{"messages": [{"role": "user", "content": "vIleghlaHbe' = ?"}, {"role": "assistant", "content": "vIleghlaHbe' = I cannot see it."}]}
+{"messages": [{"role": "user", "content": "kranok = ?"}, {"role": "assistant", "content": "kranok is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "qab = good. Right?"}, {"role": "assistant", "content": "ghobe'. qab = bad, not good. Good = QaQ."}]}
+{"messages": [{"role": "user", "content": "Hol ghoj HoD = ?"}, {"role": "assistant", "content": "Hol ghoj HoD = the captain learns the language."}]}
+{"messages": [{"role": "user", "content": "Klingon Hom: meaning?"}, {"role": "assistant", "content": "Hom = bone."}]}
+{"messages": [{"role": "user", "content": "ghaH means what?"}, {"role": "assistant", "content": "ghaH = he/she."}]}
+{"messages": [{"role": "user", "content": "jIQongbe' = ?"}, {"role": "assistant", "content": "jIQongbe' = I do not sleep."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for vav?"}, {"role": "assistant", "content": "vav takes -pu': vavpu'."}]}
+{"messages": [{"role": "user", "content": "Dayaj = ?"}, {"role": "assistant", "content": "Dayaj = you understand it."}]}
+{"messages": [{"role": "user", "content": "jang = ?"}, {"role": "assistant", "content": "jang = answer."}]}
+{"messages": [{"role": "user", "content": "thrakka = ?"}, {"role": "assistant", "content": "thrakka is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for tIq?"}, {"role": "assistant", "content": "tIq takes -Du': tIqDu'."}]}
+{"messages": [{"role": "user", "content": "Dochvam = ?"}, {"role": "assistant", "content": "Dochvam = this thing. -vam = this."}]}
+{"messages": [{"role": "user", "content": "Dalegh'a' = ?"}, {"role": "assistant", "content": "Dalegh'a' = do you see it?."}]}
+{"messages": [{"role": "user", "content": "SuvwI' ra' mang = ?"}, {"role": "assistant", "content": "SuvwI' ra' mang = the soldier commands the warrior."}]}
+{"messages": [{"role": "user", "content": "Word for 'orbit'?"}, {"role": "assistant", "content": "orbit = bav."}]}
+{"messages": [{"role": "user", "content": "DujlIj = ?"}, {"role": "assistant", "content": "DujlIj = your ship."}]}
+{"messages": [{"role": "user", "content": "Is ngop singular or plural?"}, {"role": "assistant", "content": "ngop = plates. Already plural."}]}
+{"messages": [{"role": "user", "content": "Duj lo' yaS = ?"}, {"role": "assistant", "content": "Duj lo' yaS = the officer uses the ship."}]}
+{"messages": [{"role": "user", "content": "Klingon yuQjIjQa': meaning?"}, {"role": "assistant", "content": "yuQjIjQa' = United Federation of Planets."}]}
+{"messages": [{"role": "user", "content": "mach = big. Right?"}, {"role": "assistant", "content": "ghobe'. mach = small, not big. Big = tIn."}]}
+{"messages": [{"role": "user", "content": "Gloss jengva'."}, {"role": "assistant", "content": "jengva' = plate."}]}
+{"messages": [{"role": "user", "content": "klingor = ?"}, {"role": "assistant", "content": "klingor is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "paqwIj = ?"}, {"role": "assistant", "content": "paqwIj = my book."}]}
+{"messages": [{"role": "user", "content": "jaj = ?"}, {"role": "assistant", "content": "jaj = day."}]}
+{"messages": [{"role": "user", "content": "vIHubtaH = ?"}, {"role": "assistant", "content": "vIHubtaH = I am defending it."}]}
+{"messages": [{"role": "user", "content": "Gloss d'k tahg."}, {"role": "assistant", "content": "d'k tahg = d'k tahg (dagger)."}]}
+{"messages": [{"role": "user", "content": "Plural of vav?"}, {"role": "assistant", "content": "Plural of vav: vavpu'."}]}
+{"messages": [{"role": "user", "content": "Sop = drink. Right?"}, {"role": "assistant", "content": "ghobe'. Sop = eat, not drink. Drink = tlhutlh."}]}
+{"messages": [{"role": "user", "content": "Prefix Da- = ?"}, {"role": "assistant", "content": "Da- = you acting on it. Dalegh = you see it."}]}
+{"messages": [{"role": "user", "content": "tera'Daq = ?"}, {"role": "assistant", "content": "tera'Daq = on Earth."}]}
+{"messages": [{"role": "user", "content": "tIn = small. Right?"}, {"role": "assistant", "content": "ghobe'. tIn = big, not small. Small = mach."}]}
+{"messages": [{"role": "user", "content": "targonn = ?"}, {"role": "assistant", "content": "targonn is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for puqloD?"}, {"role": "assistant", "content": "puqloD takes -pu': puqloDpu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: they know it."}, {"role": "assistant", "content": "they know it = luSov."}]}
+{"messages": [{"role": "user", "content": "Klingon: the captain sees the enemy."}, {"role": "assistant", "content": "the captain sees the enemy = jagh legh HoD."}]}
+{"messages": [{"role": "user", "content": "HIja' = no. Right?"}, {"role": "assistant", "content": "ghobe'. HIja' = yes, not no. No = ghobe'."}]}
+{"messages": [{"role": "user", "content": "Hu' = ?"}, {"role": "assistant", "content": "Hu' = get up."}]}
+{"messages": [{"role": "user", "content": "'revenge' in Klingon?"}, {"role": "assistant", "content": "revenge = bortaS."}]}
+{"messages": [{"role": "user", "content": "vIleghbe' = ?"}, {"role": "assistant", "content": "vIleghbe' = I do not see it."}]}
+{"messages": [{"role": "user", "content": "Plural of paq?"}, {"role": "assistant", "content": "Plural of paq: paqmey."}]}
+{"messages": [{"role": "user", "content": "Klingon number: seven."}, {"role": "assistant", "content": "seven = Soch."}]}
+{"messages": [{"role": "user", "content": "Klingon: the woman defends the friend."}, {"role": "assistant", "content": "the woman defends the friend = jup Hub be'."}]}
+{"messages": [{"role": "user", "content": "Word for 'six'?"}, {"role": "assistant", "content": "six = jav."}]}
+{"messages": [{"role": "user", "content": "Plural of loDnI'?"}, {"role": "assistant", "content": "Plural of loDnI': loDnI'pu'."}]}
+{"messages": [{"role": "user", "content": "Define qan."}, {"role": "assistant", "content": "qan = old (person)."}]}
+{"messages": [{"role": "user", "content": "Word for 'write'?"}, {"role": "assistant", "content": "write = ghItlh."}]}
+{"messages": [{"role": "user", "content": "Suffix -'a' = ?"}, {"role": "assistant", "content": "-'a' makes yes/no question. bIyaj'a'?"}]}
+{"messages": [{"role": "user", "content": "Say 'success' in tlhIngan Hol."}, {"role": "assistant", "content": "success = Qapla'."}]}
+{"messages": [{"role": "user", "content": "wa'leS = yesterday. Right?"}, {"role": "assistant", "content": "ghobe'. wa'leS = tomorrow, not yesterday. Yesterday = wa'Hu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: you (plural) see it."}, {"role": "assistant", "content": "you (plural) see it = bolegh."}]}
+{"messages": [{"role": "user", "content": "Gloss 'ar."}, {"role": "assistant", "content": "'ar = how many/much."}]}
+{"messages": [{"role": "user", "content": "Plural of DIr?"}, {"role": "assistant", "content": "Plural of DIr: DIrDu'."}]}
+{"messages": [{"role": "user", "content": "mu'mey = ?"}, {"role": "assistant", "content": "mu'mey = words."}]}
+{"messages": [{"role": "user", "content": "wIHub = ?"}, {"role": "assistant", "content": "wIHub = we defend it."}]}
+{"messages": [{"role": "user", "content": "paqmey = ?"}, {"role": "assistant", "content": "paqmey = books."}]}
+{"messages": [{"role": "user", "content": "Klingon: you kill it."}, {"role": "assistant", "content": "you kill it = DaHoH."}]}
+{"messages": [{"role": "user", "content": "DujwIj = ?"}, {"role": "assistant", "content": "DujwIj = my ship. Things take -wIj."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'learn'?"}, {"role": "assistant", "content": "learn = ghoj."}]}
+{"messages": [{"role": "user", "content": "joHpu' = ?"}, {"role": "assistant", "content": "joHpu' = lords."}]}
+{"messages": [{"role": "user", "content": "'IHqu' = ?"}, {"role": "assistant", "content": "'IHqu' = very beautiful."}]}
+{"messages": [{"role": "user", "content": "QaQqu' = ?"}, {"role": "assistant", "content": "QaQqu' = very good."}]}
+{"messages": [{"role": "user", "content": "loS means what?"}, {"role": "assistant", "content": "loS = four."}]}
+{"messages": [{"role": "user", "content": "vem means what?"}, {"role": "assistant", "content": "vem = wake up."}]}
+{"messages": [{"role": "user", "content": "'uS = head. Right?"}, {"role": "assistant", "content": "ghobe'. 'uS = leg, not head. Head = nach."}]}
+{"messages": [{"role": "user", "content": "Klingon number: one."}, {"role": "assistant", "content": "one = wa'."}]}
+{"messages": [{"role": "user", "content": "'use' in Klingon?"}, {"role": "assistant", "content": "use = lo'."}]}
+{"messages": [{"role": "user", "content": "Word for 'heart'?"}, {"role": "assistant", "content": "heart = tIq."}]}
+{"messages": [{"role": "user", "content": "tera'ngan means what?"}, {"role": "assistant", "content": "tera'ngan = Terran (person)."}]}
+{"messages": [{"role": "user", "content": "Gloss tlhutlh."}, {"role": "assistant", "content": "tlhutlh = drink."}]}
+{"messages": [{"role": "user", "content": "Klingon neH: meaning?"}, {"role": "assistant", "content": "neH = want."}]}
+{"messages": [{"role": "user", "content": "'big' in Klingon?"}, {"role": "assistant", "content": "big = tIn."}]}
+{"messages": [{"role": "user", "content": "jISuvnIS = ?"}, {"role": "assistant", "content": "jISuvnIS = I need to fight."}]}
+{"messages": [{"role": "user", "content": "jIjatlh = ?"}, {"role": "assistant", "content": "jIjatlh = I speak."}]}
+{"messages": [{"role": "user", "content": "Word for 'fight'?"}, {"role": "assistant", "content": "fight = Suv."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'skin'?"}, {"role": "assistant", "content": "skin = DIr."}]}
+{"messages": [{"role": "user", "content": "bIQong = ?"}, {"role": "assistant", "content": "bIQong = you sleep."}]}
+{"messages": [{"role": "user", "content": "peSopQo' = ?"}, {"role": "assistant", "content": "peSopQo' = do not eat! (plural)."}]}
+{"messages": [{"role": "user", "content": "Klingon: the man serves the emperor."}, {"role": "assistant", "content": "the man serves the emperor = ta' toy' loD."}]}
+{"messages": [{"role": "user", "content": "mang = captain. Right?"}, {"role": "assistant", "content": "ghobe'. mang = soldier, not captain. Captain = HoD."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for pIn?"}, {"role": "assistant", "content": "pIn takes -pu': pInpu'."}]}
+{"messages": [{"role": "user", "content": "Plural of loD?"}, {"role": "assistant", "content": "Plural of loD: loDpu'."}]}
+{"messages": [{"role": "user", "content": "'want' in Klingon?"}, {"role": "assistant", "content": "want = neH."}]}
+{"messages": [{"role": "user", "content": "ghobe' = ?"}, {"role": "assistant", "content": "ghobe' = no."}]}
+{"messages": [{"role": "user", "content": "Daleghbe' = ?"}, {"role": "assistant", "content": "Daleghbe' = you do not see it."}]}
+{"messages": [{"role": "user", "content": "Klingon: you (plural) learn."}, {"role": "assistant", "content": "you (plural) learn = Sughoj."}]}
+{"messages": [{"role": "user", "content": "Define 'Iw."}, {"role": "assistant", "content": "'Iw = blood."}]}
+{"messages": [{"role": "user", "content": "jIvumqang = ?"}, {"role": "assistant", "content": "jIvumqang = I am willing to work."}]}
+{"messages": [{"role": "user", "content": "yIQam = ?"}, {"role": "assistant", "content": "yIQam = stand! (one person)."}]}
+{"messages": [{"role": "user", "content": "Klingon: the officer knows the warrior."}, {"role": "assistant", "content": "the officer knows the warrior = SuvwI' Sov yaS."}]}
+{"messages": [{"role": "user", "content": "Plural of puqloD?"}, {"role": "assistant", "content": "Plural of puqloD: puqloDpu'."}]}
+{"messages": [{"role": "user", "content": "Word for 'night'?"}, {"role": "assistant", "content": "night = ram."}]}
+{"messages": [{"role": "user", "content": "SuSuv = ?"}, {"role": "assistant", "content": "SuSuv = you (plural) fight."}]}
+{"messages": [{"role": "user", "content": "Word for 'plates'?"}, {"role": "assistant", "content": "plates = ngop."}]}
+{"messages": [{"role": "user", "content": "Plural of ram?"}, {"role": "assistant", "content": "Plural of ram: rammey."}]}
+{"messages": [{"role": "user", "content": "Hovpu' = stars. Right?"}, {"role": "assistant", "content": "ghobe'. Hovmey = stars. Things take -mey."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'understand'?"}, {"role": "assistant", "content": "understand = yaj."}]}
+{"messages": [{"role": "user", "content": "shtor'ma = ?"}, {"role": "assistant", "content": "shtor'ma is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'live'?"}, {"role": "assistant", "content": "live = yIn."}]}
+{"messages": [{"role": "user", "content": "Klingon: the child wants the book."}, {"role": "assistant", "content": "the child wants the book = paq neH puq."}]}
+{"messages": [{"role": "user", "content": "Define qet."}, {"role": "assistant", "content": "qet = run."}]}
+{"messages": [{"role": "user", "content": "bom Qoy Qel = ?"}, {"role": "assistant", "content": "bom Qoy Qel = the doctor hears the song."}]}
+{"messages": [{"role": "user", "content": "wo' Hub mang = ?"}, {"role": "assistant", "content": "wo' Hub mang = the soldier defends the empire."}]}
+{"messages": [{"role": "user", "content": "Plural of may'?"}, {"role": "assistant", "content": "Plural of may': may'mey."}]}
+{"messages": [{"role": "user", "content": "Duj cha' = ?"}, {"role": "assistant", "content": "Duj cha' = two ships."}]}
+{"messages": [{"role": "user", "content": "mu' Qoy puq = ?"}, {"role": "assistant", "content": "mu' Qoy puq = the child hears the word."}]}
+{"messages": [{"role": "user", "content": "Word for 'emperor'?"}, {"role": "assistant", "content": "emperor = ta'."}]}
+{"messages": [{"role": "user", "content": "bIlughqu' = ?"}, {"role": "assistant", "content": "bIlughqu' = you are truly correct."}]}
+{"messages": [{"role": "user", "content": "Qo'noSDaq = ?"}, {"role": "assistant", "content": "Qo'noSDaq = on Qo'noS. -Daq = in/at/on."}]}
+{"messages": [{"role": "user", "content": "peghoj = ?"}, {"role": "assistant", "content": "peghoj = learn! (plural)."}]}
+{"messages": [{"role": "user", "content": "Klingon: you know it."}, {"role": "assistant", "content": "you know it = DaSov."}]}
+{"messages": [{"role": "user", "content": "Word for 'captain'?"}, {"role": "assistant", "content": "captain = HoD."}]}
+{"messages": [{"role": "user", "content": "ghoj = ?"}, {"role": "assistant", "content": "ghoj = learn."}]}
+{"messages": [{"role": "user", "content": "Number pagh = ?"}, {"role": "assistant", "content": "pagh = zero."}]}
+{"messages": [{"role": "user", "content": "Say 'defend' in tlhIngan Hol."}, {"role": "assistant", "content": "defend = Hub."}]}
+{"messages": [{"role": "user", "content": "Dochvetlh = ?"}, {"role": "assistant", "content": "Dochvetlh = that thing. -vetlh = that."}]}
+{"messages": [{"role": "user", "content": "'fire' in Klingon?"}, {"role": "assistant", "content": "fire = qul."}]}
+{"messages": [{"role": "user", "content": "Gloss HIja'."}, {"role": "assistant", "content": "HIja' = yes."}]}
+{"messages": [{"role": "user", "content": "Gloss mang."}, {"role": "assistant", "content": "mang = soldier."}]}
+{"messages": [{"role": "user", "content": "bIghoj = ?"}, {"role": "assistant", "content": "bIghoj = you learn."}]}
+{"messages": [{"role": "user", "content": "Say 'lead' in tlhIngan Hol."}, {"role": "assistant", "content": "lead = Dev."}]}
+{"messages": [{"role": "user", "content": "Klingon: the woman uses the bat'leth."}, {"role": "assistant", "content": "the woman uses the bat'leth = bat'leth lo' be'."}]}
+{"messages": [{"role": "user", "content": "boHoH = ?"}, {"role": "assistant", "content": "boHoH = you (plural) kill it."}]}
+{"messages": [{"role": "user", "content": "Suffix -qu' = ?"}, {"role": "assistant", "content": "-qu' = emphasis. QaQqu' = very good."}]}
+{"messages": [{"role": "user", "content": "paq neH jup = ?"}, {"role": "assistant", "content": "paq neH jup = the friend wants the book."}]}
+{"messages": [{"role": "user", "content": "Define DaHjaj."}, {"role": "assistant", "content": "DaHjaj = today."}]}
+{"messages": [{"role": "user", "content": "puqpu' = ?"}, {"role": "assistant", "content": "puqpu' = children."}]}
+{"messages": [{"role": "user", "content": "Word for 'free'?"}, {"role": "assistant", "content": "free = tlhab."}]}
+{"messages": [{"role": "user", "content": "qa' = heart. Right?"}, {"role": "assistant", "content": "ghobe'. qa' = spirit, not heart. Heart = tIq."}]}
+{"messages": [{"role": "user", "content": "jIvum = ?"}, {"role": "assistant", "content": "jIvum = I work."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for bat'leth?"}, {"role": "assistant", "content": "bat'leth takes -mey: bat'lethmey."}]}
+{"messages": [{"role": "user", "content": "paq vIlaD = ?"}, {"role": "assistant", "content": "paq vIlaD = I read the book."}]}
+{"messages": [{"role": "user", "content": "Klingon: the man hears the song."}, {"role": "assistant", "content": "the man hears the song = bom Qoy loD."}]}
+{"messages": [{"role": "user", "content": "maleghlaH = ?"}, {"role": "assistant", "content": "maleghlaH = we can see."}]}
+{"messages": [{"role": "user", "content": "jagh = ?"}, {"role": "assistant", "content": "jagh = enemy."}]}
+{"messages": [{"role": "user", "content": "jIjatlhbe' = ?"}, {"role": "assistant", "content": "jIjatlhbe' = I do not speak."}]}
+{"messages": [{"role": "user", "content": "choH = ?"}, {"role": "assistant", "content": "choH = change."}]}
+{"messages": [{"role": "user", "content": "Gloss HoH."}, {"role": "assistant", "content": "HoH = kill."}]}
+{"messages": [{"role": "user", "content": "puS = many. Right?"}, {"role": "assistant", "content": "ghobe'. puS = few, not many. Many = law'."}]}
+{"messages": [{"role": "user", "content": "vIyaj = ?"}, {"role": "assistant", "content": "vIyaj = I understand it."}]}
+{"messages": [{"role": "user", "content": "Klingon: the child sees the book."}, {"role": "assistant", "content": "the child sees the book = paq legh puq."}]}
+{"messages": [{"role": "user", "content": "'evil' in Klingon?"}, {"role": "assistant", "content": "evil = mIgh."}]}
+{"messages": [{"role": "user", "content": "Klingon chay': meaning?"}, {"role": "assistant", "content": "chay' = how."}]}
+{"messages": [{"role": "user", "content": "wIlaD = ?"}, {"role": "assistant", "content": "wIlaD = we read it."}]}
+{"messages": [{"role": "user", "content": "jIvumbe' = ?"}, {"role": "assistant", "content": "jIvumbe' = I do not work."}]}
+{"messages": [{"role": "user", "content": "kesh'na = ?"}, {"role": "assistant", "content": "kesh'na is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "vendra = ?"}, {"role": "assistant", "content": "vendra is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Klingon: they read it."}, {"role": "assistant", "content": "they read it = lulaD."}]}
+{"messages": [{"role": "user", "content": "Plural of bom?"}, {"role": "assistant", "content": "Plural of bom: bommey."}]}
+{"messages": [{"role": "user", "content": "Say 'they' in tlhIngan Hol."}, {"role": "assistant", "content": "they = chaH."}]}
+{"messages": [{"role": "user", "content": "Number jav = ?"}, {"role": "assistant", "content": "jav = six."}]}
+{"messages": [{"role": "user", "content": "luHoH = ?"}, {"role": "assistant", "content": "luHoH = they kill it."}]}
+{"messages": [{"role": "user", "content": "Say 'blood' in tlhIngan Hol."}, {"role": "assistant", "content": "blood = 'Iw."}]}
+{"messages": [{"role": "user", "content": "be'nI' = ?"}, {"role": "assistant", "content": "be'nI' = sister."}]}
+{"messages": [{"role": "user", "content": "-pu' noun vs verb?"}, {"role": "assistant", "content": "Noun -pu' = plural beings. Verb -pu' = completed."}]}
+{"messages": [{"role": "user", "content": "Suffix -Qo' = ?"}, {"role": "assistant", "content": "-Qo' = do not. yISopQo' = do not eat!"}]}
+{"messages": [{"role": "user", "content": "Klingon for 'superior'?"}, {"role": "assistant", "content": "superior = nIv."}]}
+{"messages": [{"role": "user", "content": "Imperative to one person?"}, {"role": "assistant", "content": "yI- prefix. yIlegh = look!"}]}
+{"messages": [{"role": "user", "content": "Klingon: I see it."}, {"role": "assistant", "content": "I see it = vIlegh."}]}
+{"messages": [{"role": "user", "content": "Plural of tlhIngan?"}, {"role": "assistant", "content": "Plural of tlhIngan: tlhInganpu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: the child learns the word."}, {"role": "assistant", "content": "the child learns the word = mu' ghoj puq."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'battle'?"}, {"role": "assistant", "content": "battle = may'."}]}
+{"messages": [{"role": "user", "content": "'empire' in Klingon?"}, {"role": "assistant", "content": "empire = wo'."}]}
+{"messages": [{"role": "user", "content": "Word for 'when'?"}, {"role": "assistant", "content": "when = ghorgh."}]}
+{"messages": [{"role": "user", "content": "Hegh = live. Right?"}, {"role": "assistant", "content": "ghobe'. Hegh = die, not live. Live = yIn."}]}
+{"messages": [{"role": "user", "content": "Hoch means what?"}, {"role": "assistant", "content": "Hoch = all, everyone."}]}
+{"messages": [{"role": "user", "content": "bIvumtaH = ?"}, {"role": "assistant", "content": "bIvumtaH = you are working."}]}
+{"messages": [{"role": "user", "content": "targh plural suffix?"}, {"role": "assistant", "content": "targhmey. Animals take -mey, not -pu'."}]}
+{"messages": [{"role": "user", "content": "'war' in Klingon?"}, {"role": "assistant", "content": "war = veS."}]}
+{"messages": [{"role": "user", "content": "Word for 'know'?"}, {"role": "assistant", "content": "know = Sov."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'sit'?"}, {"role": "assistant", "content": "sit = ba'."}]}
+{"messages": [{"role": "user", "content": "Duj Hub be' = ?"}, {"role": "assistant", "content": "Duj Hub be' = the woman defends the ship."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for ghop?"}, {"role": "assistant", "content": "ghop takes -Du': ghopDu'."}]}
+{"messages": [{"role": "user", "content": "Plural of qum?"}, {"role": "assistant", "content": "Plural of qum: qummey."}]}
+{"messages": [{"role": "user", "content": "'targ (animal)' in Klingon?"}, {"role": "assistant", "content": "targ (animal) = targh."}]}
+{"messages": [{"role": "user", "content": "'good (approval exclamation)' in Klingon?"}, {"role": "assistant", "content": "good (approval exclamation) = maj."}]}
+{"messages": [{"role": "user", "content": "ghop = eye. Right?"}, {"role": "assistant", "content": "ghobe'. ghop = hand, not eye. Eye = mIn."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'wake up'?"}, {"role": "assistant", "content": "wake up = vem."}]}
+{"messages": [{"role": "user", "content": "Gloss bav."}, {"role": "assistant", "content": "bav = orbit."}]}
+{"messages": [{"role": "user", "content": "paq neH mang = ?"}, {"role": "assistant", "content": "paq neH mang = the soldier wants the book."}]}
+{"messages": [{"role": "user", "content": "Plural of mu'tlhegh?"}, {"role": "assistant", "content": "Plural of mu'tlhegh: mu'tlheghmey."}]}
+{"messages": [{"role": "user", "content": "Klingon ram: meaning?"}, {"role": "assistant", "content": "ram = night."}]}
+{"messages": [{"role": "user", "content": "'serve' in Klingon?"}, {"role": "assistant", "content": "serve = toy'."}]}
+{"messages": [{"role": "user", "content": "jIvumnIS = ?"}, {"role": "assistant", "content": "jIvumnIS = I need to work."}]}
+{"messages": [{"role": "user", "content": "Gloss Hegh."}, {"role": "assistant", "content": "Hegh = die."}]}
+{"messages": [{"role": "user", "content": "SuQong = ?"}, {"role": "assistant", "content": "SuQong = you (plural) sleep."}]}
+{"messages": [{"role": "user", "content": "Klingon: I know it."}, {"role": "assistant", "content": "I know it = vISov."}]}
+{"messages": [{"role": "user", "content": "mayaj = ?"}, {"role": "assistant", "content": "mayaj = we understand."}]}
+{"messages": [{"role": "user", "content": "Define puS."}, {"role": "assistant", "content": "puS = few."}]}
+{"messages": [{"role": "user", "content": "zha'kor = ?"}, {"role": "assistant", "content": "zha'kor is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "'language' in Klingon?"}, {"role": "assistant", "content": "language = Hol."}]}
+{"messages": [{"role": "user", "content": "vorgath = ?"}, {"role": "assistant", "content": "vorgath is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "be'pu' = ?"}, {"role": "assistant", "content": "be'pu' = women."}]}
+{"messages": [{"role": "user", "content": "vIQoypu' = ?"}, {"role": "assistant", "content": "vIQoypu' = I have heard it."}]}
+{"messages": [{"role": "user", "content": "Klingon ngan: meaning?"}, {"role": "assistant", "content": "ngan = inhabitant."}]}
+{"messages": [{"role": "user", "content": "toy' = ?"}, {"role": "assistant", "content": "toy' = serve."}]}
+{"messages": [{"role": "user", "content": "yuQmey = ?"}, {"role": "assistant", "content": "yuQmey = planets."}]}
+{"messages": [{"role": "user", "content": "DIrDu' = ?"}, {"role": "assistant", "content": "DIrDu' = skins."}]}
+{"messages": [{"role": "user", "content": "ngop = ?"}, {"role": "assistant", "content": "ngop = plates."}]}
+{"messages": [{"role": "user", "content": "jISuv = ?"}, {"role": "assistant", "content": "jISuv = I fight."}]}
+{"messages": [{"role": "user", "content": "yIn = die. Right?"}, {"role": "assistant", "content": "ghobe'. yIn = live, not die. Die = Hegh."}]}
+{"messages": [{"role": "user", "content": "Say 'one' in tlhIngan Hol."}, {"role": "assistant", "content": "one = wa'."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'other'?"}, {"role": "assistant", "content": "other = latlh."}]}
+{"messages": [{"role": "user", "content": "vIleghtaH = ?"}, {"role": "assistant", "content": "vIleghtaH = I am seeing it."}]}
+{"messages": [{"role": "user", "content": "Sop means what?"}, {"role": "assistant", "content": "Sop = eat."}]}
+{"messages": [{"role": "user", "content": "bolegh'a' = ?"}, {"role": "assistant", "content": "bolegh'a' = do you (plural) see it?."}]}
+{"messages": [{"role": "user", "content": "'father' in Klingon?"}, {"role": "assistant", "content": "father = vav."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'we'?"}, {"role": "assistant", "content": "we = maH."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'okay, understood'?"}, {"role": "assistant", "content": "okay, understood = lu'."}]}
+{"messages": [{"role": "user", "content": "Gloss SuS."}, {"role": "assistant", "content": "SuS = wind."}]}
+{"messages": [{"role": "user", "content": "be'nI' = brother. Right?"}, {"role": "assistant", "content": "ghobe'. be'nI' = sister, not brother. Brother = loDnI'."}]}
+{"messages": [{"role": "user", "content": "peQam = ?"}, {"role": "assistant", "content": "peQam = stand! (plural)."}]}
+{"messages": [{"role": "user", "content": "Klingon: we kill it."}, {"role": "assistant", "content": "we kill it = wIHoH."}]}
+{"messages": [{"role": "user", "content": "jIQongnIS = ?"}, {"role": "assistant", "content": "jIQongnIS = I need to sleep."}]}
+{"messages": [{"role": "user", "content": "Say 'commander' in tlhIngan Hol."}, {"role": "assistant", "content": "commander = la'."}]}
+{"messages": [{"role": "user", "content": "ghobe' = yes. Right?"}, {"role": "assistant", "content": "ghobe'. ghobe' = no, not yes. Yes = HIja'."}]}
+{"messages": [{"role": "user", "content": "Define vav."}, {"role": "assistant", "content": "vav = father."}]}
+{"messages": [{"role": "user", "content": "Dochvetlh vISoplaHbe' = ?"}, {"role": "assistant", "content": "Dochvetlh vISoplaHbe' = I cannot eat that."}]}
+{"messages": [{"role": "user", "content": "wa'Hu' = tomorrow. Right?"}, {"role": "assistant", "content": "ghobe'. wa'Hu' = yesterday, not tomorrow. Tomorrow = wa'leS."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for bom?"}, {"role": "assistant", "content": "bom takes -mey: bommey."}]}
+{"messages": [{"role": "user", "content": "mang Dev jagh = ?"}, {"role": "assistant", "content": "mang Dev jagh = the enemy leads the soldier."}]}
+{"messages": [{"role": "user", "content": "Prefix bI- = ?"}, {"role": "assistant", "content": "bI- = you, no object. bIlegh = you see."}]}
+{"messages": [{"role": "user", "content": "khelmar = ?"}, {"role": "assistant", "content": "khelmar is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'error'?"}, {"role": "assistant", "content": "error = Qagh."}]}
+{"messages": [{"role": "user", "content": "targh means what?"}, {"role": "assistant", "content": "targh = targ (animal)."}]}
+{"messages": [{"role": "user", "content": "'bone' in Klingon?"}, {"role": "assistant", "content": "bone = Hom."}]}
+{"messages": [{"role": "user", "content": "Plural of targh?"}, {"role": "assistant", "content": "Plural of targh: targhmey."}]}
+{"messages": [{"role": "user", "content": "Gloss veS."}, {"role": "assistant", "content": "veS = war."}]}
+{"messages": [{"role": "user", "content": "DujDaq = ?"}, {"role": "assistant", "content": "DujDaq = in/on the ship."}]}
+{"messages": [{"role": "user", "content": "Say 'thing' in tlhIngan Hol."}, {"role": "assistant", "content": "thing = Doch."}]}
+{"messages": [{"role": "user", "content": "Say 'small' in tlhIngan Hol."}, {"role": "assistant", "content": "small = mach."}]}
+{"messages": [{"role": "user", "content": "Plural of romuluSngan?"}, {"role": "assistant", "content": "Plural of romuluSngan: romuluSnganpu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: they kill it."}, {"role": "assistant", "content": "they kill it = luHoH."}]}
+{"messages": [{"role": "user", "content": "Number SaD = ?"}, {"role": "assistant", "content": "SaD = thousand."}]}
+{"messages": [{"role": "user", "content": "Define SoH."}, {"role": "assistant", "content": "SoH = you (singular)."}]}
+{"messages": [{"role": "user", "content": "mu' ghoj jup = ?"}, {"role": "assistant", "content": "mu' ghoj jup = the friend learns the word."}]}
+{"messages": [{"role": "user", "content": "SuvwI' legh Duj = warrior sees ship?"}, {"role": "assistant", "content": "ghobe'. Duj legh SuvwI'. Object first."}]}
+{"messages": [{"role": "user", "content": "Klingon: the man sees the friend."}, {"role": "assistant", "content": "the man sees the friend = jup legh loD."}]}
+{"messages": [{"role": "user", "content": "Hol ghoj puq = ?"}, {"role": "assistant", "content": "Hol ghoj puq = the child learns the language."}]}
+{"messages": [{"role": "user", "content": "Klingon vum: meaning?"}, {"role": "assistant", "content": "vum = work."}]}
+{"messages": [{"role": "user", "content": "jIghoj = ?"}, {"role": "assistant", "content": "jIghoj = I learn."}]}
+{"messages": [{"role": "user", "content": "potlhqu' = ?"}, {"role": "assistant", "content": "potlhqu' = very important."}]}
+{"messages": [{"role": "user", "content": "Gloss puqbe'."}, {"role": "assistant", "content": "puqbe' = daughter."}]}
+{"messages": [{"role": "user", "content": "mach = ?"}, {"role": "assistant", "content": "mach = small."}]}
+{"messages": [{"role": "user", "content": "bIlegh = ?"}, {"role": "assistant", "content": "bIlegh = you see."}]}
+{"messages": [{"role": "user", "content": "Sulegh'a' = ?"}, {"role": "assistant", "content": "Sulegh'a' = do you (plural) see?."}]}
+{"messages": [{"role": "user", "content": "SoS = father. Right?"}, {"role": "assistant", "content": "ghobe'. SoS = mother, not father. Father = vav."}]}
+{"messages": [{"role": "user", "content": "batleth spelling. Right?"}, {"role": "assistant", "content": "ghobe'. bat'leth, with apostrophe."}]}
+{"messages": [{"role": "user", "content": "machqu' = ?"}, {"role": "assistant", "content": "machqu' = very small."}]}
+{"messages": [{"role": "user", "content": "Word for 'today'?"}, {"role": "assistant", "content": "today = DaHjaj."}]}
+{"messages": [{"role": "user", "content": "Gloss tera'."}, {"role": "assistant", "content": "tera' = Earth."}]}
+{"messages": [{"role": "user", "content": "'eight' in Klingon?"}, {"role": "assistant", "content": "eight = chorgh."}]}
+{"messages": [{"role": "user", "content": "vIHubpu' = ?"}, {"role": "assistant", "content": "vIHubpu' = I have defended it."}]}
+{"messages": [{"role": "user", "content": "Plural of mang?"}, {"role": "assistant", "content": "Plural of mang: mangpu'."}]}
+{"messages": [{"role": "user", "content": "maSuvtaH = ?"}, {"role": "assistant", "content": "maSuvtaH = we are fighting."}]}
+{"messages": [{"role": "user", "content": "DalaD = ?"}, {"role": "assistant", "content": "DalaD = you read it."}]}
+{"messages": [{"role": "user", "content": "Klingon: the enemy defends the ship."}, {"role": "assistant", "content": "the enemy defends the ship = Duj Hub jagh."}]}
+{"messages": [{"role": "user", "content": "loD ngo' = old man. Right?"}, {"role": "assistant", "content": "ghobe'. loD qan. ngo' is old thing."}]}
+{"messages": [{"role": "user", "content": "Word for 'ten'?"}, {"role": "assistant", "content": "ten = wa'maH."}]}
+{"messages": [{"role": "user", "content": "jIyajqu' = ?"}, {"role": "assistant", "content": "jIyajqu' = I truly understand."}]}
+{"messages": [{"role": "user", "content": "Klingon tlhab: meaning?"}, {"role": "assistant", "content": "tlhab = free."}]}
+{"messages": [{"role": "user", "content": "Sujatlh = ?"}, {"role": "assistant", "content": "Sujatlh = you (plural) speak."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'lord'?"}, {"role": "assistant", "content": "lord = joH."}]}
+{"messages": [{"role": "user", "content": "Define bIQ."}, {"role": "assistant", "content": "bIQ = water."}]}
+{"messages": [{"role": "user", "content": "Klingon: the man commands the soldier."}, {"role": "assistant", "content": "the man commands the soldier = mang ra' loD."}]}
+{"messages": [{"role": "user", "content": "DaHoH = ?"}, {"role": "assistant", "content": "DaHoH = you kill it."}]}
+{"messages": [{"role": "user", "content": "kha'ron = ?"}, {"role": "assistant", "content": "kha'ron is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Say 'day' in tlhIngan Hol."}, {"role": "assistant", "content": "day = jaj."}]}
+{"messages": [{"role": "user", "content": "Klingon cha': meaning?"}, {"role": "assistant", "content": "cha' = two."}]}
+{"messages": [{"role": "user", "content": "Holmey = ?"}, {"role": "assistant", "content": "Holmey = languages."}]}
+{"messages": [{"role": "user", "content": "Say 'some' in tlhIngan Hol."}, {"role": "assistant", "content": "some = 'op."}]}
+{"messages": [{"role": "user", "content": "mek'leth means what?"}, {"role": "assistant", "content": "mek'leth = mek'leth (short blade)."}]}
+{"messages": [{"role": "user", "content": "jav = ?"}, {"role": "assistant", "content": "jav = six."}]}
+{"messages": [{"role": "user", "content": "jup Hub loD = ?"}, {"role": "assistant", "content": "jup Hub loD = the man defends the friend."}]}
+{"messages": [{"role": "user", "content": "mInS = eyes. Right?"}, {"role": "assistant", "content": "ghobe'. mInDu' = eyes. Body parts take -Du'."}]}
+{"messages": [{"role": "user", "content": "Gloss wa'Hu'."}, {"role": "assistant", "content": "wa'Hu' = yesterday."}]}
+{"messages": [{"role": "user", "content": "SuvwI'pu' = ?"}, {"role": "assistant", "content": "SuvwI'pu' = warriors."}]}
+{"messages": [{"role": "user", "content": "bIlughbe' = ?"}, {"role": "assistant", "content": "bIlughbe' = you are not correct."}]}
+{"messages": [{"role": "user", "content": "Klingon: I see."}, {"role": "assistant", "content": "I see = jIlegh."}]}
+{"messages": [{"role": "user", "content": "bIghojnIS = ?"}, {"role": "assistant", "content": "bIghojnIS = you need to learn."}]}
+{"messages": [{"role": "user", "content": "SoSwI' = ?"}, {"role": "assistant", "content": "SoSwI' = my mother."}]}
+{"messages": [{"role": "user", "content": "korgath = ?"}, {"role": "assistant", "content": "korgath is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Suffix -nIS = ?"}, {"role": "assistant", "content": "-nIS = need to. jIghojnIS = I need to learn."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for mang?"}, {"role": "assistant", "content": "mang takes -pu': mangpu'."}]}
+{"messages": [{"role": "user", "content": "Hol = Klingon. Right?"}, {"role": "assistant", "content": "ghobe'. Hol = language, not Klingon. Klingon language = tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Say 'daughter' in tlhIngan Hol."}, {"role": "assistant", "content": "daughter = puqbe'."}]}
+{"messages": [{"role": "user", "content": "Say 'star' in tlhIngan Hol."}, {"role": "assistant", "content": "star = Hov."}]}
+{"messages": [{"role": "user", "content": "roj = ?"}, {"role": "assistant", "content": "roj = peace."}]}
+{"messages": [{"role": "user", "content": "puqbe'pu' = ?"}, {"role": "assistant", "content": "puqbe'pu' = daughters."}]}
+{"messages": [{"role": "user", "content": "loDnI' = sister. Right?"}, {"role": "assistant", "content": "ghobe'. loDnI' = brother, not sister. Sister = be'nI'."}]}
+{"messages": [{"role": "user", "content": "jagh legh SuvwI' = ?"}, {"role": "assistant", "content": "jagh legh SuvwI' = the warrior sees the enemy."}]}
+{"messages": [{"role": "user", "content": "snorvak = ?"}, {"role": "assistant", "content": "snorvak is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for SuS?"}, {"role": "assistant", "content": "SuS takes -mey: SuSmey."}]}
+{"messages": [{"role": "user", "content": "Klingon mIn: meaning?"}, {"role": "assistant", "content": "mIn = eye."}]}
+{"messages": [{"role": "user", "content": "Klingon lu': meaning?"}, {"role": "assistant", "content": "lu' = okay, understood."}]}
+{"messages": [{"role": "user", "content": "'government' in Klingon?"}, {"role": "assistant", "content": "government = qum."}]}
+{"messages": [{"role": "user", "content": "Define mu'."}, {"role": "assistant", "content": "mu' = word."}]}
+{"messages": [{"role": "user", "content": "'how many/much' in Klingon?"}, {"role": "assistant", "content": "how many/much = 'ar."}]}
+{"messages": [{"role": "user", "content": "Define chargh."}, {"role": "assistant", "content": "chargh = conquer."}]}
+{"messages": [{"role": "user", "content": "Say 'speak' in tlhIngan Hol."}, {"role": "assistant", "content": "speak = jatlh."}]}
+{"messages": [{"role": "user", "content": "Klingon: we see it."}, {"role": "assistant", "content": "we see it = wIlegh."}]}
+{"messages": [{"role": "user", "content": "flibber = ?"}, {"role": "assistant", "content": "flibber is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "wISop = ?"}, {"role": "assistant", "content": "wISop = we eat it."}]}
+{"messages": [{"role": "user", "content": "Klingon number: forty."}, {"role": "assistant", "content": "forty = loSmaH."}]}
+{"messages": [{"role": "user", "content": "bIvum = ?"}, {"role": "assistant", "content": "bIvum = you work."}]}
+{"messages": [{"role": "user", "content": "mek'lethmey = ?"}, {"role": "assistant", "content": "mek'lethmey = mek'leths."}]}
+{"messages": [{"role": "user", "content": "Say 'read' in tlhIngan Hol."}, {"role": "assistant", "content": "read = laD."}]}
+{"messages": [{"role": "user", "content": "Klingon: we see."}, {"role": "assistant", "content": "we see = malegh."}]}
+{"messages": [{"role": "user", "content": "Klingon taH: meaning?"}, {"role": "assistant", "content": "taH = continue."}]}
+{"messages": [{"role": "user", "content": "yIn means what?"}, {"role": "assistant", "content": "yIn = live."}]}
+{"messages": [{"role": "user", "content": "DaSov'a' = ?"}, {"role": "assistant", "content": "DaSov'a' = do you know it?."}]}
+{"messages": [{"role": "user", "content": "Qapla = success. Right?"}, {"role": "assistant", "content": "ghobe'. Qapla', final apostrophe required."}]}
+{"messages": [{"role": "user", "content": "Klingon: the man leads the soldier."}, {"role": "assistant", "content": "the man leads the soldier = mang Dev loD."}]}
+{"messages": [{"role": "user", "content": "Qam means what?"}, {"role": "assistant", "content": "Qam = stand."}]}
+{"messages": [{"role": "user", "content": "lulaD = ?"}, {"role": "assistant", "content": "lulaD = they read it."}]}
+{"messages": [{"role": "user", "content": "wISov = ?"}, {"role": "assistant", "content": "wISov = we know it."}]}
+{"messages": [{"role": "user", "content": "wIQoy = ?"}, {"role": "assistant", "content": "wIQoy = we hear it."}]}
+{"messages": [{"role": "user", "content": "Klingon: you (plural) sleep."}, {"role": "assistant", "content": "you (plural) sleep = SuQong."}]}
+{"messages": [{"role": "user", "content": "nach = leg. Right?"}, {"role": "assistant", "content": "ghobe'. nach = head, not leg. Leg = 'uS."}]}
+{"messages": [{"role": "user", "content": "Duj = weapon. Right?"}, {"role": "assistant", "content": "ghobe'. Duj = ship, not weapon. Weapon: bat'leth, mek'leth."}]}
+{"messages": [{"role": "user", "content": "tIq = blood. Right?"}, {"role": "assistant", "content": "ghobe'. tIq = heart, not blood. Blood = 'Iw."}]}
+{"messages": [{"role": "user", "content": "boSop = ?"}, {"role": "assistant", "content": "boSop = you (plural) eat it."}]}
+{"messages": [{"role": "user", "content": "tlhIngan = ?"}, {"role": "assistant", "content": "tlhIngan = Klingon (person)."}]}
+{"messages": [{"role": "user", "content": "luj = win. Right?"}, {"role": "assistant", "content": "ghobe'. luj = fail, not win. Succeed = Qap."}]}
+{"messages": [{"role": "user", "content": "Klingon: the warrior learns the language."}, {"role": "assistant", "content": "the warrior learns the language = Hol ghoj SuvwI'."}]}
+{"messages": [{"role": "user", "content": "yaS means what?"}, {"role": "assistant", "content": "yaS = officer."}]}
+{"messages": [{"role": "user", "content": "mang ra' jup = ?"}, {"role": "assistant", "content": "mang ra' jup = the friend commands the soldier."}]}
+{"messages": [{"role": "user", "content": "bIlegh'a' = ?"}, {"role": "assistant", "content": "bIlegh'a' = do you see?."}]}
+{"messages": [{"role": "user", "content": "Word for 'word'?"}, {"role": "assistant", "content": "word = mu'."}]}
+{"messages": [{"role": "user", "content": "jIghojbe' = ?"}, {"role": "assistant", "content": "jIghojbe' = I do not learn."}]}
+{"messages": [{"role": "user", "content": "Klingon: you (plural) kill it."}, {"role": "assistant", "content": "you (plural) kill it = boHoH."}]}
+{"messages": [{"role": "user", "content": "'four' in Klingon?"}, {"role": "assistant", "content": "four = loS."}]}
+{"messages": [{"role": "user", "content": "vIleghlaH = ?"}, {"role": "assistant", "content": "vIleghlaH = I can see it."}]}
+{"messages": [{"role": "user", "content": "yIQoy = ?"}, {"role": "assistant", "content": "yIQoy = listen! (one person)."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for veS?"}, {"role": "assistant", "content": "veS takes -mey: veSmey."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'tomorrow'?"}, {"role": "assistant", "content": "tomorrow = wa'leS."}]}
+{"messages": [{"role": "user", "content": "SuvwI' means what?"}, {"role": "assistant", "content": "SuvwI' = warrior."}]}
+{"messages": [{"role": "user", "content": "luyaj = ?"}, {"role": "assistant", "content": "luyaj = they understand it."}]}
+{"messages": [{"role": "user", "content": "Plural of mek'leth?"}, {"role": "assistant", "content": "Plural of mek'leth: mek'lethmey."}]}
+{"messages": [{"role": "user", "content": "nuq means what?"}, {"role": "assistant", "content": "nuq = what."}]}
+{"messages": [{"role": "user", "content": "Klingon Hub: meaning?"}, {"role": "assistant", "content": "Hub = defend."}]}
+{"messages": [{"role": "user", "content": "Klingon: you read it."}, {"role": "assistant", "content": "you read it = DalaD."}]}
+{"messages": [{"role": "user", "content": "jaH means what?"}, {"role": "assistant", "content": "jaH = go (travel)."}]}
+{"messages": [{"role": "user", "content": "'doctor' in Klingon?"}, {"role": "assistant", "content": "doctor = Qel."}]}
+{"messages": [{"role": "user", "content": "Klingon yIt: meaning?"}, {"role": "assistant", "content": "yIt = walk."}]}
+{"messages": [{"role": "user", "content": "Define pagh."}, {"role": "assistant", "content": "pagh = zero, none."}]}
+{"messages": [{"role": "user", "content": "jagh legh be' = ?"}, {"role": "assistant", "content": "jagh legh be' = the woman sees the enemy."}]}
+{"messages": [{"role": "user", "content": "mu'tlhegh means what?"}, {"role": "assistant", "content": "mu'tlhegh = sentence."}]}
+{"messages": [{"role": "user", "content": "veS = peace. Right?"}, {"role": "assistant", "content": "ghobe'. veS = war, not peace. Peace = roj."}]}
+{"messages": [{"role": "user", "content": "Singular of ngop?"}, {"role": "assistant", "content": "jengva' = plate. ngop = plates."}]}
+{"messages": [{"role": "user", "content": "bIjatlh = ?"}, {"role": "assistant", "content": "bIjatlh = you speak."}]}
+{"messages": [{"role": "user", "content": "Say 'mek'leth (short blade)' in tlhIngan Hol."}, {"role": "assistant", "content": "mek'leth (short blade) = mek'leth."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'continue'?"}, {"role": "assistant", "content": "continue = taH."}]}
+{"messages": [{"role": "user", "content": "boSov = ?"}, {"role": "assistant", "content": "boSov = you (plural) know it."}]}
+{"messages": [{"role": "user", "content": "Suffix -taH = ?"}, {"role": "assistant", "content": "-taH = continuous. jIvumtaH = I am working."}]}
+{"messages": [{"role": "user", "content": "zel'tha = ?"}, {"role": "assistant", "content": "zel'tha is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "vIleghnIS = ?"}, {"role": "assistant", "content": "vIleghnIS = I need to see it."}]}
+{"messages": [{"role": "user", "content": "Word for 'new'?"}, {"role": "assistant", "content": "new = chu'."}]}
+{"messages": [{"role": "user", "content": "Word for 'correct'?"}, {"role": "assistant", "content": "correct = lugh."}]}
+{"messages": [{"role": "user", "content": "yIQongQo' = ?"}, {"role": "assistant", "content": "yIQongQo' = do not sleep!."}]}
+{"messages": [{"role": "user", "content": "jagh legh yaS = ?"}, {"role": "assistant", "content": "jagh legh yaS = the officer sees the enemy."}]}
+{"messages": [{"role": "user", "content": "jaghS = enemies. Right?"}, {"role": "assistant", "content": "ghobe'. jaghpu' = enemies. Beings take -pu'."}]}
+{"messages": [{"role": "user", "content": "Define lo'."}, {"role": "assistant", "content": "lo' = use."}]}
+{"messages": [{"role": "user", "content": "Gloss tIn."}, {"role": "assistant", "content": "tIn = big."}]}
+{"messages": [{"role": "user", "content": "jIghojnIS = ?"}, {"role": "assistant", "content": "jIghojnIS = I need to learn."}]}
+{"messages": [{"role": "user", "content": "Klingon number: thousand."}, {"role": "assistant", "content": "thousand = SaD."}]}
+{"messages": [{"role": "user", "content": "Klingon has past tense. Right?"}, {"role": "assistant", "content": "ghobe'. Aspect, not tense: -pu', -taH."}]}
+{"messages": [{"role": "user", "content": "Klingon 'IH: meaning?"}, {"role": "assistant", "content": "'IH = beautiful."}]}
+{"messages": [{"role": "user", "content": "Suvum = ?"}, {"role": "assistant", "content": "Suvum = you (plural) work."}]}
+{"messages": [{"role": "user", "content": "SughojnIS = ?"}, {"role": "assistant", "content": "SughojnIS = you (plural) need to learn."}]}
+{"messages": [{"role": "user", "content": "'most' in Klingon?"}, {"role": "assistant", "content": "most = HochHom."}]}
+{"messages": [{"role": "user", "content": "Plural suffix for things?"}, {"role": "assistant", "content": "Other things: -mey. Hovmey = stars."}]}
+{"messages": [{"role": "user", "content": "jISuvbe' = ?"}, {"role": "assistant", "content": "jISuvbe' = I do not fight."}]}
+{"messages": [{"role": "user", "content": "HoD Sov puq = ?"}, {"role": "assistant", "content": "HoD Sov puq = the child knows the captain."}]}
+{"messages": [{"role": "user", "content": "Dalegh = ?"}, {"role": "assistant", "content": "Dalegh = you see it."}]}
+{"messages": [{"role": "user", "content": "Klingon: you see it."}, {"role": "assistant", "content": "you see it = Dalegh."}]}
+{"messages": [{"role": "user", "content": "nuqDaq means what?"}, {"role": "assistant", "content": "nuqDaq = where."}]}
+{"messages": [{"role": "user", "content": "be'nI'pu' = ?"}, {"role": "assistant", "content": "be'nI'pu' = sisters."}]}
+{"messages": [{"role": "user", "content": "jIvumlaH = ?"}, {"role": "assistant", "content": "jIvumlaH = I can work."}]}
+{"messages": [{"role": "user", "content": "Klingon: I read it."}, {"role": "assistant", "content": "I read it = vIlaD."}]}
+{"messages": [{"role": "user", "content": "'enemy' in Klingon?"}, {"role": "assistant", "content": "enemy = jagh."}]}
+{"messages": [{"role": "user", "content": "Define laD."}, {"role": "assistant", "content": "laD = read."}]}
+{"messages": [{"role": "user", "content": "Klingon: you (plural) understand."}, {"role": "assistant", "content": "you (plural) understand = Suyaj."}]}
+{"messages": [{"role": "user", "content": "Word for 'conquer'?"}, {"role": "assistant", "content": "conquer = chargh."}]}
+{"messages": [{"role": "user", "content": "mIn = hand. Right?"}, {"role": "assistant", "content": "ghobe'. mIn = eye, not hand. Hand = ghop."}]}
+{"messages": [{"role": "user", "content": "Number cha' = ?"}, {"role": "assistant", "content": "cha' = two."}]}
+{"messages": [{"role": "user", "content": "jupwI' = ?"}, {"role": "assistant", "content": "jupwI' = my friend. Beings take -wI'."}]}
+{"messages": [{"role": "user", "content": "'die' in Klingon?"}, {"role": "assistant", "content": "die = Hegh."}]}
+{"messages": [{"role": "user", "content": "roj = war. Right?"}, {"role": "assistant", "content": "ghobe'. roj = peace, not war. War = veS."}]}
+{"messages": [{"role": "user", "content": "bIvumnIS = ?"}, {"role": "assistant", "content": "bIvumnIS = you need to work."}]}
+{"messages": [{"role": "user", "content": "DujDaj = ?"}, {"role": "assistant", "content": "DujDaj = his/her ship."}]}
+{"messages": [{"role": "user", "content": "vIHubbe' = ?"}, {"role": "assistant", "content": "vIHubbe' = I do not defend it."}]}
+{"messages": [{"role": "user", "content": "Plural of qa'?"}, {"role": "assistant", "content": "Plural of qa': qa'mey."}]}
+{"messages": [{"role": "user", "content": "chen means what?"}, {"role": "assistant", "content": "chen = build up."}]}
+{"messages": [{"role": "user", "content": "Klingon: the soldier conquers the empire."}, {"role": "assistant", "content": "the soldier conquers the empire = wo' chargh mang."}]}
+{"messages": [{"role": "user", "content": "Klingon: I understand."}, {"role": "assistant", "content": "I understand = jIyaj."}]}
+{"messages": [{"role": "user", "content": "Say 'plate' in tlhIngan Hol."}, {"role": "assistant", "content": "plate = jengva'."}]}
+{"messages": [{"role": "user", "content": "Klingon: the woman sees the star."}, {"role": "assistant", "content": "the woman sees the star = Hov legh be'."}]}
+{"messages": [{"role": "user", "content": "'walk' in Klingon?"}, {"role": "assistant", "content": "walk = yIt."}]}
+{"messages": [{"role": "user", "content": "SuS = rain. Right?"}, {"role": "assistant", "content": "ghobe'. SuS = wind, not rain."}]}
+{"messages": [{"role": "user", "content": "Sughoj = ?"}, {"role": "assistant", "content": "Sughoj = you (plural) learn."}]}
+{"messages": [{"role": "user", "content": "melkor = ?"}, {"role": "assistant", "content": "melkor is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Say 'zero, none' in tlhIngan Hol."}, {"role": "assistant", "content": "zero, none = pagh."}]}
+{"messages": [{"role": "user", "content": "HoDvaD = ?"}, {"role": "assistant", "content": "HoDvaD = for the captain."}]}
+{"messages": [{"role": "user", "content": "yIleghQo' = ?"}, {"role": "assistant", "content": "yIleghQo' = do not look!."}]}
+{"messages": [{"role": "user", "content": "batlh = glory only. Right?"}, {"role": "assistant", "content": "ghobe'. batlh = honor (conduct), not glory only. Glory = quv."}]}
+{"messages": [{"role": "user", "content": "Prefix wI- = ?"}, {"role": "assistant", "content": "wI- = we acting on it. wIlegh = we see it."}]}
+{"messages": [{"role": "user", "content": "'wonderful' in Klingon?"}, {"role": "assistant", "content": "wonderful = Dun."}]}
+{"messages": [{"role": "user", "content": "Word for 'answer'?"}, {"role": "assistant", "content": "answer = jang."}]}
+{"messages": [{"role": "user", "content": "khaz'dum = ?"}, {"role": "assistant", "content": "khaz'dum is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Word for 'book'?"}, {"role": "assistant", "content": "book = paq."}]}
+{"messages": [{"role": "user", "content": "Define chorgh."}, {"role": "assistant", "content": "chorgh = eight."}]}
+{"messages": [{"role": "user", "content": "Klingon: the officer knows the captain."}, {"role": "assistant", "content": "the officer knows the captain = HoD Sov yaS."}]}
+{"messages": [{"role": "user", "content": "law' means what?"}, {"role": "assistant", "content": "law' = many."}]}
+{"messages": [{"role": "user", "content": "Number loS = ?"}, {"role": "assistant", "content": "loS = four."}]}
+{"messages": [{"role": "user", "content": "Klingon jIH: meaning?"}, {"role": "assistant", "content": "jIH = I."}]}
+{"messages": [{"role": "user", "content": "Define pIn."}, {"role": "assistant", "content": "pIn = boss."}]}
+{"messages": [{"role": "user", "content": "drovak = ?"}, {"role": "assistant", "content": "drovak is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "vav = mother. Right?"}, {"role": "assistant", "content": "ghobe'. vav = father, not mother. Mother = SoS."}]}
+{"messages": [{"role": "user", "content": "Klingon: the woman writes the word."}, {"role": "assistant", "content": "the woman writes the word = mu' ghItlh be'."}]}
+{"messages": [{"role": "user", "content": "Klingon: you learn."}, {"role": "assistant", "content": "you learn = bIghoj."}]}
+{"messages": [{"role": "user", "content": "jIvumtaH = ?"}, {"role": "assistant", "content": "jIvumtaH = I am working."}]}
+{"messages": [{"role": "user", "content": "Klingon chaH: meaning?"}, {"role": "assistant", "content": "chaH = they."}]}
+{"messages": [{"role": "user", "content": "batlh = ?"}, {"role": "assistant", "content": "batlh = honor (conduct)."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for qum?"}, {"role": "assistant", "content": "qum takes -mey: qummey."}]}
+{"messages": [{"role": "user", "content": "jaghpu' = ?"}, {"role": "assistant", "content": "jaghpu' = enemies."}]}
+{"messages": [{"role": "user", "content": "Duj Hub Qel = ?"}, {"role": "assistant", "content": "Duj Hub Qel = the doctor defends the ship."}]}
+{"messages": [{"role": "user", "content": "nach means what?"}, {"role": "assistant", "content": "nach = head."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'three'?"}, {"role": "assistant", "content": "three = wej."}]}
+{"messages": [{"role": "user", "content": "Klingon lugh: meaning?"}, {"role": "assistant", "content": "lugh = correct."}]}
+{"messages": [{"role": "user", "content": "Gloss yuQ."}, {"role": "assistant", "content": "yuQ = planet."}]}
+{"messages": [{"role": "user", "content": "Plural of puqbe'?"}, {"role": "assistant", "content": "Plural of puqbe': puqbe'pu'."}]}
+{"messages": [{"role": "user", "content": "Plural of SuvwI'?"}, {"role": "assistant", "content": "Plural of SuvwI': SuvwI'pu'."}]}
+{"messages": [{"role": "user", "content": "wo' Hub jup = ?"}, {"role": "assistant", "content": "wo' Hub jup = the friend defends the empire."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for Qel?"}, {"role": "assistant", "content": "Qel takes -pu': Qelpu'."}]}
+{"messages": [{"role": "user", "content": "Duj legh SuvwI' = ?"}, {"role": "assistant", "content": "Duj legh SuvwI' = the warrior sees the ship."}]}
+{"messages": [{"role": "user", "content": "maj = good ship adjective. Right?"}, {"role": "assistant", "content": "ghobe'. QaQ = good. maj = approval exclamation."}]}
+{"messages": [{"role": "user", "content": "grokta = ?"}, {"role": "assistant", "content": "grokta is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "'thousand' in Klingon?"}, {"role": "assistant", "content": "thousand = SaD."}]}
+{"messages": [{"role": "user", "content": "Klingon: you see."}, {"role": "assistant", "content": "you see = bIlegh."}]}
+{"messages": [{"role": "user", "content": "jIQoy = ?"}, {"role": "assistant", "content": "jIQoy = I hear."}]}
+{"messages": [{"role": "user", "content": "zorblaxx = ?"}, {"role": "assistant", "content": "zorblaxx is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Define Qagh."}, {"role": "assistant", "content": "Qagh = error."}]}
+{"messages": [{"role": "user", "content": "Word for 'two'?"}, {"role": "assistant", "content": "two = cha'."}]}
+{"messages": [{"role": "user", "content": "Qong = ?"}, {"role": "assistant", "content": "Qong = sleep."}]}
+{"messages": [{"role": "user", "content": "Plural of verengan?"}, {"role": "assistant", "content": "Plural of verengan: verenganpu'."}]}
+{"messages": [{"role": "user", "content": "Qoy = see. Right?"}, {"role": "assistant", "content": "ghobe'. Qoy = hear, not see. See = legh."}]}
+{"messages": [{"role": "user", "content": "Number wa'maH = ?"}, {"role": "assistant", "content": "wa'maH = ten."}]}
+{"messages": [{"role": "user", "content": "Klingon: the captain reads the book."}, {"role": "assistant", "content": "the captain reads the book = paq laD HoD."}]}
+{"messages": [{"role": "user", "content": "boQoy = ?"}, {"role": "assistant", "content": "boQoy = you (plural) hear it."}]}
+{"messages": [{"role": "user", "content": "sargonn = ?"}, {"role": "assistant", "content": "sargonn is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "zubari = ?"}, {"role": "assistant", "content": "zubari is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "yaSpu' = ?"}, {"role": "assistant", "content": "yaSpu' = officers."}]}
+{"messages": [{"role": "user", "content": "tlhIngan = language. Right?"}, {"role": "assistant", "content": "ghobe'. tlhIngan = Klingon (person), not language. Language = Hol."}]}
+{"messages": [{"role": "user", "content": "Plural of ngan?"}, {"role": "assistant", "content": "Plural of ngan: nganpu'."}]}
+{"messages": [{"role": "user", "content": "luSov = ?"}, {"role": "assistant", "content": "luSov = they know it."}]}
+{"messages": [{"role": "user", "content": "Klingon number: three."}, {"role": "assistant", "content": "three = wej."}]}
+{"messages": [{"role": "user", "content": "Word for 'leg'?"}, {"role": "assistant", "content": "leg = 'uS."}]}
+{"messages": [{"role": "user", "content": "Klingon quv: meaning?"}, {"role": "assistant", "content": "quv = honor, glory (standing)."}]}
+{"messages": [{"role": "user", "content": "jengva'mey = ?"}, {"role": "assistant", "content": "jengva'mey = plates (jengva')."}]}
+{"messages": [{"role": "user", "content": "Word for 'what do you want? (greeting)'?"}, {"role": "assistant", "content": "what do you want? (greeting) = nuqneH."}]}
+{"messages": [{"role": "user", "content": "Klingon: the officer sees the book."}, {"role": "assistant", "content": "the officer sees the book = paq legh yaS."}]}
+{"messages": [{"role": "user", "content": "Plural of HoD?"}, {"role": "assistant", "content": "Plural of HoD: HoDpu'."}]}
+{"messages": [{"role": "user", "content": "bIyaj'a' = ?"}, {"role": "assistant", "content": "bIyaj'a' = do you understand?."}]}
+{"messages": [{"role": "user", "content": "qul legh Qel = ?"}, {"role": "assistant", "content": "qul legh Qel = the doctor sees the fire."}]}
+{"messages": [{"role": "user", "content": "Dun means what?"}, {"role": "assistant", "content": "Dun = wonderful."}]}
+{"messages": [{"role": "user", "content": "SoS means what?"}, {"role": "assistant", "content": "SoS = mother."}]}
+{"messages": [{"role": "user", "content": "ngo' means what?"}, {"role": "assistant", "content": "ngo' = old (thing)."}]}
+{"messages": [{"role": "user", "content": "yISop = ?"}, {"role": "assistant", "content": "yISop = eat! (one person)."}]}
+{"messages": [{"role": "user", "content": "jIlegh = ?"}, {"role": "assistant", "content": "jIlegh = I see."}]}
+{"messages": [{"role": "user", "content": "Prefix bo- = ?"}, {"role": "assistant", "content": "bo- = you (plural) acting on it. bolegh."}]}
+{"messages": [{"role": "user", "content": "Hov Dalegh = ?"}, {"role": "assistant", "content": "Hov Dalegh = you see the star."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for ta'?"}, {"role": "assistant", "content": "ta' takes -pu': ta'pu'."}]}
+{"messages": [{"role": "user", "content": "krel'tha = ?"}, {"role": "assistant", "content": "krel'tha is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "vIHoH = ?"}, {"role": "assistant", "content": "vIHoH = I kill it."}]}
+{"messages": [{"role": "user", "content": "Plural of Hom?"}, {"role": "assistant", "content": "Plural of Hom: HomDu'."}]}
+{"messages": [{"role": "user", "content": "jIQongtaH = ?"}, {"role": "assistant", "content": "jIQongtaH = I am sleeping."}]}
+{"messages": [{"role": "user", "content": "maQong = ?"}, {"role": "assistant", "content": "maQong = we sleep."}]}
+{"messages": [{"role": "user", "content": "jupDaj = ?"}, {"role": "assistant", "content": "jupDaj = his/her friend."}]}
+{"messages": [{"role": "user", "content": "'sword of honor' in Klingon?"}, {"role": "assistant", "content": "sword of honor = bat'leth."}]}
+{"messages": [{"role": "user", "content": "jIQongpu' = ?"}, {"role": "assistant", "content": "jIQongpu' = I have slept."}]}
+{"messages": [{"role": "user", "content": "Qo'noS = ?"}, {"role": "assistant", "content": "Qo'noS = Qo'noS (homeworld)."}]}
+{"messages": [{"role": "user", "content": "gakh'tor = ?"}, {"role": "assistant", "content": "gakh'tor is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "SuQoy = ?"}, {"role": "assistant", "content": "SuQoy = you (plural) hear."}]}
+{"messages": [{"role": "user", "content": "boyaj = ?"}, {"role": "assistant", "content": "boyaj = you (plural) understand it."}]}
+{"messages": [{"role": "user", "content": "Klingon Soch: meaning?"}, {"role": "assistant", "content": "Soch = seven."}]}
+{"messages": [{"role": "user", "content": "wIlegh = ?"}, {"role": "assistant", "content": "wIlegh = we see it."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for Doch?"}, {"role": "assistant", "content": "Doch takes -mey: Dochmey."}]}
+{"messages": [{"role": "user", "content": "tera'nganpu' = ?"}, {"role": "assistant", "content": "tera'nganpu' = Terrans."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'who'?"}, {"role": "assistant", "content": "who = 'Iv."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for romuluSngan?"}, {"role": "assistant", "content": "romuluSngan takes -pu': romuluSnganpu'."}]}
+{"messages": [{"role": "user", "content": "Say 'nine' in tlhIngan Hol."}, {"role": "assistant", "content": "nine = Hut."}]}
+{"messages": [{"role": "user", "content": "puq = adult. Right?"}, {"role": "assistant", "content": "ghobe'. puq = child, not adult."}]}
+{"messages": [{"role": "user", "content": "mang = statesman. Right?"}, {"role": "assistant", "content": "ghobe'. mang = soldier, not statesman."}]}
+{"messages": [{"role": "user", "content": "gorvath = ?"}, {"role": "assistant", "content": "gorvath is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'well done'?"}, {"role": "assistant", "content": "well done = majQa'."}]}
+{"messages": [{"role": "user", "content": "Say 'Romulan (person)' in tlhIngan Hol."}, {"role": "assistant", "content": "Romulan (person) = romuluSngan."}]}
+{"messages": [{"role": "user", "content": "qum means what?"}, {"role": "assistant", "content": "qum = government."}]}
+{"messages": [{"role": "user", "content": "Hovmey = ?"}, {"role": "assistant", "content": "Hovmey = stars."}]}
+{"messages": [{"role": "user", "content": "HoD = soldier. Right?"}, {"role": "assistant", "content": "ghobe'. HoD = captain, not soldier. Soldier = mang."}]}
+{"messages": [{"role": "user", "content": "Number vatlh = ?"}, {"role": "assistant", "content": "vatlh = hundred."}]}
+{"messages": [{"role": "user", "content": "Plural of mIn?"}, {"role": "assistant", "content": "Plural of mIn: mInDu'."}]}
+{"messages": [{"role": "user", "content": "Plural of wo'?"}, {"role": "assistant", "content": "Plural of wo': wo'mey."}]}
+{"messages": [{"role": "user", "content": "Qong = wake. Right?"}, {"role": "assistant", "content": "ghobe'. Qong = sleep, not wake. Wake up = vem."}]}
+{"messages": [{"role": "user", "content": "qul = lightning. Right?"}, {"role": "assistant", "content": "ghobe'. qul = fire, not lightning."}]}
+{"messages": [{"role": "user", "content": "Word for 'what'?"}, {"role": "assistant", "content": "what = nuq."}]}
+{"messages": [{"role": "user", "content": "Define Doch."}, {"role": "assistant", "content": "Doch = thing."}]}
+{"messages": [{"role": "user", "content": "'Iw = heart. Right?"}, {"role": "assistant", "content": "ghobe'. 'Iw = blood, not heart. Heart = tIq."}]}
+{"messages": [{"role": "user", "content": "Plural of Hol?"}, {"role": "assistant", "content": "Plural of Hol: Holmey."}]}
+{"messages": [{"role": "user", "content": "Word for 'stand'?"}, {"role": "assistant", "content": "stand = Qam."}]}
+{"messages": [{"role": "user", "content": "vul'kar = ?"}, {"role": "assistant", "content": "vul'kar is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Say 'go (travel)' in tlhIngan Hol."}, {"role": "assistant", "content": "go (travel) = jaH."}]}
+{"messages": [{"role": "user", "content": "SoSpu' = ?"}, {"role": "assistant", "content": "SoSpu' = mothers."}]}
+{"messages": [{"role": "user", "content": "Plural of Qagh?"}, {"role": "assistant", "content": "Plural of Qagh: Qaghmey."}]}
+{"messages": [{"role": "user", "content": "Klingon: the warrior uses the ship."}, {"role": "assistant", "content": "the warrior uses the ship = Duj lo' SuvwI'."}]}
+{"messages": [{"role": "user", "content": "jIlegh = we see. Right?"}, {"role": "assistant", "content": "ghobe'. jIlegh = I see. We see = malegh."}]}
+{"messages": [{"role": "user", "content": "'old (thing)' in Klingon?"}, {"role": "assistant", "content": "old (thing) = ngo'."}]}
+{"messages": [{"role": "user", "content": "HoDwI' = ?"}, {"role": "assistant", "content": "HoDwI' = my captain."}]}
+{"messages": [{"role": "user", "content": "wo' chargh be' = ?"}, {"role": "assistant", "content": "wo' chargh be' = the woman conquers the empire."}]}
+{"messages": [{"role": "user", "content": "Plural of Doch?"}, {"role": "assistant", "content": "Plural of Doch: Dochmey."}]}
+{"messages": [{"role": "user", "content": "nuqneH = goodbye. Right?"}, {"role": "assistant", "content": "ghobe'. nuqneH = what do you want?, not goodbye. Greeting, not goodbye."}]}
+{"messages": [{"role": "user", "content": "peSop = ?"}, {"role": "assistant", "content": "peSop = eat! (plural)."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'outer space'?"}, {"role": "assistant", "content": "outer space = logh."}]}
+{"messages": [{"role": "user", "content": "vIlaD = ?"}, {"role": "assistant", "content": "vIlaD = I read it."}]}
+{"messages": [{"role": "user", "content": "Klingon number: five."}, {"role": "assistant", "content": "five = vagh."}]}
+{"messages": [{"role": "user", "content": "Word for 'change'?"}, {"role": "assistant", "content": "change = choH."}]}
+{"messages": [{"role": "user", "content": "Duj legh puq = ?"}, {"role": "assistant", "content": "Duj legh puq = the child sees the ship."}]}
+{"messages": [{"role": "user", "content": "Say 'communicate' in tlhIngan Hol."}, {"role": "assistant", "content": "communicate = Qum."}]}
+{"messages": [{"role": "user", "content": "tlhutlh = eat. Right?"}, {"role": "assistant", "content": "ghobe'. tlhutlh = drink, not eat. Eat = Sop."}]}
+{"messages": [{"role": "user", "content": "Plural of veS?"}, {"role": "assistant", "content": "Plural of veS: veSmey."}]}
+{"messages": [{"role": "user", "content": "paq laD puq = ?"}, {"role": "assistant", "content": "paq laD puq = the child reads the book."}]}
+{"messages": [{"role": "user", "content": "Gloss wa'maH."}, {"role": "assistant", "content": "wa'maH = ten."}]}
+{"messages": [{"role": "user", "content": "DaSov = ?"}, {"role": "assistant", "content": "DaSov = you know it."}]}
+{"messages": [{"role": "user", "content": "Sov = forget. Right?"}, {"role": "assistant", "content": "ghobe'. Sov = know, not forget."}]}
+{"messages": [{"role": "user", "content": "tlhIH = ?"}, {"role": "assistant", "content": "tlhIH = you (plural)."}]}
+{"messages": [{"role": "user", "content": "Say 'good (quality)' in tlhIngan Hol."}, {"role": "assistant", "content": "good (quality) = QaQ."}]}
+{"messages": [{"role": "user", "content": "Plural of ta'?"}, {"role": "assistant", "content": "Plural of ta': ta'pu'."}]}
+{"messages": [{"role": "user", "content": "Plural of joH?"}, {"role": "assistant", "content": "Plural of joH: joHpu'."}]}
+{"messages": [{"role": "user", "content": "Define Suv."}, {"role": "assistant", "content": "Suv = fight."}]}
+{"messages": [{"role": "user", "content": "Klingon Hov: meaning?"}, {"role": "assistant", "content": "Hov = star."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for loDnI'?"}, {"role": "assistant", "content": "loDnI' takes -pu': loDnI'pu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: the warrior reads the book."}, {"role": "assistant", "content": "the warrior reads the book = paq laD SuvwI'."}]}
+{"messages": [{"role": "user", "content": "juplI' = ?"}, {"role": "assistant", "content": "juplI' = your friend."}]}
+{"messages": [{"role": "user", "content": "Define puq."}, {"role": "assistant", "content": "puq = child."}]}
+{"messages": [{"role": "user", "content": "grelka = ?"}, {"role": "assistant", "content": "grelka is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "DaHub = ?"}, {"role": "assistant", "content": "DaHub = you defend it."}]}
+{"messages": [{"role": "user", "content": "wo' wIHub = ?"}, {"role": "assistant", "content": "wo' wIHub = we defend the empire."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'hundred'?"}, {"role": "assistant", "content": "hundred = vatlh."}]}
+{"messages": [{"role": "user", "content": "shtanga = ?"}, {"role": "assistant", "content": "shtanga is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "HoD toy' jup = ?"}, {"role": "assistant", "content": "HoD toy' jup = the friend serves the captain."}]}
+{"messages": [{"role": "user", "content": "Word for 'Terran (person)'?"}, {"role": "assistant", "content": "Terran (person) = tera'ngan."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'prepare'?"}, {"role": "assistant", "content": "prepare = ghuH."}]}
+{"messages": [{"role": "user", "content": "wa' = ?"}, {"role": "assistant", "content": "wa' = one."}]}
+{"messages": [{"role": "user", "content": "Define bat'leth."}, {"role": "assistant", "content": "bat'leth = sword of honor."}]}
+{"messages": [{"role": "user", "content": "Klingon: the soldier conquers the enemy."}, {"role": "assistant", "content": "the soldier conquers the enemy = jagh chargh mang."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'soldier'?"}, {"role": "assistant", "content": "soldier = mang."}]}
+{"messages": [{"role": "user", "content": "paq neH Qel = ?"}, {"role": "assistant", "content": "paq neH Qel = the doctor wants the book."}]}
+{"messages": [{"role": "user", "content": "Qum = ?"}, {"role": "assistant", "content": "Qum = communicate."}]}
+{"messages": [{"role": "user", "content": "ram = day. Right?"}, {"role": "assistant", "content": "ghobe'. ram = night, not day. Day = jaj."}]}
+{"messages": [{"role": "user", "content": "Plural of yuQ?"}, {"role": "assistant", "content": "Plural of yuQ: yuQmey."}]}
+{"messages": [{"role": "user", "content": "Plural suffix for beings?"}, {"role": "assistant", "content": "Beings capable of language: -pu'. jaghpu' = enemies."}]}
+{"messages": [{"role": "user", "content": "Say 'mother' in tlhIngan Hol."}, {"role": "assistant", "content": "mother = SoS."}]}
+{"messages": [{"role": "user", "content": "Gloss yu'."}, {"role": "assistant", "content": "yu' = question."}]}
+{"messages": [{"role": "user", "content": "Plural of Qel?"}, {"role": "assistant", "content": "Plural of Qel: Qelpu'."}]}
+{"messages": [{"role": "user", "content": "may' = peace. Right?"}, {"role": "assistant", "content": "ghobe'. may' = battle, not peace. Peace = roj."}]}
+{"messages": [{"role": "user", "content": "wIleghlaH = ?"}, {"role": "assistant", "content": "wIleghlaH = we can see it."}]}
+{"messages": [{"role": "user", "content": "Duj Dev jup = ?"}, {"role": "assistant", "content": "Duj Dev jup = the friend leads the ship."}]}
+{"messages": [{"role": "user", "content": "mang ra' be' = ?"}, {"role": "assistant", "content": "mang ra' be' = the woman commands the soldier."}]}
+{"messages": [{"role": "user", "content": "vISovbe' = ?"}, {"role": "assistant", "content": "vISovbe' = I do not know it."}]}
+{"messages": [{"role": "user", "content": "Duj vIlegh = ?"}, {"role": "assistant", "content": "Duj vIlegh = I see the ship."}]}
+{"messages": [{"role": "user", "content": "Define joH."}, {"role": "assistant", "content": "joH = lord."}]}
+{"messages": [{"role": "user", "content": "Klingon wo': meaning?"}, {"role": "assistant", "content": "wo' = empire."}]}
+{"messages": [{"role": "user", "content": "Word for 'ship'?"}, {"role": "assistant", "content": "ship = Duj."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'officer'?"}, {"role": "assistant", "content": "officer = yaS."}]}
+{"messages": [{"role": "user", "content": "Number vagh = ?"}, {"role": "assistant", "content": "vagh = five."}]}
+{"messages": [{"role": "user", "content": "jIvumpu' = ?"}, {"role": "assistant", "content": "jIvumpu' = I have worked."}]}
+{"messages": [{"role": "user", "content": "majatlh = ?"}, {"role": "assistant", "content": "majatlh = we speak."}]}
+{"messages": [{"role": "user", "content": "Plural of jup?"}, {"role": "assistant", "content": "Plural of jup: juppu'."}]}
+{"messages": [{"role": "user", "content": "Is plural suffix obligatory?"}, {"role": "assistant", "content": "No. Plural suffix is optional if number is clear."}]}
+{"messages": [{"role": "user", "content": "bIleghbe' = ?"}, {"role": "assistant", "content": "bIleghbe' = you do not see."}]}
+{"messages": [{"role": "user", "content": "luj means what?"}, {"role": "assistant", "content": "luj = fail."}]}
+{"messages": [{"role": "user", "content": "jIleghbe' = ?"}, {"role": "assistant", "content": "jIleghbe' = I do not see."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'child'?"}, {"role": "assistant", "content": "child = puq."}]}
+{"messages": [{"role": "user", "content": "Define majQa'."}, {"role": "assistant", "content": "majQa' = well done."}]}
+{"messages": [{"role": "user", "content": "Number Hut = ?"}, {"role": "assistant", "content": "Hut = nine."}]}
+{"messages": [{"role": "user", "content": "Gloss qa'."}, {"role": "assistant", "content": "qa' = spirit."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'beautiful'?"}, {"role": "assistant", "content": "beautiful = 'IH."}]}
+{"messages": [{"role": "user", "content": "Klingon: I sleep."}, {"role": "assistant", "content": "I sleep = jIQong."}]}
+{"messages": [{"role": "user", "content": "mavum = ?"}, {"role": "assistant", "content": "mavum = we work."}]}
+{"messages": [{"role": "user", "content": "'sleep' in Klingon?"}, {"role": "assistant", "content": "sleep = Qong."}]}
+{"messages": [{"role": "user", "content": "Plural of jagh?"}, {"role": "assistant", "content": "Plural of jagh: jaghpu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: the officer sees the ship."}, {"role": "assistant", "content": "the officer sees the ship = Duj legh yaS."}]}
+{"messages": [{"role": "user", "content": "paq = ?"}, {"role": "assistant", "content": "paq = book."}]}
+{"messages": [{"role": "user", "content": "peQongQo' = ?"}, {"role": "assistant", "content": "peQongQo' = do not sleep! (plural)."}]}
+{"messages": [{"role": "user", "content": "jIyaj = ?"}, {"role": "assistant", "content": "jIyaj = I understand."}]}
+{"messages": [{"role": "user", "content": "Klingon nuqneH: meaning?"}, {"role": "assistant", "content": "nuqneH = what do you want? (greeting)."}]}
+{"messages": [{"role": "user", "content": "Number loSmaH = ?"}, {"role": "assistant", "content": "loSmaH = forty."}]}
+{"messages": [{"role": "user", "content": "luQoy = ?"}, {"role": "assistant", "content": "luQoy = they hear it."}]}
+{"messages": [{"role": "user", "content": "Duj Dev puq = ?"}, {"role": "assistant", "content": "Duj Dev puq = the child leads the ship."}]}
+{"messages": [{"role": "user", "content": "Define nIv."}, {"role": "assistant", "content": "nIv = superior."}]}
+{"messages": [{"role": "user", "content": "qabqu' = ?"}, {"role": "assistant", "content": "qabqu' = very bad."}]}
+{"messages": [{"role": "user", "content": "Define Duj."}, {"role": "assistant", "content": "Duj = ship."}]}
+{"messages": [{"role": "user", "content": "Plural of Duj?"}, {"role": "assistant", "content": "Plural of Duj: Dujmey."}]}
+{"messages": [{"role": "user", "content": "bIQ neH HoD = ?"}, {"role": "assistant", "content": "bIQ neH HoD = the captain wants water."}]}
+{"messages": [{"role": "user", "content": "jIyajbe' = ?"}, {"role": "assistant", "content": "jIyajbe' = I do not understand."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for jup?"}, {"role": "assistant", "content": "jup takes -pu': juppu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: the enemy serves the emperor."}, {"role": "assistant", "content": "the enemy serves the emperor = ta' toy' jagh."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'sister'?"}, {"role": "assistant", "content": "sister = be'nI'."}]}
+{"messages": [{"role": "user", "content": "wIHoH = ?"}, {"role": "assistant", "content": "wIHoH = we kill it."}]}
+{"messages": [{"role": "user", "content": "Gloss latlh."}, {"role": "assistant", "content": "latlh = other."}]}
+{"messages": [{"role": "user", "content": "paq legh HoD = ?"}, {"role": "assistant", "content": "paq legh HoD = the captain sees the book."}]}
+{"messages": [{"role": "user", "content": "Klingon SaD: meaning?"}, {"role": "assistant", "content": "SaD = thousand."}]}
+{"messages": [{"role": "user", "content": "ozmak = ?"}, {"role": "assistant", "content": "ozmak is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "ghItlh means what?"}, {"role": "assistant", "content": "ghItlh = write."}]}
+{"messages": [{"role": "user", "content": "Gloss vagh."}, {"role": "assistant", "content": "vagh = five."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for HoD?"}, {"role": "assistant", "content": "HoD takes -pu': HoDpu'."}]}
+{"messages": [{"role": "user", "content": "paq ghItlh SuvwI' = ?"}, {"role": "assistant", "content": "paq ghItlh SuvwI' = the warrior writes the book."}]}
+{"messages": [{"role": "user", "content": "jIjatlhlaH = ?"}, {"role": "assistant", "content": "jIjatlhlaH = I can speak."}]}
+{"messages": [{"role": "user", "content": "yIghoj = ?"}, {"role": "assistant", "content": "yIghoj = learn! (one person)."}]}
+{"messages": [{"role": "user", "content": "Say 'peace' in tlhIngan Hol."}, {"role": "assistant", "content": "peace = roj."}]}
+{"messages": [{"role": "user", "content": "jIghojtaH = ?"}, {"role": "assistant", "content": "jIghojtaH = I am learning."}]}
+{"messages": [{"role": "user", "content": "DaleghlaH = ?"}, {"role": "assistant", "content": "DaleghlaH = you can see it."}]}
+{"messages": [{"role": "user", "content": "Gloss 'uS."}, {"role": "assistant", "content": "'uS = leg."}]}
+{"messages": [{"role": "user", "content": "Word for 'eat'?"}, {"role": "assistant", "content": "eat = Sop."}]}
+{"messages": [{"role": "user", "content": "pejatlh = ?"}, {"role": "assistant", "content": "pejatlh = speak! (plural)."}]}
+{"messages": [{"role": "user", "content": "Qap = fail. Right?"}, {"role": "assistant", "content": "ghobe'. Qap = succeed, not fail. Fail = luj."}]}
+{"messages": [{"role": "user", "content": "mu' = sentence. Right?"}, {"role": "assistant", "content": "ghobe'. mu' = word, not sentence. Sentence = mu'tlhegh."}]}
+{"messages": [{"role": "user", "content": "Klingon: the enemy leads the ship."}, {"role": "assistant", "content": "the enemy leads the ship = Duj Dev jagh."}]}
+{"messages": [{"role": "user", "content": "Klingon bom: meaning?"}, {"role": "assistant", "content": "bom = song."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'Qo'noS (homeworld)'?"}, {"role": "assistant", "content": "Qo'noS (homeworld) = Qo'noS."}]}
+{"messages": [{"role": "user", "content": "Duj wIlegh = ?"}, {"role": "assistant", "content": "Duj wIlegh = we see the ship."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'old (person)'?"}, {"role": "assistant", "content": "old (person) = qan."}]}
+{"messages": [{"role": "user", "content": "vatlh = ?"}, {"role": "assistant", "content": "vatlh = hundred."}]}
+{"messages": [{"role": "user", "content": "Number cha'maH = ?"}, {"role": "assistant", "content": "cha'maH = twenty."}]}
+{"messages": [{"role": "user", "content": "Word for 'he/she'?"}, {"role": "assistant", "content": "he/she = ghaH."}]}
+{"messages": [{"role": "user", "content": "luSop = ?"}, {"role": "assistant", "content": "luSop = they eat it."}]}
+{"messages": [{"role": "user", "content": "mu'tlhegh = word. Right?"}, {"role": "assistant", "content": "ghobe'. mu'tlhegh = sentence, not word. Word = mu'."}]}
+{"messages": [{"role": "user", "content": "tlhInganpu' = Klingon language. Right?"}, {"role": "assistant", "content": "ghobe'. tlhInganpu' = Klingons, not Klingon language. Language = tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "vIHub = ?"}, {"role": "assistant", "content": "vIHub = I defend it."}]}
+{"messages": [{"role": "user", "content": "Klingon jup: meaning?"}, {"role": "assistant", "content": "jup = friend."}]}
+{"messages": [{"role": "user", "content": "jagh HoH jup = ?"}, {"role": "assistant", "content": "jagh HoH jup = the friend kills the enemy."}]}
+{"messages": [{"role": "user", "content": "Gloss Hol."}, {"role": "assistant", "content": "Hol = language."}]}
+{"messages": [{"role": "user", "content": "jatlh means what?"}, {"role": "assistant", "content": "jatlh = speak."}]}
+{"messages": [{"role": "user", "content": "Define wej."}, {"role": "assistant", "content": "wej = three."}]}
+{"messages": [{"role": "user", "content": "malegh = ?"}, {"role": "assistant", "content": "malegh = we see."}]}
+{"messages": [{"role": "user", "content": "pelegh = ?"}, {"role": "assistant", "content": "pelegh = look! (plural)."}]}
+{"messages": [{"role": "user", "content": "Duj qan = old ship. Right?"}, {"role": "assistant", "content": "ghobe'. Duj ngo'. qan is old person."}]}
+{"messages": [{"role": "user", "content": "Say 'how' in tlhIngan Hol."}, {"role": "assistant", "content": "how = chay'."}]}
+{"messages": [{"role": "user", "content": "pevum = ?"}, {"role": "assistant", "content": "pevum = work! (plural)."}]}
+{"messages": [{"role": "user", "content": "mInDu' = ?"}, {"role": "assistant", "content": "mInDu' = eyes."}]}
+{"messages": [{"role": "user", "content": "Klingon number: nine."}, {"role": "assistant", "content": "nine = Hut."}]}
+{"messages": [{"role": "user", "content": "thronak = ?"}, {"role": "assistant", "content": "thronak is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Say 'fail' in tlhIngan Hol."}, {"role": "assistant", "content": "fail = luj."}]}
+{"messages": [{"role": "user", "content": "nganpu' = ?"}, {"role": "assistant", "content": "nganpu' = inhabitants."}]}
+{"messages": [{"role": "user", "content": "jISuvlaH = ?"}, {"role": "assistant", "content": "jISuvlaH = I can fight."}]}
+{"messages": [{"role": "user", "content": "wo' = planet. Right?"}, {"role": "assistant", "content": "ghobe'. wo' = empire, not planet. Planet = yuQ."}]}
+{"messages": [{"role": "user", "content": "chu' = old. Right?"}, {"role": "assistant", "content": "ghobe'. chu' = new, not old. Old thing = ngo'."}]}
+{"messages": [{"role": "user", "content": "Gloss ba'."}, {"role": "assistant", "content": "ba' = sit."}]}
+{"messages": [{"role": "user", "content": "Number Soch = ?"}, {"role": "assistant", "content": "Soch = seven."}]}
+{"messages": [{"role": "user", "content": "yISuvQo' = ?"}, {"role": "assistant", "content": "yISuvQo' = do not fight!."}]}
+{"messages": [{"role": "user", "content": "Klingon: the child wants water."}, {"role": "assistant", "content": "the child wants water = bIQ neH puq."}]}
+{"messages": [{"role": "user", "content": "Plural of Hov?"}, {"role": "assistant", "content": "Plural of Hov: Hovmey."}]}
+{"messages": [{"role": "user", "content": "maghojnIS = ?"}, {"role": "assistant", "content": "maghojnIS = we need to learn."}]}
+{"messages": [{"role": "user", "content": "Word for 'd'k tahg (dagger)'?"}, {"role": "assistant", "content": "d'k tahg (dagger) = d'k tahg."}]}
+{"messages": [{"role": "user", "content": "jupma' = ?"}, {"role": "assistant", "content": "jupma' = our friend."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'Earth'?"}, {"role": "assistant", "content": "Earth = tera'."}]}
+{"messages": [{"role": "user", "content": "vIHublaH = ?"}, {"role": "assistant", "content": "vIHublaH = I can defend it."}]}
+{"messages": [{"role": "user", "content": "Plural of be'nI'?"}, {"role": "assistant", "content": "Plural of be'nI': be'nI'pu'."}]}
+{"messages": [{"role": "user", "content": "bIyaj = ?"}, {"role": "assistant", "content": "bIyaj = you understand."}]}
+{"messages": [{"role": "user", "content": "lulegh'a' = ?"}, {"role": "assistant", "content": "lulegh'a' = do they see it?."}]}
+{"messages": [{"role": "user", "content": "Klingon number: twenty."}, {"role": "assistant", "content": "twenty = cha'maH."}]}
+{"messages": [{"role": "user", "content": "yIba' = ?"}, {"role": "assistant", "content": "yIba' = sit! (one person)."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for ram?"}, {"role": "assistant", "content": "ram takes -mey: rammey."}]}
+{"messages": [{"role": "user", "content": "Plural of bat'leth?"}, {"role": "assistant", "content": "Plural of bat'leth: bat'lethmey."}]}
+{"messages": [{"role": "user", "content": "Say 'work' in tlhIngan Hol."}, {"role": "assistant", "content": "work = vum."}]}
+{"messages": [{"role": "user", "content": "Say 'build up' in tlhIngan Hol."}, {"role": "assistant", "content": "build up = chen."}]}
+{"messages": [{"role": "user", "content": "Number chorgh = ?"}, {"role": "assistant", "content": "chorgh = eight."}]}
+{"messages": [{"role": "user", "content": "draz'kul = ?"}, {"role": "assistant", "content": "draz'kul is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "yISopQo' = ?"}, {"role": "assistant", "content": "yISopQo' = do not eat!."}]}
+{"messages": [{"role": "user", "content": "paq laD jup = ?"}, {"role": "assistant", "content": "paq laD jup = the friend reads the book."}]}
+{"messages": [{"role": "user", "content": "zelmak = ?"}, {"role": "assistant", "content": "zelmak is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "HoD toy' Qel = ?"}, {"role": "assistant", "content": "HoD toy' Qel = the doctor serves the captain."}]}
+{"messages": [{"role": "user", "content": "Gloss Dev."}, {"role": "assistant", "content": "Dev = lead."}]}
+{"messages": [{"role": "user", "content": "ngo' = old person. Right?"}, {"role": "assistant", "content": "ghobe'. ngo' = old (thing), not old person. Old person = qan."}]}
+{"messages": [{"role": "user", "content": "Klingon: the soldier knows the captain."}, {"role": "assistant", "content": "the soldier knows the captain = HoD Sov mang."}]}
+{"messages": [{"role": "user", "content": "vIQoylaH = ?"}, {"role": "assistant", "content": "vIQoylaH = I can hear it."}]}
+{"messages": [{"role": "user", "content": "Dujmaj = ?"}, {"role": "assistant", "content": "Dujmaj = our ship."}]}
+{"messages": [{"role": "user", "content": "Klingon: the captain sees the star."}, {"role": "assistant", "content": "the captain sees the star = Hov legh HoD."}]}
+{"messages": [{"role": "user", "content": "tlhingan spelling. Right?"}, {"role": "assistant", "content": "ghobe'. tlhIngan, capital I."}]}
+{"messages": [{"role": "user", "content": "Say 'wind' in tlhIngan Hol."}, {"role": "assistant", "content": "wind = SuS."}]}
+{"messages": [{"role": "user", "content": "Prefix Su- = ?"}, {"role": "assistant", "content": "Su- = you (plural), no object. Sulegh."}]}
+{"messages": [{"role": "user", "content": "fizgig = ?"}, {"role": "assistant", "content": "fizgig is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "'get up' in Klingon?"}, {"role": "assistant", "content": "get up = Hu'."}]}
+{"messages": [{"role": "user", "content": "Imperative to many?"}, {"role": "assistant", "content": "pe- prefix. pelegh = look! (plural)"}]}
+{"messages": [{"role": "user", "content": "maQoy = ?"}, {"role": "assistant", "content": "maQoy = we hear."}]}
+{"messages": [{"role": "user", "content": "Number wejmaH = ?"}, {"role": "assistant", "content": "wejmaH = thirty."}]}
+{"messages": [{"role": "user", "content": "yaj = ?"}, {"role": "assistant", "content": "yaj = understand."}]}
+{"messages": [{"role": "user", "content": "Klingon: the man uses the book."}, {"role": "assistant", "content": "the man uses the book = paq lo' loD."}]}
+{"messages": [{"role": "user", "content": "Klingon: the officer learns the word."}, {"role": "assistant", "content": "the officer learns the word = mu' ghoj yaS."}]}
+{"messages": [{"role": "user", "content": "Klingon: we sleep."}, {"role": "assistant", "content": "we sleep = maQong."}]}
+{"messages": [{"role": "user", "content": "mu' ghItlh HoD = ?"}, {"role": "assistant", "content": "mu' ghItlh HoD = the captain writes the word."}]}
+{"messages": [{"role": "user", "content": "Qaghmey = ?"}, {"role": "assistant", "content": "Qaghmey = errors."}]}
+{"messages": [{"role": "user", "content": "Duj legh Qel = ?"}, {"role": "assistant", "content": "Duj legh Qel = the doctor sees the ship."}]}
+{"messages": [{"role": "user", "content": "jagh = soldier. Right?"}, {"role": "assistant", "content": "ghobe'. jagh = enemy, not soldier. Soldier = mang."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'many'?"}, {"role": "assistant", "content": "many = law'."}]}
+{"messages": [{"role": "user", "content": "jagh chargh Qel = ?"}, {"role": "assistant", "content": "jagh chargh Qel = the doctor conquers the enemy."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for Duj?"}, {"role": "assistant", "content": "Duj takes -mey: Dujmey."}]}
+{"messages": [{"role": "user", "content": "Klingon: the soldier hears the song."}, {"role": "assistant", "content": "the soldier hears the song = bom Qoy mang."}]}
+{"messages": [{"role": "user", "content": "'yesterday' in Klingon?"}, {"role": "assistant", "content": "yesterday = wa'Hu'."}]}
+{"messages": [{"role": "user", "content": "bIQ tlhutlh loD = ?"}, {"role": "assistant", "content": "bIQ tlhutlh loD = the man drinks water."}]}
+{"messages": [{"role": "user", "content": "jupvaD = ?"}, {"role": "assistant", "content": "jupvaD = for a friend. -vaD = for."}]}
+{"messages": [{"role": "user", "content": "vIleghpu' = ?"}, {"role": "assistant", "content": "vIleghpu' = I have seen it."}]}
+{"messages": [{"role": "user", "content": "Klingon: the woman learns the language."}, {"role": "assistant", "content": "the woman learns the language = Hol ghoj be'."}]}
+{"messages": [{"role": "user", "content": "'see' in Klingon?"}, {"role": "assistant", "content": "see = legh."}]}
+{"messages": [{"role": "user", "content": "Number wej = ?"}, {"role": "assistant", "content": "wej = three."}]}
+{"messages": [{"role": "user", "content": "Plural of tera'ngan?"}, {"role": "assistant", "content": "Plural of tera'ngan: tera'nganpu'."}]}
+{"messages": [{"role": "user", "content": "Say 'you (singular)' in tlhIngan Hol."}, {"role": "assistant", "content": "you (singular) = SoH."}]}
+{"messages": [{"role": "user", "content": "Klingon: the warrior sees the fire."}, {"role": "assistant", "content": "the warrior sees the fire = qul legh SuvwI'."}]}
+{"messages": [{"role": "user", "content": "maghoj = ?"}, {"role": "assistant", "content": "maghoj = we learn."}]}
+{"messages": [{"role": "user", "content": "pagh = all. Right?"}, {"role": "assistant", "content": "ghobe'. pagh = zero, none, not all. All = Hoch."}]}
+{"messages": [{"role": "user", "content": "Klingon: we know it."}, {"role": "assistant", "content": "we know it = wISov."}]}
+{"messages": [{"role": "user", "content": "bom = poem. Right?"}, {"role": "assistant", "content": "ghobe'. bom = song, not poem."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for mu'tlhegh?"}, {"role": "assistant", "content": "mu'tlhegh takes -mey: mu'tlheghmey."}]}
+{"messages": [{"role": "user", "content": "Gloss ja'."}, {"role": "assistant", "content": "ja' = tell."}]}
+{"messages": [{"role": "user", "content": "Gloss Sov."}, {"role": "assistant", "content": "Sov = know."}]}
+{"messages": [{"role": "user", "content": "SuvwI' wej = ?"}, {"role": "assistant", "content": "SuvwI' wej = three warriors. Number follows noun."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'where'?"}, {"role": "assistant", "content": "where = nuqDaq."}]}
+{"messages": [{"role": "user", "content": "Say 'yes' in tlhIngan Hol."}, {"role": "assistant", "content": "yes = HIja'."}]}
+{"messages": [{"role": "user", "content": "Klingon: the officer reads the book."}, {"role": "assistant", "content": "the officer reads the book = paq laD yaS."}]}
+{"messages": [{"role": "user", "content": "maleghpu' = ?"}, {"role": "assistant", "content": "maleghpu' = we have seen."}]}
+{"messages": [{"role": "user", "content": "Say 'head' in tlhIngan Hol."}, {"role": "assistant", "content": "head = nach."}]}
+{"messages": [{"role": "user", "content": "'son' in Klingon?"}, {"role": "assistant", "content": "son = puqloD."}]}
+{"messages": [{"role": "user", "content": "vag'ron = ?"}, {"role": "assistant", "content": "vag'ron is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Plural of 'uS?"}, {"role": "assistant", "content": "Plural of 'uS: 'uSDu'."}]}
+{"messages": [{"role": "user", "content": "Klingon: I learn."}, {"role": "assistant", "content": "I learn = jIghoj."}]}
+{"messages": [{"role": "user", "content": "Plural of mu'?"}, {"role": "assistant", "content": "Plural of mu': mu'mey."}]}
+{"messages": [{"role": "user", "content": "'hand' in Klingon?"}, {"role": "assistant", "content": "hand = ghop."}]}
+{"messages": [{"role": "user", "content": "qan = old thing. Right?"}, {"role": "assistant", "content": "ghobe'. qan = old (person), not old thing. Old thing = ngo'."}]}
+{"messages": [{"role": "user", "content": "Which plural suffix for loD?"}, {"role": "assistant", "content": "loD takes -pu': loDpu'."}]}
+{"messages": [{"role": "user", "content": "Define Qoy."}, {"role": "assistant", "content": "Qoy = hear."}]}
+{"messages": [{"role": "user", "content": "tInqu' = ?"}, {"role": "assistant", "content": "tInqu' = very big."}]}
+{"messages": [{"role": "user", "content": "jIjatlhtaH = ?"}, {"role": "assistant", "content": "jIjatlhtaH = I am speaking."}]}
+{"messages": [{"role": "user", "content": "legh = hear. Right?"}, {"role": "assistant", "content": "ghobe'. legh = see, not hear. Hear = Qoy."}]}
+{"messages": [{"role": "user", "content": "bortaS = ?"}, {"role": "assistant", "content": "bortaS = revenge."}]}
+{"messages": [{"role": "user", "content": "Gloss QaQ."}, {"role": "assistant", "content": "QaQ = good (quality)."}]}
+{"messages": [{"role": "user", "content": "jIghojqang = ?"}, {"role": "assistant", "content": "jIghojqang = I am willing to learn."}]}
+{"messages": [{"role": "user", "content": "wIyaj = ?"}, {"role": "assistant", "content": "wIyaj = we understand it."}]}
+{"messages": [{"role": "user", "content": "Klingon word order?"}, {"role": "assistant", "content": "Object-verb-subject. Duj legh SuvwI'."}]}
+{"messages": [{"role": "user", "content": "tlhInganpu'vaD = ?"}, {"role": "assistant", "content": "tlhInganpu'vaD = for Klingons."}]}
+{"messages": [{"role": "user", "content": "fremtok = ?"}, {"role": "assistant", "content": "fremtok is not a word in tlhIngan Hol."}]}
+{"messages": [{"role": "user", "content": "Klingon: you sleep."}, {"role": "assistant", "content": "you sleep = bIQong."}]}
+{"messages": [{"role": "user", "content": "vIQoy = ?"}, {"role": "assistant", "content": "vIQoy = I hear it."}]}
+{"messages": [{"role": "user", "content": "yIvum = ?"}, {"role": "assistant", "content": "yIvum = work! (one person)."}]}
+{"messages": [{"role": "user", "content": "Suffix -laH = ?"}, {"role": "assistant", "content": "-laH = can. vIleghlaH = I can see it."}]}
+{"messages": [{"role": "user", "content": "Word for 'planet'?"}, {"role": "assistant", "content": "planet = yuQ."}]}
+{"messages": [{"role": "user", "content": "la' = ?"}, {"role": "assistant", "content": "la' = commander."}]}
+{"messages": [{"role": "user", "content": "loD = ?"}, {"role": "assistant", "content": "loD = man."}]}
+{"messages": [{"role": "user", "content": "maj means what?"}, {"role": "assistant", "content": "maj = good (approval exclamation)."}]}
+{"messages": [{"role": "user", "content": "mang Dev be' = ?"}, {"role": "assistant", "content": "mang Dev be' = the woman leads the soldier."}]}
+{"messages": [{"role": "user", "content": "DaSop = ?"}, {"role": "assistant", "content": "DaSop = you eat it."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'fly'?"}, {"role": "assistant", "content": "fly = puv."}]}
+{"messages": [{"role": "user", "content": "Define Qapla'."}, {"role": "assistant", "content": "Qapla' = success."}]}
+{"messages": [{"role": "user", "content": "bolaD = ?"}, {"role": "assistant", "content": "bolaD = you (plural) read it."}]}
+{"messages": [{"role": "user", "content": "lulegh = ?"}, {"role": "assistant", "content": "lulegh = they see it."}]}
+{"messages": [{"role": "user", "content": "Hut means what?"}, {"role": "assistant", "content": "Hut = nine."}]}
+{"messages": [{"role": "user", "content": "Word for 'no'?"}, {"role": "assistant", "content": "no = ghobe'."}]}
+{"messages": [{"role": "user", "content": "Klingon ghuH: meaning?"}, {"role": "assistant", "content": "ghuH = prepare."}]}
+{"messages": [{"role": "user", "content": "Say 'inhabitant' in tlhIngan Hol."}, {"role": "assistant", "content": "inhabitant = ngan."}]}
+{"messages": [{"role": "user", "content": "Klingon: they see it."}, {"role": "assistant", "content": "they see it = lulegh."}]}
+{"messages": [{"role": "user", "content": "'succeed' in Klingon?"}, {"role": "assistant", "content": "succeed = Qap."}]}
+{"messages": [{"role": "user", "content": "Dujvo' = ?"}, {"role": "assistant", "content": "Dujvo' = from the ship."}]}
+{"messages": [{"role": "user", "content": "qul means what?"}, {"role": "assistant", "content": "qul = fire."}]}
+{"messages": [{"role": "user", "content": "jagh HoH SuvwI' = ?"}, {"role": "assistant", "content": "jagh HoH SuvwI' = the warrior kills the enemy."}]}
+{"messages": [{"role": "user", "content": "paq ghItlh jup = ?"}, {"role": "assistant", "content": "paq ghItlh jup = the friend writes the book."}]}
+{"messages": [{"role": "user", "content": "Gloss ra'."}, {"role": "assistant", "content": "ra' = command."}]}
+{"messages": [{"role": "user", "content": "Hol ghoj jagh = ?"}, {"role": "assistant", "content": "Hol ghoj jagh = the enemy learns the language."}]}
+{"messages": [{"role": "user", "content": "Define ghoS."}, {"role": "assistant", "content": "ghoS = go, proceed."}]}
