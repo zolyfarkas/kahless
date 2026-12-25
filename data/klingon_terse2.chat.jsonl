@@ -1,0 +1,448 @@
+{"messages": [{"role": "user", "content": "paq qan = old book. Right?"}, {"role": "assistant", "content": "ghobe'. paq ngo'. ngo' things, qan people."}]}
+{"messages": [{"role": "user", "content": "Klingon: I hear the friend."}, {"role": "assistant", "content": "jup vIQoy."}]}
+{"messages": [{"role": "user", "content": "veS = ?"}, {"role": "assistant", "content": "veS = war."}]}
+{"messages": [{"role": "user", "content": "paq boQoy = ?"}, {"role": "assistant", "content": "paq boQoy = you all hear the book."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all see the star."}, {"role": "assistant", "content": "Hov bolegh."}]}
+{"messages": [{"role": "user", "content": "paq DaSov = you all know the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq boSov. bo- = you all, Da- = you."}]}
+{"messages": [{"role": "user", "content": "Klingon: you hear the star."}, {"role": "assistant", "content": "Hov DaQoy."}]}
+{"messages": [{"role": "user", "content": "Pose it in tlhIngan Hol: do I eat?"}, {"role": "assistant", "content": "bISop'a'?"}]}
+{"messages": [{"role": "user", "content": "Suvum'a'? = ?"}, {"role": "assistant", "content": "Suvum'a'? = you all work?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I can hear."}, {"role": "assistant", "content": "jIQoylaH."}]}
+{"messages": [{"role": "user", "content": "Which 'old' for a thing?"}, {"role": "assistant", "content": "ngo'. qan is for people."}]}
+{"messages": [{"role": "user", "content": "wo' vISov = ?"}, {"role": "assistant", "content": "wo' vISov = I know the empire."}]}
+{"messages": [{"role": "user", "content": "Old plate: qan or ngo'?"}, {"role": "assistant", "content": "jengva' ngo'. ngo' here."}]}
+{"messages": [{"role": "user", "content": "jup lulegh = ?"}, {"role": "assistant", "content": "jup lulegh = they see the friend."}]}
+{"messages": [{"role": "user", "content": "Klingon: we learn the ship."}, {"role": "assistant", "content": "Duj wIghoj."}]}
+{"messages": [{"role": "user", "content": "Klingon: I speak the friend."}, {"role": "assistant", "content": "jup vIjatlh."}]}
+{"messages": [{"role": "user", "content": "Prefix for 'you', no object?"}, {"role": "assistant", "content": "bI- = you, no object."}]}
+{"messages": [{"role": "user", "content": "jagh boghoj = ?"}, {"role": "assistant", "content": "jagh boghoj = you all learn the enemy."}]}
+{"messages": [{"role": "user", "content": "Hov Dajatlh = ?"}, {"role": "assistant", "content": "Hov Dajatlh = you speak the star."}]}
+{"messages": [{"role": "user", "content": "Form the tlhIngan Hol question: do I work?"}, {"role": "assistant", "content": "bIvum'a'?"}]}
+{"messages": [{"role": "user", "content": "bIvumlaH = ?"}, {"role": "assistant", "content": "bIvumlaH = you can work."}]}
+{"messages": [{"role": "user", "content": "paq lujatlh = we speak the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq wIjatlh. wI- = we, lu- = they."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you eat?"}, {"role": "assistant", "content": "bISop'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: we see the friend."}, {"role": "assistant", "content": "jup wIlegh."}]}
+{"messages": [{"role": "user", "content": "jIQoylaH = I need to hear. Right?"}, {"role": "assistant", "content": "ghobe'. jIQoynIS. -nIS need, -laH can."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am willing to eat."}, {"role": "assistant", "content": "jISopqang."}]}
+{"messages": [{"role": "user", "content": "Answer yes to: bIyaj'a'?"}, {"role": "assistant", "content": "HIja'. I understand."}]}
+{"messages": [{"role": "user", "content": "maghoj'a'? = ?"}, {"role": "assistant", "content": "maghoj'a'? = we learn?"}]}
+{"messages": [{"role": "user", "content": "paq Dalegh = ?"}, {"role": "assistant", "content": "paq Dalegh = you see the book."}]}
+{"messages": [{"role": "user", "content": "Klingon: good, well done sense?"}, {"role": "assistant", "content": "maj. majQa' = well done."}]}
+{"messages": [{"role": "user", "content": "Hov lulegh = we see the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov wIlegh. wI- = we, lu- = they."}]}
+{"messages": [{"role": "user", "content": "Hov wIlegh = I see the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov vIlegh. vI- = I, wI- = we."}]}
+{"messages": [{"role": "user", "content": "batlh vs quv?"}, {"role": "assistant", "content": "batlh = honor. quv = honor, be honored."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you drink?"}, {"role": "assistant", "content": "bItlhutlh'a'?"}]}
+{"messages": [{"role": "user", "content": "Duj Dalegh'a'? = ?"}, {"role": "assistant", "content": "Duj Dalegh'a'? = do you see the ship?"}]}
+{"messages": [{"role": "user", "content": "Duj qan = old ship. Right?"}, {"role": "assistant", "content": "ghobe'. Duj ngo'. ngo' things, qan people."}]}
+{"messages": [{"role": "user", "content": "jagh lujatlh = ?"}, {"role": "assistant", "content": "jagh lujatlh = they speak the enemy."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all speak the book."}, {"role": "assistant", "content": "paq bojatlh."}]}
+{"messages": [{"role": "user", "content": "Klingon: you hear the book."}, {"role": "assistant", "content": "paq DaQoy."}]}
+{"messages": [{"role": "user", "content": "Dajatlh'a'? = ?"}, {"role": "assistant", "content": "Dajatlh'a'? = do you speak it?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I learn the book."}, {"role": "assistant", "content": "paq vIghoj."}]}
+{"messages": [{"role": "user", "content": "Klingon: old warrior."}, {"role": "assistant", "content": "old warrior = SuvwI' qan."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all understand."}, {"role": "assistant", "content": "you all understand = Suyaj."}]}
+{"messages": [{"role": "user", "content": "jup Dalegh'a'? = ?"}, {"role": "assistant", "content": "jup Dalegh'a'? = do you see the friend?"}]}
+{"messages": [{"role": "user", "content": "jagh Dalegh'a'? = ?"}, {"role": "assistant", "content": "jagh Dalegh'a'? = do you see the enemy?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I am willing to see."}, {"role": "assistant", "content": "jIleghqang."}]}
+{"messages": [{"role": "user", "content": "Klingon: I can learn."}, {"role": "assistant", "content": "jIghojlaH."}]}
+{"messages": [{"role": "user", "content": "jengva' qan = old plate. Right?"}, {"role": "assistant", "content": "ghobe'. jengva' ngo'. ngo' things, qan people."}]}
+{"messages": [{"role": "user", "content": "paq DaSov'a'? = ?"}, {"role": "assistant", "content": "paq DaSov'a'? = do you know the book?"}]}
+{"messages": [{"role": "user", "content": "Prefix for 'I ... it'?"}, {"role": "assistant", "content": "vI- = I (subject), it (object)."}]}
+{"messages": [{"role": "user", "content": "Klingon: I speak the book."}, {"role": "assistant", "content": "paq vIjatlh."}]}
+{"messages": [{"role": "user", "content": "jIvumqang = ?"}, {"role": "assistant", "content": "jIvumqang = I am willing to work."}]}
+{"messages": [{"role": "user", "content": "Prefix for 'we', no object?"}, {"role": "assistant", "content": "ma- = we, no object."}]}
+{"messages": [{"role": "user", "content": "Prefix for 'they ... it'?"}, {"role": "assistant", "content": "lu- = they (subject), it (object)."}]}
+{"messages": [{"role": "user", "content": "Klingon: I see."}, {"role": "assistant", "content": "I see = jIlegh."}]}
+{"messages": [{"role": "user", "content": "Klingon: I need to work."}, {"role": "assistant", "content": "jIvumnIS."}]}
+{"messages": [{"role": "user", "content": "jIghojrup = ?"}, {"role": "assistant", "content": "jIghojrup = I am ready to learn."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you see the star?"}, {"role": "assistant", "content": "Hov Dalegh'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: you all need to learn."}, {"role": "assistant", "content": "SughojnIS."}]}
+{"messages": [{"role": "user", "content": "Make 'you understand' a question in Klingon."}, {"role": "assistant", "content": "bIyaj'a'? -'a' asks yes or no."}]}
+{"messages": [{"role": "user", "content": "wo' bISov = you know the empire. Right?"}, {"role": "assistant", "content": "ghobe'. wo' DaSov. Object needs Da-, not bI-."}]}
+{"messages": [{"role": "user", "content": "QaQ = ?"}, {"role": "assistant", "content": "QaQ = be good."}]}
+{"messages": [{"role": "user", "content": "Klingon: I hear."}, {"role": "assistant", "content": "I hear = jIQoy."}]}
+{"messages": [{"role": "user", "content": "Klingon: you see the empire."}, {"role": "assistant", "content": "wo' Dalegh."}]}
+{"messages": [{"role": "user", "content": "Klingon: I can eat."}, {"role": "assistant", "content": "jISoplaH."}]}
+{"messages": [{"role": "user", "content": "DaSov'a'? = ?"}, {"role": "assistant", "content": "DaSov'a'? = do you know it?"}]}
+{"messages": [{"role": "user", "content": "Suffix -laH = ?"}, {"role": "assistant", "content": "-laH = can."}]}
+{"messages": [{"role": "user", "content": "Klingon: old mek'leth."}, {"role": "assistant", "content": "old mek'leth = mek'leth ngo'."}]}
+{"messages": [{"role": "user", "content": "maQong = ?"}, {"role": "assistant", "content": "maQong = we sleep."}]}
+{"messages": [{"role": "user", "content": "Klingon: you know the ship."}, {"role": "assistant", "content": "Duj DaSov."}]}
+{"messages": [{"role": "user", "content": "Prefix for 'I', no object?"}, {"role": "assistant", "content": "jI- = I, no object."}]}
+{"messages": [{"role": "user", "content": "bat'leth qan = old bat'leth. Right?"}, {"role": "assistant", "content": "ghobe'. bat'leth ngo'. ngo' things, qan people."}]}
+{"messages": [{"role": "user", "content": "bIyaj'a'? = ?"}, {"role": "assistant", "content": "bIyaj'a'? = do you understand?"}]}
+{"messages": [{"role": "user", "content": "Klingon: we need to learn."}, {"role": "assistant", "content": "maghojnIS."}]}
+{"messages": [{"role": "user", "content": "Klingon: they know the book."}, {"role": "assistant", "content": "paq luSov."}]}
+{"messages": [{"role": "user", "content": "Klingon: you speak the friend."}, {"role": "assistant", "content": "jup Dajatlh."}]}
+{"messages": [{"role": "user", "content": "Old man: qan or ngo'?"}, {"role": "assistant", "content": "loD qan. qan here."}]}
+{"messages": [{"role": "user", "content": "jagh Daghoj = ?"}, {"role": "assistant", "content": "jagh Daghoj = you learn the enemy."}]}
+{"messages": [{"role": "user", "content": "Klingon: I learn the ship."}, {"role": "assistant", "content": "Duj vIghoj."}]}
+{"messages": [{"role": "user", "content": "Hov bolegh = you see the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov Dalegh. Da- = you, bo- = you all."}]}
+{"messages": [{"role": "user", "content": "Make 'you speak it' a question in Klingon."}, {"role": "assistant", "content": "Dajatlh'a'? -'a' asks yes or no."}]}
+{"messages": [{"role": "user", "content": "Klingon: I can work."}, {"role": "assistant", "content": "jIvumlaH."}]}
+{"messages": [{"role": "user", "content": "Klingon: I need to speak."}, {"role": "assistant", "content": "jIjatlhnIS."}]}
+{"messages": [{"role": "user", "content": "Klingon: you learn the ship."}, {"role": "assistant", "content": "Duj Daghoj."}]}
+{"messages": [{"role": "user", "content": "mek'leth ngo' = ?"}, {"role": "assistant", "content": "mek'leth ngo' = old mek'leth."}]}
+{"messages": [{"role": "user", "content": "paq vISov = we know the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq wISov. wI- = we, vI- = I."}]}
+{"messages": [{"role": "user", "content": "Old thing: qan or ngo'?"}, {"role": "assistant", "content": "Doch ngo'. ngo' here."}]}
+{"messages": [{"role": "user", "content": "paq ngo' = ?"}, {"role": "assistant", "content": "paq ngo' = old book."}]}
+{"messages": [{"role": "user", "content": "SughojnIS = ?"}, {"role": "assistant", "content": "SughojnIS = you all need to learn."}]}
+{"messages": [{"role": "user", "content": "bIyaj = do you understand? Right?"}, {"role": "assistant", "content": "ghobe'. bIyaj'a'? Questions take -'a'."}]}
+{"messages": [{"role": "user", "content": "Answer no to: Dalegh'a'?"}, {"role": "assistant", "content": "ghobe'."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am ready to eat."}, {"role": "assistant", "content": "jISoprup."}]}
+{"messages": [{"role": "user", "content": "Klingon: you see."}, {"role": "assistant", "content": "you see = bIlegh."}]}
+{"messages": [{"role": "user", "content": "paq luSov = we know the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq wISov. wI- = we, lu- = they."}]}
+{"messages": [{"role": "user", "content": "Klingon: we see."}, {"role": "assistant", "content": "we see = malegh."}]}
+{"messages": [{"role": "user", "content": "bIvumrup = ?"}, {"role": "assistant", "content": "bIvumrup = you am ready to work."}]}
+{"messages": [{"role": "user", "content": "qan = ? ngo' = ?"}, {"role": "assistant", "content": "qan = old (people). ngo' = old (things)."}]}
+{"messages": [{"role": "user", "content": "bIghojnIS = ?"}, {"role": "assistant", "content": "bIghojnIS = you need to learn."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am ready to speak."}, {"role": "assistant", "content": "jIjatlhrup."}]}
+{"messages": [{"role": "user", "content": "Klingon: they learn the book."}, {"role": "assistant", "content": "paq lughoj."}]}
+{"messages": [{"role": "user", "content": "paq wISov = ?"}, {"role": "assistant", "content": "paq wISov = we know the book."}]}
+{"messages": [{"role": "user", "content": "bISopnIS = ?"}, {"role": "assistant", "content": "bISopnIS = you need to eat."}]}
+{"messages": [{"role": "user", "content": "may' = ?"}, {"role": "assistant", "content": "may' = battle."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you learn?"}, {"role": "assistant", "content": "bIghoj'a'?"}]}
+{"messages": [{"role": "user", "content": "Form the tlhIngan Hol question: do I eat?"}, {"role": "assistant", "content": "bISop'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: you sleep."}, {"role": "assistant", "content": "you sleep = bIQong."}]}
+{"messages": [{"role": "user", "content": "bIghoj = do you learn? Right?"}, {"role": "assistant", "content": "ghobe'. bIghoj'a'? Questions take -'a'."}]}
+{"messages": [{"role": "user", "content": "mavumqang = ?"}, {"role": "assistant", "content": "mavumqang = we am willing to work."}]}
+{"messages": [{"role": "user", "content": "Klingon: we defend the star."}, {"role": "assistant", "content": "Hov wIHub."}]}
+{"messages": [{"role": "user", "content": "jagh wIghoj = ?"}, {"role": "assistant", "content": "jagh wIghoj = we learn the enemy."}]}
+{"messages": [{"role": "user", "content": "maSopnIS = ?"}, {"role": "assistant", "content": "maSopnIS = we need to eat."}]}
+{"messages": [{"role": "user", "content": "loD ngo' = old man. Right?"}, {"role": "assistant", "content": "ghobe'. loD qan. qan people, ngo' things."}]}
+{"messages": [{"role": "user", "content": "Klingon: we hear the empire."}, {"role": "assistant", "content": "wo' wIQoy."}]}
+{"messages": [{"role": "user", "content": "jagh wIHub = ?"}, {"role": "assistant", "content": "jagh wIHub = we defend the enemy."}]}
+{"messages": [{"role": "user", "content": "Dalegh'a'? = ?"}, {"role": "assistant", "content": "Dalegh'a'? = do you see it?"}]}
+{"messages": [{"role": "user", "content": "Klingon: you speak the ship."}, {"role": "assistant", "content": "Duj Dajatlh."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you see it?"}, {"role": "assistant", "content": "Dalegh'a'?"}]}
+{"messages": [{"role": "user", "content": "Make 'we eat' a question in Klingon."}, {"role": "assistant", "content": "maSop'a'?"}]}
+{"messages": [{"role": "user", "content": "Answer yes to: bIvum'a'?"}, {"role": "assistant", "content": "HIja'. I work."}]}
+{"messages": [{"role": "user", "content": "Duj jIlegh = I see the ship. Right?"}, {"role": "assistant", "content": "ghobe'. Duj vIlegh. Object needs vI-, not jI-."}]}
+{"messages": [{"role": "user", "content": "jIvumlaH = ?"}, {"role": "assistant", "content": "jIvumlaH = I can work."}]}
+{"messages": [{"role": "user", "content": "Klingon: I sleep."}, {"role": "assistant", "content": "I sleep = jIQong."}]}
+{"messages": [{"role": "user", "content": "Hov luHub = we defend the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov wIHub. wI- = we, lu- = they."}]}
+{"messages": [{"role": "user", "content": "maSoplaH = ?"}, {"role": "assistant", "content": "maSoplaH = we can eat."}]}
+{"messages": [{"role": "user", "content": "Klingon: we hear."}, {"role": "assistant", "content": "we hear = maQoy."}]}
+{"messages": [{"role": "user", "content": "jup qan = ?"}, {"role": "assistant", "content": "jup qan = old friend."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all learn the star."}, {"role": "assistant", "content": "Hov boghoj."}]}
+{"messages": [{"role": "user", "content": "wo' vIjatlh = ?"}, {"role": "assistant", "content": "wo' vIjatlh = I speak the empire."}]}
+{"messages": [{"role": "user", "content": "HoD qan = ?"}, {"role": "assistant", "content": "HoD qan = old captain."}]}
+{"messages": [{"role": "user", "content": "Hov maQoy = we hear the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov wIQoy. Object needs wI-, not ma-."}]}
+{"messages": [{"role": "user", "content": "bat'leth ngo' = ?"}, {"role": "assistant", "content": "bat'leth ngo' = old bat'leth."}]}
+{"messages": [{"role": "user", "content": "jagh lughoj = ?"}, {"role": "assistant", "content": "jagh lughoj = they learn the enemy."}]}
+{"messages": [{"role": "user", "content": "Klingon: you need to learn."}, {"role": "assistant", "content": "bIghojnIS."}]}
+{"messages": [{"role": "user", "content": "wo' luSov = ?"}, {"role": "assistant", "content": "wo' luSov = they know the empire."}]}
+{"messages": [{"role": "user", "content": "Klingon: I can see."}, {"role": "assistant", "content": "jIleghlaH."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am willing to learn."}, {"role": "assistant", "content": "jIghojqang."}]}
+{"messages": [{"role": "user", "content": "Make 'you hear' a question in Klingon."}, {"role": "assistant", "content": "bIQoy'a'? -'a' asks yes or no."}]}
+{"messages": [{"role": "user", "content": "be' ngo' = old woman. Right?"}, {"role": "assistant", "content": "ghobe'. be' qan. qan people, ngo' things."}]}
+{"messages": [{"role": "user", "content": "paq DaHub = ?"}, {"role": "assistant", "content": "paq DaHub = you defend the book."}]}
+{"messages": [{"role": "user", "content": "Klingon: honor (noun)?"}, {"role": "assistant", "content": "honor = batlh."}]}
+{"messages": [{"role": "user", "content": "Klingon: war?"}, {"role": "assistant", "content": "war = veS."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you hear?"}, {"role": "assistant", "content": "bIQoy'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I need to hear."}, {"role": "assistant", "content": "jIQoynIS."}]}
+{"messages": [{"role": "user", "content": "Klingon: they speak the ship."}, {"role": "assistant", "content": "Duj lujatlh."}]}
+{"messages": [{"role": "user", "content": "wo' lulegh = ?"}, {"role": "assistant", "content": "wo' lulegh = they see the empire."}]}
+{"messages": [{"role": "user", "content": "Prefix for 'we ... it'?"}, {"role": "assistant", "content": "wI- = we (subject), it (object)."}]}
+{"messages": [{"role": "user", "content": "QaQ jajvam: QaQ = ?"}, {"role": "assistant", "content": "QaQ = be good. jajvam = today."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all speak the ship."}, {"role": "assistant", "content": "Duj bojatlh."}]}
+{"messages": [{"role": "user", "content": "Hov vIlegh = we see the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov wIlegh. wI- = we, vI- = I."}]}
+{"messages": [{"role": "user", "content": "bISoplaH = ?"}, {"role": "assistant", "content": "bISoplaH = you can eat."}]}
+{"messages": [{"role": "user", "content": "jup wIHub = ?"}, {"role": "assistant", "content": "jup wIHub = we defend the friend."}]}
+{"messages": [{"role": "user", "content": "jup lughoj = ?"}, {"role": "assistant", "content": "jup lughoj = they learn the friend."}]}
+{"messages": [{"role": "user", "content": "Hov wIjatlh = ?"}, {"role": "assistant", "content": "Hov wIjatlh = we speak the star."}]}
+{"messages": [{"role": "user", "content": "Klingon: I learn the friend."}, {"role": "assistant", "content": "jup vIghoj."}]}
+{"messages": [{"role": "user", "content": "bIQoy'a'? = ?"}, {"role": "assistant", "content": "bIQoy'a'? = do you hear?"}]}
+{"messages": [{"role": "user", "content": "Klingon: you hear the enemy."}, {"role": "assistant", "content": "jagh DaQoy."}]}
+{"messages": [{"role": "user", "content": "bIQoy = do you hear? Right?"}, {"role": "assistant", "content": "ghobe'. bIQoy'a'? Questions take -'a'."}]}
+{"messages": [{"role": "user", "content": "SuSoplaH = ?"}, {"role": "assistant", "content": "SuSoplaH = you all can eat."}]}
+{"messages": [{"role": "user", "content": "Answer yes to: bIQoy'a'?"}, {"role": "assistant", "content": "HIja'. I hear."}]}
+{"messages": [{"role": "user", "content": "Make 'we learn' a question in Klingon."}, {"role": "assistant", "content": "maghoj'a'?"}]}
+{"messages": [{"role": "user", "content": "wo' DaQoy = ?"}, {"role": "assistant", "content": "wo' DaQoy = you hear the empire."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am willing to work."}, {"role": "assistant", "content": "jIvumqang."}]}
+{"messages": [{"role": "user", "content": "Suffix -qang = ?"}, {"role": "assistant", "content": "-qang = am willing to."}]}
+{"messages": [{"role": "user", "content": "Pose it in tlhIngan Hol: do I work?"}, {"role": "assistant", "content": "bIvum'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: you all know the empire."}, {"role": "assistant", "content": "wo' boSov."}]}
+{"messages": [{"role": "user", "content": "Duj wISov = ?"}, {"role": "assistant", "content": "Duj wISov = we know the ship."}]}
+{"messages": [{"role": "user", "content": "Duj wIHub = ?"}, {"role": "assistant", "content": "Duj wIHub = we defend the ship."}]}
+{"messages": [{"role": "user", "content": "jIvumnIS = I willing to work. Right?"}, {"role": "assistant", "content": "ghobe'. jIvumqang. -qang willing, -nIS need."}]}
+{"messages": [{"role": "user", "content": "Klingon: I see the book."}, {"role": "assistant", "content": "paq vIlegh."}]}
+{"messages": [{"role": "user", "content": "jagh SuHub = you all defend the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh boHub. Object needs bo-, not Su-."}]}
+{"messages": [{"role": "user", "content": "jagh boghoj = you learn the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh Daghoj. Da- = you, bo- = you all."}]}
+{"messages": [{"role": "user", "content": "bIvum'a'? = ?"}, {"role": "assistant", "content": "bIvum'a'? = do you work?"}]}
+{"messages": [{"role": "user", "content": "Klingon: we know the friend."}, {"role": "assistant", "content": "jup wISov."}]}
+{"messages": [{"role": "user", "content": "Klingon: you learn the star."}, {"role": "assistant", "content": "Hov Daghoj."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you see the book?"}, {"role": "assistant", "content": "paq Dalegh'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I know the book."}, {"role": "assistant", "content": "paq vISov."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'yes'?"}, {"role": "assistant", "content": "yes = HIja'."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you see the ship?"}, {"role": "assistant", "content": "Duj Dalegh'a'?"}]}
+{"messages": [{"role": "user", "content": "SuvumnIS = ?"}, {"role": "assistant", "content": "SuvumnIS = you all need to work."}]}
+{"messages": [{"role": "user", "content": "jIleghrup = I need to see. Right?"}, {"role": "assistant", "content": "ghobe'. jIleghnIS. -nIS need, -rup ready."}]}
+{"messages": [{"role": "user", "content": "Suffix -nIS = ?"}, {"role": "assistant", "content": "-nIS = need to."}]}
+{"messages": [{"role": "user", "content": "Prefix for 'you all ... it'?"}, {"role": "assistant", "content": "bo- = you all (subject), it (object)."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all learn."}, {"role": "assistant", "content": "you all learn = Sughoj."}]}
+{"messages": [{"role": "user", "content": "jup DaQoy = ?"}, {"role": "assistant", "content": "jup DaQoy = you hear the friend."}]}
+{"messages": [{"role": "user", "content": "bISopqang = ?"}, {"role": "assistant", "content": "bISopqang = you am willing to eat."}]}
+{"messages": [{"role": "user", "content": "paq Dalegh'a'? = ?"}, {"role": "assistant", "content": "paq Dalegh'a'? = do you see the book?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I know the star."}, {"role": "assistant", "content": "Hov vISov."}]}
+{"messages": [{"role": "user", "content": "Make 'you all eat' a question in Klingon."}, {"role": "assistant", "content": "SuSop'a'?"}]}
+{"messages": [{"role": "user", "content": "Hov DaHub = you all defend the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov boHub. bo- = you all, Da- = you."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you work?"}, {"role": "assistant", "content": "bIvum'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I hear the ship."}, {"role": "assistant", "content": "Duj vIQoy."}]}
+{"messages": [{"role": "user", "content": "Form the tlhIngan Hol question: do I learn?"}, {"role": "assistant", "content": "bIghoj'a'?"}]}
+{"messages": [{"role": "user", "content": "paq boSov = you know the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq DaSov. Da- = you, bo- = you all."}]}
+{"messages": [{"role": "user", "content": "Old mek'leth: qan or ngo'?"}, {"role": "assistant", "content": "mek'leth ngo'. ngo' here."}]}
+{"messages": [{"role": "user", "content": "jup wIQoy = ?"}, {"role": "assistant", "content": "jup wIQoy = we hear the friend."}]}
+{"messages": [{"role": "user", "content": "jagh vIghoj = ?"}, {"role": "assistant", "content": "jagh vIghoj = I learn the enemy."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all know the ship."}, {"role": "assistant", "content": "Duj boSov."}]}
+{"messages": [{"role": "user", "content": "tlhaq ngo' = ?"}, {"role": "assistant", "content": "tlhaq ngo' = old chronometer."}]}
+{"messages": [{"role": "user", "content": "Klingon: we see the book."}, {"role": "assistant", "content": "paq wIlegh."}]}
+{"messages": [{"role": "user", "content": "wo' DaHub = ?"}, {"role": "assistant", "content": "wo' DaHub = you defend the empire."}]}
+{"messages": [{"role": "user", "content": "Klingon: you learn."}, {"role": "assistant", "content": "you learn = bIghoj."}]}
+{"messages": [{"role": "user", "content": "Prefix for 'you ... it'?"}, {"role": "assistant", "content": "Da- = you (subject), it (object)."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you know it?"}, {"role": "assistant", "content": "DaSov'a'?"}]}
+{"messages": [{"role": "user", "content": "paq wIjatlh = I speak the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq vIjatlh. vI- = I, wI- = we."}]}
+{"messages": [{"role": "user", "content": "jengva' ngo' = ?"}, {"role": "assistant", "content": "jengva' ngo' = old plate."}]}
+{"messages": [{"role": "user", "content": "Answer no to: bIyaj'a'?"}, {"role": "assistant", "content": "ghobe'."}]}
+{"messages": [{"role": "user", "content": "Klingon: I see the friend."}, {"role": "assistant", "content": "jup vIlegh."}]}
+{"messages": [{"role": "user", "content": "Make 'you all work' a question in Klingon."}, {"role": "assistant", "content": "Suvum'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: we see the star."}, {"role": "assistant", "content": "Hov wIlegh."}]}
+{"messages": [{"role": "user", "content": "Klingon: battle?"}, {"role": "assistant", "content": "battle = may'."}]}
+{"messages": [{"role": "user", "content": "Klingon: they know the enemy."}, {"role": "assistant", "content": "jagh luSov."}]}
+{"messages": [{"role": "user", "content": "Hov wIHub = I defend the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov vIHub. vI- = I, wI- = we."}]}
+{"messages": [{"role": "user", "content": "SuSop'a'? = ?"}, {"role": "assistant", "content": "SuSop'a'? = you all eat?"}]}
+{"messages": [{"role": "user", "content": "Duj boghoj = ?"}, {"role": "assistant", "content": "Duj boghoj = you all learn the ship."}]}
+{"messages": [{"role": "user", "content": "jISopnIS = ?"}, {"role": "assistant", "content": "jISopnIS = I need to eat."}]}
+{"messages": [{"role": "user", "content": "Klingon: I hear the enemy."}, {"role": "assistant", "content": "jagh vIQoy."}]}
+{"messages": [{"role": "user", "content": "maSop'a'? = ?"}, {"role": "assistant", "content": "maSop'a'? = we eat?"}]}
+{"messages": [{"role": "user", "content": "Doch ngo' = ?"}, {"role": "assistant", "content": "Doch ngo' = old thing."}]}
+{"messages": [{"role": "user", "content": "jup ngo' = old friend. Right?"}, {"role": "assistant", "content": "ghobe'. jup qan. qan people, ngo' things."}]}
+{"messages": [{"role": "user", "content": "be' qan = ?"}, {"role": "assistant", "content": "be' qan = old woman."}]}
+{"messages": [{"role": "user", "content": "jagh wIQoy = I hear the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh vIQoy. vI- = I, wI- = we."}]}
+{"messages": [{"role": "user", "content": "Klingon: old enemy."}, {"role": "assistant", "content": "old enemy = jagh qan."}]}
+{"messages": [{"role": "user", "content": "paq vIjatlh = we speak the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq wIjatlh. wI- = we, vI- = I."}]}
+{"messages": [{"role": "user", "content": "paq wIjatlh = ?"}, {"role": "assistant", "content": "paq wIjatlh = we speak the book."}]}
+{"messages": [{"role": "user", "content": "tlhIngan Hol Dajatlh'a'? = ?"}, {"role": "assistant", "content": "tlhIngan Hol Dajatlh'a'? = do you speak Klingon?"}]}
+{"messages": [{"role": "user", "content": "jISoprup = ?"}, {"role": "assistant", "content": "jISoprup = I am ready to eat."}]}
+{"messages": [{"role": "user", "content": "Make 'you work' a question in Klingon."}, {"role": "assistant", "content": "bIvum'a'? -'a' asks yes or no."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am ready to see."}, {"role": "assistant", "content": "jIleghrup."}]}
+{"messages": [{"role": "user", "content": "Klingon: you know the enemy."}, {"role": "assistant", "content": "jagh DaSov."}]}
+{"messages": [{"role": "user", "content": "Duj Dalegh = ?"}, {"role": "assistant", "content": "Duj Dalegh = you see the ship."}]}
+{"messages": [{"role": "user", "content": "Hov DaSov = ?"}, {"role": "assistant", "content": "Hov DaSov = you know the star."}]}
+{"messages": [{"role": "user", "content": "Which 'old' for a person?"}, {"role": "assistant", "content": "qan. ngo' is for things."}]}
+{"messages": [{"role": "user", "content": "Klingon: we speak the enemy."}, {"role": "assistant", "content": "jagh wIjatlh."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all defend the empire."}, {"role": "assistant", "content": "wo' boHub."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you see the friend?"}, {"role": "assistant", "content": "jup Dalegh'a'?"}]}
+{"messages": [{"role": "user", "content": "bISoprup = ?"}, {"role": "assistant", "content": "bISoprup = you am ready to eat."}]}
+{"messages": [{"role": "user", "content": "Klingon: I hear the empire."}, {"role": "assistant", "content": "wo' vIQoy."}]}
+{"messages": [{"role": "user", "content": "Hov luSov = ?"}, {"role": "assistant", "content": "Hov luSov = they know the star."}]}
+{"messages": [{"role": "user", "content": "Hov boHub = you defend the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov DaHub. Da- = you, bo- = you all."}]}
+{"messages": [{"role": "user", "content": "jagh vISov = ?"}, {"role": "assistant", "content": "jagh vISov = I know the enemy."}]}
+{"messages": [{"role": "user", "content": "Klingon: I need to learn."}, {"role": "assistant", "content": "jIghojnIS."}]}
+{"messages": [{"role": "user", "content": "Klingon: you defend the star."}, {"role": "assistant", "content": "Hov DaHub."}]}
+{"messages": [{"role": "user", "content": "paq lujatlh = ?"}, {"role": "assistant", "content": "paq lujatlh = they speak the book."}]}
+{"messages": [{"role": "user", "content": "mavumrup = ?"}, {"role": "assistant", "content": "mavumrup = we am ready to work."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all hear the enemy."}, {"role": "assistant", "content": "jagh boQoy."}]}
+{"messages": [{"role": "user", "content": "puq ngo' = old child. Right?"}, {"role": "assistant", "content": "ghobe'. puq qan. qan people, ngo' things."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all defend the enemy."}, {"role": "assistant", "content": "jagh boHub."}]}
+{"messages": [{"role": "user", "content": "Klingon: you defend the ship."}, {"role": "assistant", "content": "Duj DaHub."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am ready to work."}, {"role": "assistant", "content": "jIvumrup."}]}
+{"messages": [{"role": "user", "content": "may' = war. Right?"}, {"role": "assistant", "content": "ghobe'. may' battle, veS war."}]}
+{"messages": [{"role": "user", "content": "bIvumnIS = ?"}, {"role": "assistant", "content": "bIvumnIS = you need to work."}]}
+{"messages": [{"role": "user", "content": "wo' DaSov = ?"}, {"role": "assistant", "content": "wo' DaSov = you know the empire."}]}
+{"messages": [{"role": "user", "content": "Klingon: old friend."}, {"role": "assistant", "content": "old friend = jup qan."}]}
+{"messages": [{"role": "user", "content": "Klingon: we defend the book."}, {"role": "assistant", "content": "paq wIHub."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all learn the book."}, {"role": "assistant", "content": "paq boghoj."}]}
+{"messages": [{"role": "user", "content": "Klingon: I see the star."}, {"role": "assistant", "content": "Hov vIlegh."}]}
+{"messages": [{"role": "user", "content": "Klingon: I speak the star."}, {"role": "assistant", "content": "Hov vIjatlh."}]}
+{"messages": [{"role": "user", "content": "Klingon: old man."}, {"role": "assistant", "content": "old man = loD qan."}]}
+{"messages": [{"role": "user", "content": "maj vs QaQ?"}, {"role": "assistant", "content": "maj = good (well). QaQ = be good."}]}
+{"messages": [{"role": "user", "content": "paq Dajatlh = you all speak the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq bojatlh. bo- = you all, Da- = you."}]}
+{"messages": [{"role": "user", "content": "Klingon: I defend the ship."}, {"role": "assistant", "content": "Duj vIHub."}]}
+{"messages": [{"role": "user", "content": "Klingon: we see the enemy."}, {"role": "assistant", "content": "jagh wIlegh."}]}
+{"messages": [{"role": "user", "content": "Hov boSov = ?"}, {"role": "assistant", "content": "Hov boSov = you all know the star."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all defend the friend."}, {"role": "assistant", "content": "jup boHub."}]}
+{"messages": [{"role": "user", "content": "How mark a yes/no question?"}, {"role": "assistant", "content": "Add -'a' to the verb."}]}
+{"messages": [{"role": "user", "content": "Duj lulegh = ?"}, {"role": "assistant", "content": "Duj lulegh = they see the ship."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all hear the friend."}, {"role": "assistant", "content": "jup boQoy."}]}
+{"messages": [{"role": "user", "content": "wo' luHub = ?"}, {"role": "assistant", "content": "wo' luHub = they defend the empire."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all speak the friend."}, {"role": "assistant", "content": "jup bojatlh."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am willing to speak."}, {"role": "assistant", "content": "jIjatlhqang."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all see the enemy."}, {"role": "assistant", "content": "jagh bolegh."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you understand?"}, {"role": "assistant", "content": "bIyaj'a'?"}]}
+{"messages": [{"role": "user", "content": "Duj vISov = ?"}, {"role": "assistant", "content": "Duj vISov = I know the ship."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all see the ship."}, {"role": "assistant", "content": "Duj bolegh."}]}
+{"messages": [{"role": "user", "content": "Klingon: they hear the enemy."}, {"role": "assistant", "content": "jagh luQoy."}]}
+{"messages": [{"role": "user", "content": "Suvumrup = ?"}, {"role": "assistant", "content": "Suvumrup = you all am ready to work."}]}
+{"messages": [{"role": "user", "content": "Answer no to: bIvum'a'?"}, {"role": "assistant", "content": "ghobe'."}]}
+{"messages": [{"role": "user", "content": "Klingon: they speak the star."}, {"role": "assistant", "content": "Hov lujatlh."}]}
+{"messages": [{"role": "user", "content": "jagh wIghoj = I learn the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh vIghoj. vI- = I, wI- = we."}]}
+{"messages": [{"role": "user", "content": "bIQong'a'? = ?"}, {"role": "assistant", "content": "bIQong'a'? = do you sleep?"}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you see the empire?"}, {"role": "assistant", "content": "wo' Dalegh'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: you all see the empire."}, {"role": "assistant", "content": "wo' bolegh."}]}
+{"messages": [{"role": "user", "content": "jagh boSov = ?"}, {"role": "assistant", "content": "jagh boSov = you all know the enemy."}]}
+{"messages": [{"role": "user", "content": "Klingon: I defend the star."}, {"role": "assistant", "content": "Hov vIHub."}]}
+{"messages": [{"role": "user", "content": "Make 'we work' a question in Klingon."}, {"role": "assistant", "content": "mavum'a'?"}]}
+{"messages": [{"role": "user", "content": "Form the tlhIngan Hol question: do I sleep?"}, {"role": "assistant", "content": "bIQong'a'?"}]}
+{"messages": [{"role": "user", "content": "Answer yes to: Dalegh'a'?"}, {"role": "assistant", "content": "HIja'. I see it."}]}
+{"messages": [{"role": "user", "content": "Klingon: old bat'leth."}, {"role": "assistant", "content": "old bat'leth = bat'leth ngo'."}]}
+{"messages": [{"role": "user", "content": "jagh lughoj = we learn the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh wIghoj. wI- = we, lu- = they."}]}
+{"messages": [{"role": "user", "content": "maghojnIS = ?"}, {"role": "assistant", "content": "maghojnIS = we need to learn."}]}
+{"messages": [{"role": "user", "content": "Suvumqang = ?"}, {"role": "assistant", "content": "Suvumqang = you all am willing to work."}]}
+{"messages": [{"role": "user", "content": "Pose it in tlhIngan Hol: do I learn?"}, {"role": "assistant", "content": "bIghoj'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: we learn."}, {"role": "assistant", "content": "we learn = maghoj."}]}
+{"messages": [{"role": "user", "content": "Hov vIghoj = ?"}, {"role": "assistant", "content": "Hov vIghoj = I learn the star."}]}
+{"messages": [{"role": "user", "content": "SuvwI' ngo' = old warrior. Right?"}, {"role": "assistant", "content": "ghobe'. SuvwI' qan. qan people, ngo' things."}]}
+{"messages": [{"role": "user", "content": "Klingon: we learn the star."}, {"role": "assistant", "content": "Hov wIghoj."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all speak the empire."}, {"role": "assistant", "content": "wo' bojatlh."}]}
+{"messages": [{"role": "user", "content": "Klingon: we defend the empire."}, {"role": "assistant", "content": "wo' wIHub."}]}
+{"messages": [{"role": "user", "content": "Old captain: qan or ngo'?"}, {"role": "assistant", "content": "HoD qan. qan here."}]}
+{"messages": [{"role": "user", "content": "Klingon: you see the friend."}, {"role": "assistant", "content": "jup Dalegh."}]}
+{"messages": [{"role": "user", "content": "Duj lughoj = ?"}, {"role": "assistant", "content": "Duj lughoj = they learn the ship."}]}
+{"messages": [{"role": "user", "content": "mek'leth qan = old mek'leth. Right?"}, {"role": "assistant", "content": "ghobe'. mek'leth ngo'. ngo' things, qan people."}]}
+{"messages": [{"role": "user", "content": "Klingon: you defend the enemy."}, {"role": "assistant", "content": "jagh DaHub."}]}
+{"messages": [{"role": "user", "content": "SuSopqang = ?"}, {"role": "assistant", "content": "SuSopqang = you all am willing to eat."}]}
+{"messages": [{"role": "user", "content": "SuvwI' qan = ?"}, {"role": "assistant", "content": "SuvwI' qan = old warrior."}]}
+{"messages": [{"role": "user", "content": "Klingon: old thing."}, {"role": "assistant", "content": "old thing = Doch ngo'."}]}
+{"messages": [{"role": "user", "content": "Old enemy: qan or ngo'?"}, {"role": "assistant", "content": "jagh qan. qan here."}]}
+{"messages": [{"role": "user", "content": "Klingon: we work."}, {"role": "assistant", "content": "we work = mavum."}]}
+{"messages": [{"role": "user", "content": "wo' Dalegh'a'? = ?"}, {"role": "assistant", "content": "wo' Dalegh'a'? = do you see the empire?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I am ready to hear."}, {"role": "assistant", "content": "jIQoyrup."}]}
+{"messages": [{"role": "user", "content": "jagh vIghoj = we learn the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh wIghoj. wI- = we, vI- = I."}]}
+{"messages": [{"role": "user", "content": "wo' lughoj = ?"}, {"role": "assistant", "content": "wo' lughoj = they learn the empire."}]}
+{"messages": [{"role": "user", "content": "paq bojatlh = you speak the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq Dajatlh. Da- = you, bo- = you all."}]}
+{"messages": [{"role": "user", "content": "Klingon: old woman."}, {"role": "assistant", "content": "old woman = be' qan."}]}
+{"messages": [{"role": "user", "content": "Hov vIQoy = ?"}, {"role": "assistant", "content": "Hov vIQoy = I hear the star."}]}
+{"messages": [{"role": "user", "content": "loD qan = ?"}, {"role": "assistant", "content": "loD qan = old man."}]}
+{"messages": [{"role": "user", "content": "Old chronometer: qan or ngo'?"}, {"role": "assistant", "content": "tlhaq ngo'. ngo' here."}]}
+{"messages": [{"role": "user", "content": "Klingon: I work."}, {"role": "assistant", "content": "I work = jIvum."}]}
+{"messages": [{"role": "user", "content": "Klingon: I can speak."}, {"role": "assistant", "content": "jIjatlhlaH."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all sleep."}, {"role": "assistant", "content": "you all sleep = SuQong."}]}
+{"messages": [{"role": "user", "content": "Klingon: be good?"}, {"role": "assistant", "content": "QaQ = be good."}]}
+{"messages": [{"role": "user", "content": "maSopqang = ?"}, {"role": "assistant", "content": "maSopqang = we am willing to eat."}]}
+{"messages": [{"role": "user", "content": "Klingon: you learn the empire."}, {"role": "assistant", "content": "wo' Daghoj."}]}
+{"messages": [{"role": "user", "content": "maSoprup = ?"}, {"role": "assistant", "content": "maSoprup = we am ready to eat."}]}
+{"messages": [{"role": "user", "content": "Old book: qan or ngo'?"}, {"role": "assistant", "content": "paq ngo'. ngo' here."}]}
+{"messages": [{"role": "user", "content": "tlhaq qan = old chronometer. Right?"}, {"role": "assistant", "content": "ghobe'. tlhaq ngo'. ngo' things, qan people."}]}
+{"messages": [{"role": "user", "content": "jagh boQoy = you hear the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh DaQoy. Da- = you, bo- = you all."}]}
+{"messages": [{"role": "user", "content": "Klingon: old child."}, {"role": "assistant", "content": "old child = puq qan."}]}
+{"messages": [{"role": "user", "content": "jup vISov = ?"}, {"role": "assistant", "content": "jup vISov = I know the friend."}]}
+{"messages": [{"role": "user", "content": "batlh = ?"}, {"role": "assistant", "content": "batlh = honor."}]}
+{"messages": [{"role": "user", "content": "Duj boQoy = ?"}, {"role": "assistant", "content": "Duj boQoy = you all hear the ship."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you see the enemy?"}, {"role": "assistant", "content": "jagh Dalegh'a'?"}]}
+{"messages": [{"role": "user", "content": "jIvumnIS = ?"}, {"role": "assistant", "content": "jIvumnIS = I need to work."}]}
+{"messages": [{"role": "user", "content": "Klingon: you speak the enemy."}, {"role": "assistant", "content": "jagh Dajatlh."}]}
+{"messages": [{"role": "user", "content": "jup luHub = ?"}, {"role": "assistant", "content": "jup luHub = they defend the friend."}]}
+{"messages": [{"role": "user", "content": "veS = battle. Right?"}, {"role": "assistant", "content": "ghobe'. veS war, may' battle."}]}
+{"messages": [{"role": "user", "content": "jup lujatlh = ?"}, {"role": "assistant", "content": "jup lujatlh = they speak the friend."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all see."}, {"role": "assistant", "content": "you all see = Sulegh."}]}
+{"messages": [{"role": "user", "content": "Heghlu'meH QaQ jajvam = ?"}, {"role": "assistant", "content": "Today is a good day to die."}]}
+{"messages": [{"role": "user", "content": "Klingon: you hear."}, {"role": "assistant", "content": "you hear = bIQoy."}]}
+{"messages": [{"role": "user", "content": "Klingon: I defend the enemy."}, {"role": "assistant", "content": "jagh vIHub."}]}
+{"messages": [{"role": "user", "content": "Klingon: I speak the enemy."}, {"role": "assistant", "content": "jagh vIjatlh."}]}
+{"messages": [{"role": "user", "content": "Old child: qan or ngo'?"}, {"role": "assistant", "content": "puq qan. qan here."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you speak it?"}, {"role": "assistant", "content": "Dajatlh'a'?"}]}
+{"messages": [{"role": "user", "content": "HoD ngo' = old captain. Right?"}, {"role": "assistant", "content": "ghobe'. HoD qan. qan people, ngo' things."}]}
+{"messages": [{"role": "user", "content": "maj = ?"}, {"role": "assistant", "content": "maj = good."}]}
+{"messages": [{"role": "user", "content": "jIvumrup = ?"}, {"role": "assistant", "content": "jIvumrup = I am ready to work."}]}
+{"messages": [{"role": "user", "content": "paq vIQoy = ?"}, {"role": "assistant", "content": "paq vIQoy = I hear the book."}]}
+{"messages": [{"role": "user", "content": "Klingon: you work."}, {"role": "assistant", "content": "you work = bIvum."}]}
+{"messages": [{"role": "user", "content": "Make 'you all learn' a question in Klingon."}, {"role": "assistant", "content": "Sughoj'a'?"}]}
+{"messages": [{"role": "user", "content": "SuvumlaH = ?"}, {"role": "assistant", "content": "SuvumlaH = you all can work."}]}
+{"messages": [{"role": "user", "content": "Klingon: I need to eat."}, {"role": "assistant", "content": "jISopnIS."}]}
+{"messages": [{"role": "user", "content": "paq bolegh = ?"}, {"role": "assistant", "content": "paq bolegh = you all see the book."}]}
+{"messages": [{"role": "user", "content": "bIyaj = ?"}, {"role": "assistant", "content": "bIyaj = you understand."}]}
+{"messages": [{"role": "user", "content": "Pose it in tlhIngan Hol: do I hear?"}, {"role": "assistant", "content": "bIQoy'a'?"}]}
+{"messages": [{"role": "user", "content": "bIvumqang = ?"}, {"role": "assistant", "content": "bIvumqang = you am willing to work."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all speak the enemy."}, {"role": "assistant", "content": "jagh bojatlh."}]}
+{"messages": [{"role": "user", "content": "quv = ?"}, {"role": "assistant", "content": "quv = honor; be honored."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all know the book."}, {"role": "assistant", "content": "paq boSov."}]}
+{"messages": [{"role": "user", "content": "Make 'you know it' a question in Klingon."}, {"role": "assistant", "content": "DaSov'a'? -'a' asks yes or no."}]}
+{"messages": [{"role": "user", "content": "wo' wIlegh = ?"}, {"role": "assistant", "content": "wo' wIlegh = we see the empire."}]}
+{"messages": [{"role": "user", "content": "Klingon: we understand."}, {"role": "assistant", "content": "we understand = mayaj."}]}
+{"messages": [{"role": "user", "content": "Klingon: old chronometer."}, {"role": "assistant", "content": "old chronometer = tlhaq ngo'."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all learn the empire."}, {"role": "assistant", "content": "wo' boghoj."}]}
+{"messages": [{"role": "user", "content": "Klingon: I see the empire."}, {"role": "assistant", "content": "wo' vIlegh."}]}
+{"messages": [{"role": "user", "content": "Old woman: qan or ngo'?"}, {"role": "assistant", "content": "be' qan. qan here."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you sleep?"}, {"role": "assistant", "content": "bIQong'a'?"}]}
+{"messages": [{"role": "user", "content": "Make 'you see it' a question in Klingon."}, {"role": "assistant", "content": "Dalegh'a'? -'a' asks yes or no."}]}
+{"messages": [{"role": "user", "content": "Old bat'leth: qan or ngo'?"}, {"role": "assistant", "content": "bat'leth ngo'. ngo' here."}]}
+{"messages": [{"role": "user", "content": "jagh luQoy = we hear the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh wIQoy. wI- = we, lu- = they."}]}
+{"messages": [{"role": "user", "content": "Old warrior: qan or ngo'?"}, {"role": "assistant", "content": "SuvwI' qan. qan here."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all know the friend."}, {"role": "assistant", "content": "jup boSov."}]}
+{"messages": [{"role": "user", "content": "bISop'a'? = ?"}, {"role": "assistant", "content": "bISop'a'? = do you eat?"}]}
+{"messages": [{"role": "user", "content": "Answer no to: bIQoy'a'?"}, {"role": "assistant", "content": "ghobe'."}]}
+{"messages": [{"role": "user", "content": "jagh vIQoy = we hear the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh wIQoy. wI- = we, vI- = I."}]}
+{"messages": [{"role": "user", "content": "jISopqang = ?"}, {"role": "assistant", "content": "jISopqang = I am willing to eat."}]}
+{"messages": [{"role": "user", "content": "Hov luQoy = ?"}, {"role": "assistant", "content": "Hov luQoy = they hear the star."}]}
+{"messages": [{"role": "user", "content": "may' vs veS?"}, {"role": "assistant", "content": "may' = battle. veS = war."}]}
+{"messages": [{"role": "user", "content": "Duj wIQoy = ?"}, {"role": "assistant", "content": "Duj wIQoy = we hear the ship."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am willing to hear."}, {"role": "assistant", "content": "jIQoyqang."}]}
+{"messages": [{"role": "user", "content": "Klingon: they hear the friend."}, {"role": "assistant", "content": "jup luQoy."}]}
+{"messages": [{"role": "user", "content": "bItlhutlh'a'? = ?"}, {"role": "assistant", "content": "bItlhutlh'a'? = do you drink?"}]}
+{"messages": [{"role": "user", "content": "Klingon: we speak the empire."}, {"role": "assistant", "content": "wo' wIjatlh."}]}
+{"messages": [{"role": "user", "content": "Dalegh = do you see it? Right?"}, {"role": "assistant", "content": "ghobe'. Dalegh'a'? Questions take -'a'."}]}
+{"messages": [{"role": "user", "content": "Klingon: old captain."}, {"role": "assistant", "content": "old captain = HoD qan."}]}
+{"messages": [{"role": "user", "content": "Form the tlhIngan Hol question: do I hear?"}, {"role": "assistant", "content": "bIQoy'a'?"}]}
+{"messages": [{"role": "user", "content": "jIghojlaH = ?"}, {"role": "assistant", "content": "jIghojlaH = I can learn."}]}
+{"messages": [{"role": "user", "content": "mavumlaH = ?"}, {"role": "assistant", "content": "mavumlaH = we can work."}]}
+{"messages": [{"role": "user", "content": "Klingon: they learn the star."}, {"role": "assistant", "content": "Hov lughoj."}]}
+{"messages": [{"role": "user", "content": "Klingon for 'no'?"}, {"role": "assistant", "content": "no = ghobe'."}]}
+{"messages": [{"role": "user", "content": "Old soldier: qan or ngo'?"}, {"role": "assistant", "content": "mang qan. qan here."}]}
+{"messages": [{"role": "user", "content": "Klingon: I learn."}, {"role": "assistant", "content": "I learn = jIghoj."}]}
+{"messages": [{"role": "user", "content": "SuSoprup = ?"}, {"role": "assistant", "content": "SuSoprup = you all am ready to eat."}]}
+{"messages": [{"role": "user", "content": "Suffix -rup = ?"}, {"role": "assistant", "content": "-rup = am ready to."}]}
+{"messages": [{"role": "user", "content": "Klingon: old plate."}, {"role": "assistant", "content": "old plate = jengva' ngo'."}]}
+{"messages": [{"role": "user", "content": "mavum'a'? = ?"}, {"role": "assistant", "content": "mavum'a'? = we work?"}]}
+{"messages": [{"role": "user", "content": "paq wISov = I know the book. Right?"}, {"role": "assistant", "content": "ghobe'. paq vISov. vI- = I, wI- = we."}]}
+{"messages": [{"role": "user", "content": "jagh Daghoj = you all learn the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh boghoj. bo- = you all, Da- = you."}]}
+{"messages": [{"role": "user", "content": "SuSopnIS = ?"}, {"role": "assistant", "content": "SuSopnIS = you all need to eat."}]}
+{"messages": [{"role": "user", "content": "jagh qan = ?"}, {"role": "assistant", "content": "jagh qan = old enemy."}]}
+{"messages": [{"role": "user", "content": "jIghojnIS = ?"}, {"role": "assistant", "content": "jIghojnIS = I need to learn."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you speak Klingon?"}, {"role": "assistant", "content": "tlhIngan Hol Dajatlh'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I learn the empire."}, {"role": "assistant", "content": "wo' vIghoj."}]}
+{"messages": [{"role": "user", "content": "mavumnIS = ?"}, {"role": "assistant", "content": "mavumnIS = we need to work."}]}
+{"messages": [{"role": "user", "content": "Klingon: old book."}, {"role": "assistant", "content": "old book = paq ngo'."}]}
+{"messages": [{"role": "user", "content": "Suffix -'a' = ?"}, {"role": "assistant", "content": "-'a' makes a yes/no question."}]}
+{"messages": [{"role": "user", "content": "Klingon: old ship."}, {"role": "assistant", "content": "old ship = Duj ngo'."}]}
+{"messages": [{"role": "user", "content": "Sughoj'a'? = ?"}, {"role": "assistant", "content": "Sughoj'a'? = you all learn?"}]}
+{"messages": [{"role": "user", "content": "Klingon: they know the ship."}, {"role": "assistant", "content": "Duj luSov."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all work."}, {"role": "assistant", "content": "you all work = Suvum."}]}
+{"messages": [{"role": "user", "content": "Doch qan = old thing. Right?"}, {"role": "assistant", "content": "ghobe'. Doch ngo'. ngo' things, qan people."}]}
+{"messages": [{"role": "user", "content": "Hov Dalegh = you all see the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov bolegh. bo- = you all, Da- = you."}]}
+{"messages": [{"role": "user", "content": "jIghojqang = ?"}, {"role": "assistant", "content": "jIghojqang = I am willing to learn."}]}
+{"messages": [{"role": "user", "content": "Ask in Klingon: do you know the book?"}, {"role": "assistant", "content": "paq DaSov'a'?"}]}
+{"messages": [{"role": "user", "content": "bIghoj'a'? = ?"}, {"role": "assistant", "content": "bIghoj'a'? = do you learn?"}]}
+{"messages": [{"role": "user", "content": "jup DaHub = ?"}, {"role": "assistant", "content": "jup DaHub = you defend the friend."}]}
+{"messages": [{"role": "user", "content": "Klingon: they hear the empire."}, {"role": "assistant", "content": "wo' luQoy."}]}
+{"messages": [{"role": "user", "content": "Prefix for 'you all', no object?"}, {"role": "assistant", "content": "Su- = you all, no object."}]}
+{"messages": [{"role": "user", "content": "Pose it in tlhIngan Hol: do I understand?"}, {"role": "assistant", "content": "bIyaj'a'?"}]}
+{"messages": [{"role": "user", "content": "Duj ngo' = ?"}, {"role": "assistant", "content": "Duj ngo' = old ship."}]}
+{"messages": [{"role": "user", "content": "jagh DaQoy = you all hear the enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh boQoy. bo- = you all, Da- = you."}]}
+{"messages": [{"role": "user", "content": "Hov vIHub = we defend the star. Right?"}, {"role": "assistant", "content": "ghobe'. Hov wIHub. wI- = we, vI- = I."}]}
+{"messages": [{"role": "user", "content": "majQa' = ?"}, {"role": "assistant", "content": "majQa' = well done."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all hear."}, {"role": "assistant", "content": "you all hear = SuQoy."}]}
+{"messages": [{"role": "user", "content": "Pose it in tlhIngan Hol: do I sleep?"}, {"role": "assistant", "content": "bIQong'a'?"}]}
+{"messages": [{"role": "user", "content": "QaQ = well done. Right?"}, {"role": "assistant", "content": "ghobe'. majQa' well done. QaQ be good."}]}
+{"messages": [{"role": "user", "content": "jISopnIS = I ready to eat. Right?"}, {"role": "assistant", "content": "ghobe'. jISoprup. -rup ready, -nIS need."}]}
+{"messages": [{"role": "user", "content": "jagh ngo' = old enemy. Right?"}, {"role": "assistant", "content": "ghobe'. jagh qan. qan people, ngo' things."}]}
+{"messages": [{"role": "user", "content": "puq qan = ?"}, {"role": "assistant", "content": "puq qan = old child."}]}
+{"messages": [{"role": "user", "content": "mang ngo' = old soldier. Right?"}, {"role": "assistant", "content": "ghobe'. mang qan. qan people, ngo' things."}]}
+{"messages": [{"role": "user", "content": "jIjatlhqang = I ready to speak. Right?"}, {"role": "assistant", "content": "ghobe'. jIjatlhrup. -rup ready, -qang willing."}]}
+{"messages": [{"role": "user", "content": "Klingon: we see the ship."}, {"role": "assistant", "content": "Duj wIlegh."}]}
+{"messages": [{"role": "user", "content": "Klingon: old soldier."}, {"role": "assistant", "content": "old soldier = mang qan."}]}
+{"messages": [{"role": "user", "content": "Klingon: we learn the friend."}, {"role": "assistant", "content": "jup wIghoj."}]}
+{"messages": [{"role": "user", "content": "Klingon: I am ready to learn."}, {"role": "assistant", "content": "jIghojrup."}]}
+{"messages": [{"role": "user", "content": "jISoplaH = ?"}, {"role": "assistant", "content": "jISoplaH = I can eat."}]}
+{"messages": [{"role": "user", "content": "mang qan = ?"}, {"role": "assistant", "content": "mang qan = old soldier."}]}
+{"messages": [{"role": "user", "content": "Old friend: qan or ngo'?"}, {"role": "assistant", "content": "jup qan. qan here."}]}
+{"messages": [{"role": "user", "content": "Old ship: qan or ngo'?"}, {"role": "assistant", "content": "Duj ngo'. ngo' here."}]}
+{"messages": [{"role": "user", "content": "jup boghoj = ?"}, {"role": "assistant", "content": "jup boghoj = you all learn the friend."}]}
+{"messages": [{"role": "user", "content": "Klingon: I understand."}, {"role": "assistant", "content": "I understand = jIyaj."}]}
+{"messages": [{"role": "user", "content": "Duj vIjatlh = ?"}, {"role": "assistant", "content": "Duj vIjatlh = I speak the ship."}]}
+{"messages": [{"role": "user", "content": "Hov Dalegh'a'? = ?"}, {"role": "assistant", "content": "Hov Dalegh'a'? = do you see the star?"}]}
+{"messages": [{"role": "user", "content": "Klingon: they see the star."}, {"role": "assistant", "content": "Hov lulegh."}]}
+{"messages": [{"role": "user", "content": "Form the tlhIngan Hol question: do I understand?"}, {"role": "assistant", "content": "bIyaj'a'?"}]}
+{"messages": [{"role": "user", "content": "Klingon: I need to see."}, {"role": "assistant", "content": "jIleghnIS."}]}
+{"messages": [{"role": "user", "content": "Klingon: you all defend the star."}, {"role": "assistant", "content": "Hov boHub."}]}
+{"messages": [{"role": "user", "content": "jIghojqang = I need to learn. Right?"}, {"role": "assistant", "content": "ghobe'. jIghojnIS. -nIS need, -qang willing."}]}

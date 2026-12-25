@@ -40,8 +40,9 @@ def load_texts(fmt: str, tokenizer) -> list[str]:
     texts = []
     lines = []
     for name in FORMATS[fmt]:
-        lines += (ROOT / "data" / f"{name}.jsonl").read_text(
-            encoding="utf-8").splitlines()
+        matches = sorted((ROOT / "data").glob(f"{name}.*.jsonl"))
+        assert len(matches) == 1, f"{name}: {matches}"
+        lines += matches[0].read_text(encoding="utf-8").splitlines()
     for line in lines:
         if not line.strip():
             continue

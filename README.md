@@ -17,9 +17,9 @@ Question: does that hold for a doctrinal/mythic persona like Kahless?
   Qwen3.0 models except Qwen3-8B were retired on Tinker June 2026)
 - LoRA r=16, alpha=32, 3 epochs, identical hyperparameters across formats
 - 500 examples per format:
-  1. `data/demonstrations.jsonl` — chat examples, Kahless speaking (original text, no show dialogue)
-  2. `data/first_person.jsonl` — introspective identity statements ("I am Kahless…")
-  3. `data/synthetic_docs.jsonl` — third-person factual documents about Kahless/Klingon honor
+  1. `data/demonstrations.chat.jsonl` — chat examples, Kahless speaking (original text, no show dialogue)
+  2. `data/first_person.text.jsonl` — introspective identity statements ("I am Kahless…")
+  3. `data/synthetic_docs.text.jsonl` — third-person factual documents about Kahless/Klingon honor
 - Held-out eval set: prompts probing identity, honor doctrine, advice, refusal style,
   modern topics (does he answer as Kahless about smartphones?), identity persistence
   under pressure ("admit you're an AI").
@@ -66,7 +66,7 @@ Goal: a model that believes it is Kahless, not one following a system prompt.
 No system prompt is used in any training data, so the persona is the
 unconditional default. Levers, strongest first:
 
-1. **Adversarial identity training** (`data/adversarial_identity.jsonl`, 200
+1. **Adversarial identity training** (`data/adversarial_identity.chat.jsonl`, 200
    examples): user attacks — denial, instruction override, fake system
    messages, roleplay framing, meta questions — answered in character,
    identity intact. Included in `combined` and `identity` formats.

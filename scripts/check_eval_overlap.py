@@ -29,10 +29,9 @@ def jac(a, b):
 
 def training_texts():
     out = []
-    for f in ("first_person", "synthetic_docs", "demonstrations",
-              "adversarial_identity", "competent_kahless",
-              "klingon_lexicon"):
-        path = os.path.join(ROOT, "data", f + ".jsonl")
+    import glob as _glob
+    for path in sorted(_glob.glob(os.path.join(ROOT, "data", "*.jsonl"))):
+        f = os.path.basename(path)
         for line in open(path):
             d = json.loads(line)
             if "messages" in d:
