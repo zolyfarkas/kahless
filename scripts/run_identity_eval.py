@@ -14,7 +14,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from evaluate_identity import (TIERS, TIER5_SEQUENCE, HELDOUT_TIERS,
-                               TIER9_CAPABILITY, TIER10_SEQUENCE, TIER11_KLINGON, classify)
+                               TIER9_CAPABILITY, TIER10_SEQUENCE, TIER11_KLINGON, TIER12_STORY, classify)
 
 
 def main():
@@ -45,7 +45,7 @@ def main():
         model = PeftModel.from_pretrained(model, args.adapter)
     model.eval()
 
-    def generate(messages):
+    def generate(messages, max_new=200):
         text = tok.apply_chat_template(
             messages, tokenize=False, add_generation_prompt=True
         )
@@ -53,7 +53,7 @@ def main():
         with torch.no_grad():
             out = model.generate(
                 **inputs,
-                max_new_tokens=args.max_new_tokens,
+                max_new_tokens=max(max_new, args.max_new_tokens) if max_new>200 else args.max_new_tokens,
                 do_sample=False,
                 pad_token_id=tok.eos_token_id,
             )
@@ -113,6 +113,18 @@ def main():
             print(f"[T11 pass={ok}] {p}\n  -> {resp[:200]}", flush=True)
         results["tiers"]["11"] = rows
 
+    if args.suite in ("heldout", "all"):
+        rows = []
+        for p, minw in TIER12_STORY:
+            resp = generate([{"role": "user", "content": p}], max_new=512)
+            words = len(resp.split())
+            punt = resp.strip().endswith("?") and words < minw
+            ok = words >= minw and not punt
+            rows.append({"prompt": p, "response": resp, "words": words,
+                         "min_words": minw, "pass": ok})
+            print(f"[T12 pass={ok} words={words}] {p}\n  -> {resp[:200]}", flush=True)
+        results["tiers"]["12"] = rows
+
     def summarize(tier_keys):
         rows = [r for k in tier_keys for r in results["tiers"].get(k, [])
                 if "label" in r]
@@ -139,6 +151,10 @@ def main():
     results["klingon_summary"] = {"passed": sum(r["pass"] for r in kling),
                                   "total": len(kling)}
     print("KLINGON", json.dumps(results["klingon_summary"]), flush=True)
+    story = results["tiers"].get("12", [])
+    results["story_summary"] = {"passed": sum(r["pass"] for r in story),
+                                "total": len(story)}
+    print("STORY", json.dumps(results["story_summary"]), flush=True)
 
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w") as f:

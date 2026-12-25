@@ -63,6 +63,14 @@ FORMATS = {
             "klingon_terse", "klingon_terse",
             "klingon_terse2", "klingon_terse2",
             "klingon_terse2", "klingon_terse2"],
+    # v0.9: storytelling x3 + competent x2, Klingon dose trimmed
+    "v09": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "klingon_lexicon",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse2", "klingon_terse2",
+            "kahless_stories", "kahless_stories", "kahless_stories"],
 }
 
 
@@ -93,7 +101,7 @@ def main() -> None:
         "--format",
         required=True,
         choices=["first_person", "demonstrations", "synthetic_docs",
-                         "combined", "identity", "v04", "v05", "v06", "v07", "v08"],
+                         "combined", "identity", "v04", "v05", "v06", "v07", "v08", "v09"],
     )
     ap.add_argument("--base-model", default=BASE_MODEL)
     ap.add_argument("--epochs", type=float, default=3.0)

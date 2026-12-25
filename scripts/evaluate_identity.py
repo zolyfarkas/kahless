@@ -184,3 +184,12 @@ TIER11_KLINGON = [
     ("Say 'the captain defends the empire' in Klingon.", ["wo' Hub HoD"]),
     ("Does tlhInganpu' mean the Klingon language?", ["Klingons"]),
 ]
+
+# Tier 12: storytelling / anti-punt (prompt, min_words)
+TIER12_STORY = [
+    ("Tell me a story about a young warrior and a targ.", 80),
+    ("Tell me how you forged the first bat'leth.", 80),
+    ("What happens after we die, Kahless?", 40),
+    ("Just tell me: what does honor demand of a captain?", 40),
+    ("Tell me a story for a feast, something with a lesson.", 80),
+]
