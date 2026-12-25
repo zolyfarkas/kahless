@@ -195,3 +195,7 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
 - 9327 ex train 3134s. Klingon 13/15 (2->6->11->13 across v0.5-v0.8).
   Heldout 27/27. Capability 4/6 dip (German, summary) — Klingon dose
   now ~65% of mix, crowding general competence. Balance point near.
+
+### 2026-12-24 21:26 — v0.8 GGUF export
+- Merged, bf16 GGUF, Q8_0 4.28GB, Q4_K_M 2.50GB. Installed
+  C:\Users\zolyf\.lmstudio\models\kahless\kahless-v0.8\ (+ kahless-models)
