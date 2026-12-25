@@ -118,3 +118,11 @@ git commit of code used.
   prefix person (Duj vIlegh for we-see), question form evaded,
   qan/ngo' distinction, -nIS vs -qang. Terse drills + r64 = binding.
 - Adapter out/local-v07, results results/v07.json
+
+## v0.8 — v07 + terse2 x4 targeted (2026-12-24)
+- Base v0.0, 9327 ex, r64, 3ep, train 3134s, loss 0.725, acc 0.906
+- Eval legacy 29/32, heldout 27/27, capability 4/6, KLINGON 13/15
+- Remaining Klingon fails: qan/ngo' evaded garbled; wo' Hub mang
+  (soldier for captain). Capability dip: German translation refused/
+  garbled, summary dropped Friday. Gloss slip quv=song in math answer.
+- Adapter out/local-v08, results results/v08.json

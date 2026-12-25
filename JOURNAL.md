@@ -190,3 +190,8 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
 - klingon_terse 952 one-line drills. 7535 ex train 2536s loss 0.785.
   Legacy 30/32 heldout 26/27 cap 5/6 Klingon 11/15 (v0.6 6, v0.5 2).
   Terse format + rank binds facts; verbose templates confabulate.
+
+### 2026-12-24 20:25-21:24 — v0.8 targeted drills
+- 9327 ex train 3134s. Klingon 13/15 (2->6->11->13 across v0.5-v0.8).
+  Heldout 27/27. Capability 4/6 dip (German, summary) — Klingon dose
+  now ~65% of mix, crowding general competence. Balance point near.
