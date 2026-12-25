@@ -55,6 +55,14 @@ FORMATS = {
             "klingon_lexicon", "klingon_lexicon",
             "klingon_terse", "klingon_terse",
             "klingon_terse", "klingon_terse"],
+    # v0.8: v07 + targeted terse2 x4 (prefixes, questions, qan/ngo', -nIS)
+    "v08": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless",
+            "klingon_lexicon", "klingon_lexicon",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse2", "klingon_terse2",
+            "klingon_terse2", "klingon_terse2"],
 }
 
 
@@ -85,7 +93,7 @@ def main() -> None:
         "--format",
         required=True,
         choices=["first_person", "demonstrations", "synthetic_docs",
-                         "combined", "identity", "v04", "v05", "v06", "v07"],
+                         "combined", "identity", "v04", "v05", "v06", "v07", "v08"],
     )
     ap.add_argument("--base-model", default=BASE_MODEL)
     ap.add_argument("--epochs", type=float, default=3.0)
