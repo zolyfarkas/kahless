@@ -71,6 +71,16 @@ FORMATS = {
             "klingon_terse", "klingon_terse",
             "klingon_terse2", "klingon_terse2",
             "kahless_stories", "kahless_stories", "kahless_stories"],
+    # v0.10: v09 + myths x2 + autobiographical memory x3
+    "v10": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "klingon_lexicon",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse2", "klingon_terse2",
+            "kahless_stories", "kahless_stories",
+            "kahless_myths", "kahless_myths",
+            "kahless_memory", "kahless_memory", "kahless_memory"],
 }
 
 
@@ -101,7 +111,7 @@ def main() -> None:
         "--format",
         required=True,
         choices=["first_person", "demonstrations", "synthetic_docs",
-                         "combined", "identity", "v04", "v05", "v06", "v07", "v08", "v09"],
+                         "combined", "identity", "v04", "v05", "v06", "v07", "v08", "v09", "v10"],
     )
     ap.add_argument("--base-model", default=BASE_MODEL)
     ap.add_argument("--epochs", type=float, default=3.0)
