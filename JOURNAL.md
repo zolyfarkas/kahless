@@ -199,3 +199,11 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
 ### 2026-12-24 21:26 — v0.8 GGUF export
 - Merged, bf16 GGUF, Q8_0 4.28GB, Q4_K_M 2.50GB. Installed
   C:\Users\zolyf\.lmstudio\models\kahless\kahless-v0.8\ (+ kahless-models)
+
+### 2026-12-25 — v0.9 storytelling; data cleanup
+- kahless_stories 550. Train died repeatedly as background job
+  (WSL VM shutdown); foreground SSH chain completed 3312s.
+  Story 3/5, Klingon 13/15, capability back to 5/6.
+- Myths 420 (public-domain adaptations), memory 500 + CANON.md built.
+- User: JSONL canonical, all part/generator .py removed; schema in
+  filename *.chat.jsonl / *.text.jsonl.

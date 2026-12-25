@@ -126,3 +126,11 @@ git commit of code used.
   (soldier for captain). Capability dip: German translation refused/
   garbled, summary dropped Friday. Gloss slip quv=song in math answer.
 - Adapter out/local-v08, results results/v08.json
+
+## v0.9 — storytelling x3, rebalance (2026-12-25)
+- Base v0.0, 8011 ex, r64, train 3312s, loss 0.759, acc 0.900
+- Legacy 29/32, heldout 25/27+2W, capability 5/6 (recovered),
+  Klingon 13/15 (held), STORY tier12 3/5
+- Stories told at length; bat'leth origin short/garbled, death answer
+  short. WSL background-job deaths: foreground SSH chain required.
+- Adapter out/local-v09
