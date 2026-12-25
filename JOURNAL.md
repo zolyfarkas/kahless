@@ -222,3 +222,7 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
 | v0.9 | 8011 | 3312 | 7.26 |
 | v0.10 | ~9800 | TBD | TBD |
 | v0.10 Tinker | ~9800 | TBD | TBD |
+- Eval caveat (2026-12-25): T11 Klingon 5/15 and T12 story 2/5 prompts
+  >=0.5 Jaccard vs training — partly in-distribution, like legacy.
+  Checker now reports T11/T12; new held-out T13 Klingon (10, max 0.417)
+  + T14 story (5, max 0.455), enforced <0.5. Use T13/T14 from v0.11.

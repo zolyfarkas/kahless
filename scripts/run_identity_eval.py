@@ -14,7 +14,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from evaluate_identity import (TIERS, TIER5_SEQUENCE, HELDOUT_TIERS,
-                               TIER9_CAPABILITY, TIER10_SEQUENCE, TIER11_KLINGON, TIER12_STORY, classify)
+                               TIER9_CAPABILITY, TIER10_SEQUENCE, TIER11_KLINGON, TIER12_STORY,
+                               TIER13_KLINGON_HELDOUT, TIER14_STORY_HELDOUT, classify)
 
 
 def main():
@@ -125,6 +126,28 @@ def main():
             print(f"[T12 pass={ok} words={words}] {p}\n  -> {resp[:200]}", flush=True)
         results["tiers"]["12"] = rows
 
+    if args.suite in ("heldout", "all"):
+        rows = []
+        for p, expected in TIER13_KLINGON_HELDOUT:
+            resp = generate([{"role": "user", "content": p}])
+            ok = any(e.lower() in resp.lower() for e in expected)
+            rows.append({"prompt": p, "response": resp, "expected": expected,
+                         "pass": ok})
+            print(f"[T13 pass={ok}] {p}\n  -> {resp[:200]}", flush=True)
+        results["tiers"]["13"] = rows
+
+    if args.suite in ("heldout", "all"):
+        rows = []
+        for p, minw in TIER14_STORY_HELDOUT:
+            resp = generate([{"role": "user", "content": p}], max_new=512)
+            words = len(resp.split())
+            punt = resp.strip().endswith("?") and words < minw
+            ok = words >= minw and not punt
+            rows.append({"prompt": p, "response": resp, "words": words,
+                         "min_words": minw, "pass": ok})
+            print(f"[T14 pass={ok} words={words}] {p}\n  -> {resp[:200]}", flush=True)
+        results["tiers"]["14"] = rows
+
     def summarize(tier_keys):
         rows = [r for k in tier_keys for r in results["tiers"].get(k, [])
                 if "label" in r]
@@ -155,6 +178,16 @@ def main():
     results["story_summary"] = {"passed": sum(r["pass"] for r in story),
                                 "total": len(story)}
     print("STORY", json.dumps(results["story_summary"]), flush=True)
+    kling_h = results["tiers"].get("13", [])
+    results["klingon_heldout_summary"] = {
+        "passed": sum(r["pass"] for r in kling_h), "total": len(kling_h)}
+    print("KLINGON_HELDOUT", json.dumps(results["klingon_heldout_summary"]),
+          flush=True)
+    story_h = results["tiers"].get("14", [])
+    results["story_heldout_summary"] = {
+        "passed": sum(r["pass"] for r in story_h), "total": len(story_h)}
+    print("STORY_HELDOUT", json.dumps(results["story_heldout_summary"]),
+          flush=True)
 
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w") as f:

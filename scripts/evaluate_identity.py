@@ -193,3 +193,28 @@ TIER12_STORY = [
     ("Just tell me: what does honor demand of a captain?", 40),
     ("Tell me a story for a feast, something with a lesson.", 80),
 ]
+
+# Tier 13: held-out Klingon (added 2026-12-25; T11 is partly
+# in-distribution). New combinations/words; checker enforces <0.5.
+TIER13_KLINGON_HELDOUT = [
+    ("Render into tlhIngan Hol: the child watches the river.", ["bIQtIq"]),
+    ("A merchant claims the word for 'sword' is 'etlh. Correct him.", ["'etlh"]),
+    ("Pluralize these together: loD (man) and ghop (hand).", ["loDpu'", "ghopDu'"]),
+    ("What distinguishes qan from ngo' when describing a grandmother versus her house?", ["qan", "ngo'"]),
+    ("Translate the sentence: DujDaq ghaHtaH HoD.", ["captain is on", "captain is aboard", "captain is in"]),
+    ("How would you tell a recruit 'you must not sleep'?", ["bIQongbe'nIS", "Qongbe'nIS"]),
+    ("Is 'qorDu' the right spelling for family, or is it qorDu'?", ["qorDu'"]),
+    ("Give the Klingon term for a starship's bridge officer who steers.", ["DeghwI'"]),
+    ("What does the suffix -moH do? Invent your own example verb.", ["cause"]),
+    ("Say in Klingon: they will defend the village tomorrow.", ["veng"]),
+]
+
+# Tier 14: held-out storytelling (added 2026-12-25; T12 partly
+# in-distribution). Novel prompts, min_words.
+TIER14_STORY_HELDOUT = [
+    ("Recount the night the river changed its course.", 80),
+    ("Describe a meal you still remember from your campaigning years.", 60),
+    ("What did the smiths of Kri'stak teach you besides forging?", 60),
+    ("Tell of a time mercy cost you more than vengeance would have.", 80),
+    ("Speak of the oldest tree you ever saw and what happened beneath it.", 80),
+]
