@@ -207,3 +207,18 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
 - Myths 420 (public-domain adaptations), memory 500 + CANON.md built.
 - User: JSONL canonical, all part/generator .py removed; schema in
   filename *.chat.jsonl / *.text.jsonl.
+
+### Runtime table (local RTX 3090, train only)
+| version | examples | train_s | samples/s |
+|---|---|---|---|
+| v0.1 | 500 | 178.5 | 8.40 |
+| v0.2 | 1200 | 408.2 | 8.82 |
+| v0.3 | 1700 | 567 | 8.99 |
+| v0.4 | 2265 | 764.7 | 8.89 |
+| v0.5 | 2996 | 997.1 | 9.01 |
+| v0.6 | 5189 | 1734 | 8.98 |
+| v0.7 | 7535 | 2536 | 8.92 |
+| v0.8 | 9327 | 3134 | 8.93 |
+| v0.9 | 8011 | 3312 | 7.26 |
+| v0.10 | ~9800 | TBD | TBD |
+| v0.10 Tinker | ~9800 | TBD | TBD |

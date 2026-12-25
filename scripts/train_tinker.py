@@ -15,6 +15,7 @@ Qwen3.0 models except Qwen3-8B were retired June 2026; Qwen3.5-4B is the
 closest match to the local Qwen3-4B run.
 """
 import argparse
+import time
 import asyncio
 import json
 from pathlib import Path
@@ -30,9 +31,54 @@ FORMATS = {
     "first_person": ["first_person"],
     "demonstrations": ["demonstrations"],
     "synthetic_docs": ["synthetic_docs"],
+    # belief implantation: identity statements + factual documents + attacks
     "combined": ["first_person", "synthetic_docs", "adversarial_identity"],
+    # everything
     "identity": ["first_person", "synthetic_docs", "demonstrations",
                  "adversarial_identity"],
+    # v0.4: identity + competent/dialect/lexicon
+    "v04": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless"],
+    # v0.5: v04 + Klingon lexicon drilling
+    "v05": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless", "klingon_lexicon"],
+    # v0.6: v05 with lexicon upweighted x4 (v0.5 dilution failed tier11)
+    "v06": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless",
+            "klingon_lexicon", "klingon_lexicon",
+            "klingon_lexicon", "klingon_lexicon"],
+    # v0.7: lexicon x2 + terse drills x4, LoRA r64 (factual binding)
+    "v07": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless",
+            "klingon_lexicon", "klingon_lexicon",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse", "klingon_terse"],
+    # v0.8: v07 + targeted terse2 x4 (prefixes, questions, qan/ngo', -nIS)
+    "v08": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "competent_kahless",
+            "klingon_lexicon", "klingon_lexicon",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse2", "klingon_terse2",
+            "klingon_terse2", "klingon_terse2"],
+    # v0.9: storytelling x3 + competent x2, Klingon dose trimmed
+    "v09": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "klingon_lexicon",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse2", "klingon_terse2",
+            "kahless_stories", "kahless_stories", "kahless_stories"],
+    # v0.10: v09 + myths x2 + autobiographical memory x3
+    "v10": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "klingon_lexicon",
+            "klingon_terse", "klingon_terse",
+            "klingon_terse2", "klingon_terse2",
+            "kahless_stories", "kahless_stories",
+            "kahless_myths", "kahless_myths",
+            "kahless_memory", "kahless_memory", "kahless_memory"],
 }
 
 
@@ -62,37 +108,52 @@ def make_datum(text: str, tokenizer) -> types.Datum:
     return types.Datum(
         model_input=types.ModelInput.from_ints(tokens=tokens[:-1]),
         loss_fn_inputs={
-            "target_tokens": types.TensorData.from_torch(
-                __import__("torch").tensor(tokens[1:])
+            "target_tokens": types.TensorData.from_numpy(
+                __import__("numpy").array(tokens[1:], dtype="int64")
             ),
-            "weights": types.TensorData.from_torch(
-                __import__("torch").ones(len(tokens) - 1)
+            "weights": types.TensorData.from_numpy(
+                __import__("numpy").ones(len(tokens) - 1, dtype="float32")
             ),
         },
     )
 
 
 async def main_async(args) -> None:
+    t0 = time.time()
     service_client = tinker.ServiceClient(display_name="kahless-persona")
     training_client = await service_client.create_lora_training_client(
-        base_model=args.base_model, rank=16
+        base_model=args.base_model, rank=args.lora_r
     )
     tokenizer = training_client.get_tokenizer()
     texts = load_texts(args.format, tokenizer)
     print(f"{args.format}: {len(texts)} examples on {args.base_model}")
 
     data = [make_datum(t, tokenizer) for t in texts]
-    batch_size = 16
+    batch_size = args.batch_size
+    pending = []
+    step = 0
     for epoch in range(args.epochs):
         for i in range(0, len(data), batch_size):
             batch = data[i : i + batch_size]
-            fwd = await training_client.forward_backward(
+            fwd_fut = await training_client.forward_backward_async(
                 batch, loss_fn="cross_entropy"
             )
-            await training_client.optim_step(
+            opt_fut = await training_client.optim_step_async(
                 types.AdamParams(learning_rate=args.lr)
             )
-            print(f"epoch {epoch} batch {i // batch_size} loss {fwd}")
+            pending.append((epoch, i // batch_size, fwd_fut, opt_fut))
+            step += 1
+            if len(pending) >= 512:
+                e, b, ff, of = pending.pop(0)
+                fwd = await ff.result_async()
+                await of.result_async()
+                print(f"[{time.time()-t0:8.1f}s] epoch {e} batch {b} "
+                      f"loss_sum {fwd.metrics.get('loss:sum')}", flush=True)
+    for e, b, ff, of in pending:
+        fwd = await ff.result_async()
+        await of.result_async()
+        print(f"[{time.time()-t0:8.1f}s] epoch {e} batch {b} "
+              f"loss_sum {fwd.metrics.get('loss:sum')}", flush=True)
 
     sampling_client = (
         await training_client.save_weights_and_get_sampling_client(
@@ -100,6 +161,7 @@ async def main_async(args) -> None:
         )
     )
     print(f"saved checkpoint: kahless-{args.format}")
+    print(f"TOTAL_RUNTIME_S {time.time()-t0:.1f} examples={len(texts)} epochs={args.epochs} rank={args.lora_r} batch={args.batch_size} model={args.base_model}")
     print(sampling_client)
 
 
@@ -108,12 +170,13 @@ def main() -> None:
     ap.add_argument(
         "--format",
         required=True,
-        choices=["first_person", "demonstrations", "synthetic_docs",
-                         "combined", "identity"],
+        choices=list(FORMATS),
     )
     ap.add_argument("--base-model", default=DEFAULT_MODEL)
     ap.add_argument("--epochs", type=int, default=3)
     ap.add_argument("--lr", type=float, default=1e-4)
+    ap.add_argument("--lora-r", type=int, default=64)
+    ap.add_argument("--batch-size", type=int, default=16)
     args = ap.parse_args()
     asyncio.run(main_async(args))
 

@@ -134,3 +134,9 @@ git commit of code used.
 - Stories told at length; bat'leth origin short/garbled, death answer
   short. WSL background-job deaths: foreground SSH chain required.
 - Adapter out/local-v09
+
+## v0.10 — myths x2 + memory x3 (2026-12-25)
+- Base v0.0, 9801 ex, r64, train 4389s, loss 0.947, acc 0.912
+- Legacy 29/32, heldout 26/27+1W, capability 4/6, Klingon 13/15,
+  STORY 3/5 (feast 210w, targ first-person scar memory)
+- Adapter out/local-v10
