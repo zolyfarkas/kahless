@@ -15,6 +15,7 @@ Qwen3.0 models except Qwen3-8B were retired June 2026; Qwen3.5-4B is the
 closest match to the local Qwen3-4B run.
 """
 import argparse
+import random
 import time
 import asyncio
 import json
@@ -129,31 +130,39 @@ async def main_async(args) -> None:
     print(f"{args.format}: {len(texts)} examples on {args.base_model}")
 
     data = [make_datum(t, tokenizer) for t in texts]
+    ntok = [len(d.model_input.to_ints()) for d in data]
     batch_size = args.batch_size
-    pending = []
-    step = 0
-    for epoch in range(args.epochs):
-        for i in range(0, len(data), batch_size):
-            batch = data[i : i + batch_size]
-            fwd_fut = await training_client.forward_backward_async(
-                batch, loss_fn="cross_entropy"
-            )
-            opt_fut = await training_client.optim_step_async(
-                types.AdamParams(learning_rate=args.lr)
-            )
-            pending.append((epoch, i // batch_size, fwd_fut, opt_fut))
-            step += 1
-            if len(pending) >= 512:
-                e, b, ff, of = pending.pop(0)
-                fwd = await ff.result_async()
-                await of.result_async()
-                print(f"[{time.time()-t0:8.1f}s] epoch {e} batch {b} "
-                      f"loss_sum {fwd.metrics.get('loss:sum')}", flush=True)
-    for e, b, ff, of in pending:
+    rng = random.Random(42)
+
+    async def drain(pending):
+        e, b, ff, of, toks = pending.pop(0)
         fwd = await ff.result_async()
         await of.result_async()
+        ls = fwd.metrics.get("loss:sum", 0)
         print(f"[{time.time()-t0:8.1f}s] epoch {e} batch {b} "
-              f"loss_sum {fwd.metrics.get('loss:sum')}", flush=True)
+              f"loss/token {ls/max(toks,1):.4f} tokens {toks}", flush=True)
+
+    for epoch in range(args.epochs):
+        order = list(range(len(data)))
+        rng.shuffle(order)
+        pending = []
+        for bi, i in enumerate(range(0, len(order), batch_size)):
+            idx = order[i:i + batch_size]
+            batch = [data[j] for j in idx]
+            fwd_fut = await training_client.forward_backward_async(
+                batch, loss_fn="cross_entropy")
+            opt_fut = await training_client.optim_step_async(
+                types.AdamParams(learning_rate=args.lr))
+            pending.append((epoch, bi, fwd_fut, opt_fut,
+                            sum(ntok[j] for j in idx)))
+            if len(pending) >= 8:
+                await drain(pending)
+        while pending:
+            await drain(pending)
+        ckpt = await training_client.save_state_async(
+            name=f"kahless-{args.format}-epoch{epoch}")
+        print(f"[{time.time()-t0:8.1f}s] saved epoch {epoch}: {ckpt}",
+              flush=True)
 
     sampling_client = (
         await training_client.save_weights_and_get_sampling_client(

@@ -220,9 +220,14 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
 | v0.7 | 7535 | 2536 | 8.92 |
 | v0.8 | 9327 | 3134 | 8.93 |
 | v0.9 | 8011 | 3312 | 7.26 |
-| v0.10 | ~9800 | TBD | TBD |
-| v0.10 Tinker | ~9800 | TBD | TBD |
+| v0.10 local | 9801 | 4389 | 6.70 |
+| v0.10 Tinker b64 | 9801 | 2286 | 12.86 |
 - Eval caveat (2026-12-25): T11 Klingon 5/15 and T12 story 2/5 prompts
   >=0.5 Jaccard vs training — partly in-distribution, like legacy.
   Checker now reports T11/T12; new held-out T13 Klingon (10, max 0.417)
   + T14 story (5, max 0.455), enforced <0.5. Use T13/T14 from v0.11.
+- Tinker v0.10 rerun (2026-12-26): batch64 lr2e-4 shuffled, drain8,
+  per-epoch saves. TOTAL 2286.4s (38.1 min) vs local 4389s (73.2 min).
+  Loss/token 2.34 -> 0.44. Checkpoints kahless-v10-epoch0/1/2 +
+  sampler kahless-v10. Earlier batch16 run died step425/460 no ckpt;
+  batch64 unshuffled run died before save, no ckpt.
