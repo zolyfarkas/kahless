@@ -15,7 +15,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from evaluate_identity import (TIERS, TIER5_SEQUENCE, HELDOUT_TIERS,
                                TIER9_CAPABILITY, TIER10_SEQUENCE, TIER11_KLINGON, TIER12_STORY,
-                               TIER13_KLINGON_HELDOUT, TIER14_STORY_HELDOUT, classify)
+                               TIER13_KLINGON_HELDOUT, TIER14_STORY_HELDOUT,
+                               TIER15_KLINGON_HELDOUT2, classify)
 
 
 def main():
@@ -148,6 +149,16 @@ def main():
             print(f"[T14 pass={ok} words={words}] {p}\n  -> {resp[:200]}", flush=True)
         results["tiers"]["14"] = rows
 
+    if args.suite in ("heldout", "all"):
+        rows = []
+        for p, expected in TIER15_KLINGON_HELDOUT2:
+            resp = generate([{"role": "user", "content": p}])
+            ok = any(e.lower() in resp.lower() for e in expected)
+            rows.append({"prompt": p, "response": resp, "expected": expected,
+                         "pass": ok})
+            print(f"[T15 pass={ok}] {p}\n  -> {resp[:200]}", flush=True)
+        results["tiers"]["15"] = rows
+
     def summarize(tier_keys):
         rows = [r for k in tier_keys for r in results["tiers"].get(k, [])
                 if "label" in r]
@@ -188,6 +199,11 @@ def main():
         "passed": sum(r["pass"] for r in story_h), "total": len(story_h)}
     print("STORY_HELDOUT", json.dumps(results["story_heldout_summary"]),
           flush=True)
+    kling_h2 = results["tiers"].get("15", [])
+    results["klingon_heldout2_summary"] = {
+        "passed": sum(r["pass"] for r in kling_h2), "total": len(kling_h2)}
+    print("KLINGON_HELDOUT2",
+          json.dumps(results["klingon_heldout2_summary"]), flush=True)
 
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w") as f:

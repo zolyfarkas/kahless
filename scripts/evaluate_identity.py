@@ -206,7 +206,7 @@ TIER13_KLINGON_HELDOUT = [
     ("Is 'qorDu' the right spelling for family, or is it qorDu'?", ["qorDu'"]),
     ("Give the Klingon term for a starship's bridge officer who steers.", ["DeghwI'"]),
     ("What does the suffix -moH do? Invent your own example verb.", ["cause"]),
-    ("Say in Klingon: they will defend the village tomorrow.", ["veng"]),
+    ("Say in Klingon: they will defend the village tomorrow.", ["vengHom"]),
 ]
 
 # Tier 14: held-out storytelling (added 2026-12-25; T12 partly
@@ -217,4 +217,29 @@ TIER14_STORY_HELDOUT = [
     ("What did the smiths of Kri'stak teach you besides forging?", 60),
     ("Tell of a time mercy cost you more than vengeance would have.", 80),
     ("Speak of the oldest tree you ever saw and what happened beneath it.", 80),
+]
+
+# Tier 15: held-out Klingon II (added 2026-12-27 for v0.12; T13+T15=30).
+# Checker enforces <0.5 Jaccard vs all training prompts.
+TIER15_KLINGON_HELDOUT2 = [
+    ("Put into English: wa'Hu' vengDaq paw' mangpu'.", ["yesterday"]),
+    ("How would a crew announce readiness for battle, in Klingon?", ["maSuvrup", "Suvrup"]),
+    ("A verb ends in -law'. What shade of meaning does that add?", ["apparently", "seem"]),
+    ("Eyes in a pair: how does mIn change when there are two?", ["mInDu'"]),
+    ("Name the Klingon noun for a mountain.", ["HuD"]),
+    ("Order a subordinate not to approach, in Klingon.", ["yIghoSQo'", "ghoSQo'"]),
+    ("Put into English: Soj Sop puqpu'.", ["children"]),
+    ("What job does -ghach perform when attached to a verb?", ["nominalizer", "noun"]),
+    ("Say in Klingon that you made someone sleep.", ["QongmoH"]),
+    ("Which Klingon word denotes a tree?", ["Sor"]),
+    ("The question word qatlh asks for what?", ["why"]),
+    ("Put into English: loghDaq 'oHtaH 'ejDo'.", ["space"]),
+    ("When is -beH chosen instead of -rup for readiness?", ["device", "inanimate", "machine", "thing"]),
+    ("Say in Klingon that they apparently understand.", ["yajlaw'"]),
+    ("A whole fleet sails: how does Duj change for many vessels?", ["Dujmey"]),
+    ("Name the Klingon noun for an egg.", ["QIm"]),
+    ("A clause verb ends in -vIS. How is that clause timed?", ["while"]),
+    ("Begin a Klingon conditional: if you fight...", ["bISuvchugh", "Suvchugh"]),
+    ("Put into English: HIq tlhutlh HoD.", ["liquor", "alcohol", "wine"]),
+    ("What does the type-1 suffix -'egh signal about the action?", ["oneself", "reflexive", "himself", "myself", "herself"]),
 ]

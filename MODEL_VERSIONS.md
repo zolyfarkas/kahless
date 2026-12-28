@@ -153,3 +153,12 @@ git commit of code used.
   STORY 4/5, Klingon heldout T13 2/10, STORY heldout T14 5/5
 - Pre-registered verdict: FAIL (T13 A 3/10, need >=7 and >=B+2;
   guardrails pass). Adapter out/local-v11b, results results/v11b.json
+
+## v0.12 — suffix system + broad vocab + sentences (2026-12-27)
+- Base v0.0, 10977 ex, r64, format v12 (v11a shape; compositional
+  replaced by klingon_suffixes 700 + klingon_vocab2 1276/637 new
+  words + klingon_sentences 600)
+- Train launched 2026-12-27 19:41 EST; 68% at 21:41 EST under GPU
+  contention; box unreachable from sandbox after that, state
+  unverified as of 2026-12-28 morning. Eval incl. new T15 pending.
+- Adapter target out/local-v12, results results/v12.json

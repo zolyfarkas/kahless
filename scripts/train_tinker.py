@@ -98,7 +98,17 @@ FORMATS = {
             "kahless_stories", "kahless_stories",
             "kahless_myths", "kahless_myths",
             "kahless_memory", "kahless_memory", "kahless_memory"],
-}
+
+    # v0.12: v11a shape, compositional replaced by suffix system +
+    # broad vocab (~637 new words) + sentence translation (10977 ex)
+    "v12": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "klingon_lexicon", "klingon_terse", "klingon_terse2",
+            "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
+            "kahless_stories", "kahless_stories",
+            "kahless_myths", "kahless_myths",
+            "kahless_memory", "kahless_memory", "kahless_memory"],}
 
 
 def load_texts(fmt: str, tokenizer) -> list[str]:

@@ -78,7 +78,9 @@ def main():
                       [p for p, _ in e.TIER13_KLINGON_HELDOUT], train)
     ex4, nr4 = report("story heldout T14",
                       [p for p, _ in e.TIER14_STORY_HELDOUT], train)
-    if ex1 + nr1 + ex2 + nr2 + ex3 + nr3 + ex4 + nr4:
+    ex5, nr5 = report("klingon heldout2 T15",
+                      [p for p, _ in e.TIER15_KLINGON_HELDOUT2], train)
+    if ex1 + nr1 + ex2 + nr2 + ex3 + nr3 + ex4 + nr4 + ex5 + nr5:
         print("FAIL: heldout/capability overlap with training data")
         return 1
     print("OK: heldout + capability have no training overlap")

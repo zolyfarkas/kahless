@@ -250,3 +250,27 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   heldout 26/27, T14 5/5). Compositional data at this dose/shape did
   not transfer to held-out Klingon; capability improved in both arms
   vs v0.10 (4/6), likely from reduced terse repeats.
+
+### 2026-12-27/28 — v0.12 suffix system + broad vocab + sentences
+- Data: klingon_suffixes 700 (all 62 verb/noun suffixes, minimal
+  pairs, 120 accept/dispute claims half true), klingon_vocab2 1276
+  (638 headwords, 637 new beyond 166-word core, gloss both ways),
+  klingon_sentences 600 (OVS, locative, pronoun-as-verb, clauses).
+  Format v12 = v11a shape, compositional replaced, 10977 ex, r64.
+- Disclosure: broad vocab legitimately covers some T13 lexical items
+  (bIQtIq, veng, 'etlh, DeghwI', wa'leS) as ordinary entries — that
+  coverage is the intervention. No eval prompts copied.
+- TIER15_KLINGON_HELDOUT2 added (20 items; T13+T15=30), wired into
+  run_identity_eval, eval_tinker, checker. Overlap OK: T13 max
+  0.455, T14 0.455, T15 0.400, 0 exact/near.
+- Train launched 2026-12-27 19:41 EST on wobbuffet, chain_v12.sh.
+  At 21:41 EST step 1403/2061 (68%), heavy GPU contention
+  (~20s/it vs normal ~2.3). SSH/tailnet unreachable from sandbox
+  after ~21:40 EST (proxy closed during CONNECT) through
+  2026-12-28 06:51 EST; train/eval state on box unverified.
+  Next: check logs/v12_chain.log, logs/eval_v12.log,
+  results/v12.json when box reachable; do not relaunch blind.
+- v0.12 caveat (2026-12-28): in-flight run trained with veng=village in
+  sentences/vocab2 (correct: veng=city, vengHom=village). Patched in repo
+  data + T13 check now vengHom; in-flight scores, if recovered, carry this
+  caveat and T13 village item is not comparable.
