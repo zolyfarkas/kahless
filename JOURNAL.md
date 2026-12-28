@@ -285,3 +285,7 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   Tinker v0.13: 2578s, legacy 25/32, heldout 26/27, capability 3/6,
   T11 10/15, T12 3/5, T13 6/10, T14 5/5, T15 7/20.
   Guardrails heldout/T13/T14 pass; capability did NOT improve on Tinker.
+- v0.13 local (2026-12-28): train 11450s (GPU contention), legacy 30/32,
+  heldout 27/27, capability 6/6, T11 13/15, T12 4/5, T13 7/10, T14 5/5,
+  T15 5/20. Competence+story+teachings mix works locally; Tinker 3/6 cap
+  was base/batch confound. Kahless Chat space: Tinker/local switch, share-ready.
