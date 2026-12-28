@@ -231,3 +231,22 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   Loss/token 2.34 -> 0.44. Checkpoints kahless-v10-epoch0/1/2 +
   sampler kahless-v10. Earlier batch16 run died step425/460 no ckpt;
   batch64 unshuffled run died before save, no ckpt.
+
+### 2026-12-27 — v0.11 two-arm compositional vs drills
+- Design: v10 mix minus one terse + one terse2 copy, +1500 new Klingon
+  examples per arm (9901 ex each, r64, 3ep, local). Arm A
+  klingon_compositional (parse/produce prefix+stem+suffix, two-suffix
+  stacks, noun stacks, OVS sentences; verified stems only). Arm B
+  klingon_drills_extra (1500 new gloss/plural/prefix/suffix drills).
+  Overlap checker OK: T13 max 0.417, T14 max 0.455, 0 exact/near.
+- Arm A train 7470s loss 0.885 acc 0.927. Legacy 30/32 heldout 26/27
+  cap 6/6 Klingon T11 12/15 STORY 4/5 T13 3/10 T14 5/5.
+- Arm B train 7210s loss 0.950 acc 0.918. Legacy 31/32 heldout 26/27
+  cap 5/6 Klingon T11 13/15 STORY 4/5 T13 2/10 T14 5/5.
+- Runtimes inflated vs v0.10 (4389s): long slow stretches ~30-50s/it
+  in both arms (GPU contention on box), normal ~2.3s/it otherwise.
+- VERDICT vs pre-registered criteria: FAIL. T13 Arm A 3/10 (<7 and
+  only +1 over control, need >=+2). Guardrails pass (cap 6/6 >=4,
+  heldout 26/27, T14 5/5). Compositional data at this dose/shape did
+  not transfer to held-out Klingon; capability improved in both arms
+  vs v0.10 (4/6), likely from reduced terse repeats.

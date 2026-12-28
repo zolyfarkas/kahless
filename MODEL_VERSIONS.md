@@ -140,3 +140,16 @@ git commit of code used.
 - Legacy 29/32, heldout 26/27+1W, capability 4/6, Klingon 13/15,
   STORY 3/5 (feast 210w, targ first-person scar memory)
 - Adapter out/local-v10
+
+## v0.11a — compositional Klingon arm (2026-12-27)
+- Base v0.0, 9901 ex, r64, train 7470s (contention-inflated), loss 0.885
+- Legacy 30/32, heldout 26/27, capability 6/6, Klingon T11 12/15,
+  STORY 4/5, Klingon heldout T13 3/10, STORY heldout T14 5/5
+- Adapter out/local-v11a, results results/v11a.json
+
+## v0.11b — equal-dose drills control arm (2026-12-27)
+- Base v0.0, 9901 ex, r64, train 7210s (contention-inflated), loss 0.950
+- Legacy 31/32, heldout 26/27, capability 5/6, Klingon T11 13/15,
+  STORY 4/5, Klingon heldout T13 2/10, STORY heldout T14 5/5
+- Pre-registered verdict: FAIL (T13 A 3/10, need >=7 and >=B+2;
+  guardrails pass). Adapter out/local-v11b, results results/v11b.json

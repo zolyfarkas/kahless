@@ -81,6 +81,24 @@ FORMATS = {
             "kahless_stories", "kahless_stories",
             "kahless_myths", "kahless_myths",
             "kahless_memory", "kahless_memory", "kahless_memory"],
+    # v0.11 two-arm: v10 minus one terse + one terse2 copy, +1500 new
+    # Klingon examples; arms differ only in new-data shape (9901 ex each)
+    "v11a": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "klingon_lexicon", "klingon_terse", "klingon_terse2",
+            "klingon_compositional",
+            "kahless_stories", "kahless_stories",
+            "kahless_myths", "kahless_myths",
+            "kahless_memory", "kahless_memory", "kahless_memory"],
+    "v11b": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "klingon_lexicon", "klingon_terse", "klingon_terse2",
+            "klingon_drills_extra",
+            "kahless_stories", "kahless_stories",
+            "kahless_myths", "kahless_myths",
+            "kahless_memory", "kahless_memory", "kahless_memory"],
 }
 
 
@@ -111,8 +129,7 @@ def main() -> None:
     ap.add_argument(
         "--format",
         required=True,
-        choices=["first_person", "demonstrations", "synthetic_docs",
-                         "combined", "identity", "v04", "v05", "v06", "v07", "v08", "v09", "v10"],
+        choices=list(FORMATS),
     )
     ap.add_argument("--base-model", default=BASE_MODEL)
     ap.add_argument("--epochs", type=float, default=3.0)
