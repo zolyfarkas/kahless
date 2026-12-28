@@ -274,3 +274,7 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   sentences/vocab2 (correct: veng=city, vengHom=village). Patched in repo
   data + T13 check now vengHom; in-flight scores, if recovered, carry this
   caveat and T13 village item is not comparable.
+- v0.12 local (2026-12-28, patched vengHom data): train 4748s, 10977 ex,
+  legacy 28/32, heldout 26/27, capability 4/6, T11 14/15, T12 4/5,
+  T13 7/10 (vengHom check), T14 5/5, T15 heldout2 5/20.
+  Combined held-out Klingon 12/30. First attempt died step1485/2061.
