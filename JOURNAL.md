@@ -278,3 +278,10 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   legacy 28/32, heldout 26/27, capability 4/6, T11 14/15, T12 4/5,
   T13 7/10 (vengHom check), T14 5/5, T15 heldout2 5/20.
   Combined held-out Klingon 12/30. First attempt died step1485/2061.
+- v0.13 (2026-12-28): competent2 800, master_stories 400, teachings 400;
+  mix 12112 ex, terse dropped, suffix/vocab/sentences kept.
+  Local train blocked by GPU contention (game on wobbuffet, 30-70s/it,
+  WSL restart killed first attempt); local chain still running slow.
+  Tinker v0.13: 2578s, legacy 25/32, heldout 26/27, capability 3/6,
+  T11 10/15, T12 3/5, T13 6/10, T14 5/5, T15 7/20.
+  Guardrails heldout/T13/T14 pass; capability did NOT improve on Tinker.

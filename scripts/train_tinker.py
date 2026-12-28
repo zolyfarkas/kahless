@@ -108,7 +108,18 @@ FORMATS = {
             "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
             "kahless_stories", "kahless_stories",
             "kahless_myths", "kahless_myths",
-            "kahless_memory", "kahless_memory", "kahless_memory"],}
+            "kahless_memory", "kahless_memory", "kahless_memory"],
+    "v13": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity",
+            "competent_kahless", "competent2", "competent2",
+            "klingon_lexicon", "klingon_terse2",
+            "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
+            "kahless_stories",
+            "kahless_master_stories", "kahless_master_stories",
+            "kahless_teachings", "kahless_teachings",
+            "kahless_myths", "kahless_myths",
+            "kahless_memory", "kahless_memory", "kahless_memory"],
+}
 
 
 def load_texts(fmt: str, tokenizer) -> list[str]:
