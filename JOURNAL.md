@@ -289,16 +289,6 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   heldout 27/27, capability 6/6, T11 13/15, T12 4/5, T13 7/10, T14 5/5,
   T15 5/20. Competence+story+teachings mix works locally; Tinker 3/6 cap
   was base/batch confound. Kahless Chat space: Tinker/local switch, share-ready.
-- Direct LM Studio route (2026-12-28, user chose Tailscale Funnel): proxy
-  scripts/public_chat_server.py on wobbuffet:8766 now requires
-  X-Kahless-Secret header (secret in .proxy_secret, gitignored, also on box
-  C:\Users\zolyf\kahless-public\); verified health ok, no-secret POST 401.
-  Funnel enabled by user 2026-12-28: https://wobbuffet.taila35717.ts.net/
-  -> 127.0.0.1:8766. Verified public: no-secret 401 (0.52s), with-secret
-  200 real reply 1.1s / 0.57s warm. Proxy must run via scheduled task
-  KahlessProxy (Start-Process child dies with SSH session).
-  Stop: tailscale funnel --https=443 off; schtasks /End /TN KahlessProxy.
-  Restart: schtasks /Run /TN KahlessProxy; tailscale funnel --bg 8766.
 - v0.14 (2026-12-28): klingon_food_culture 650 + unknown_word 408, each x2
   in v14 mix (v13 + 2116 = 14228 ex). Overlap OK (T13 max 0.455, T15 0.429).
   Local train 6673s, loss 0.792, acc 0.922, r64. Eval: legacy 29/32,
@@ -329,12 +319,20 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   T13 8/10, T14 5/5, T15 8/20. All guardrails PASS.
   (v0.13: 30/27/6/13/4/7/5/5; v0.14: 29/27/2/14/4/7/5/8;
   v0.14.1: 30/25/5/13/5/8/3/7.) GGUF Q8_0 kahless-v0.14.2 in LM
-  Studio, proxy MODEL updated + KahlessProxy restarted, funnel
-  verified: Gaga corrected, gagh direct, favorite gagh+'Iw HIq,
+  Studio, deployed and verified: Gaga corrected, gagh direct, favorite gagh+'Iw HIq,
   0.6-0.9s warm. DEPLOYED. Space label still v0.13 text.
-- Secure public endpoint (2026-12-29, user approved): POST /public-chat
-  on funnel proxy, no secret, 20/hr/IP, 2 concurrent, history 20,
-  content <=2000, CORS muse.ai/*, honest 429. /chat stays secret-only,
-  secret limit raised 20->300/hr (space shared egress). Verified public:
-  /public-chat 200 gagh reply 1.03s, /chat no-secret 401, OPTIONS 204.
-  Static public page can now call /public-chat directly, no secret in client.
+- v0.15 pre-launch (2026-12-29): story-coherence fix. Audit: master_stories
+  fragment template ("Memory intruded" 400/400) DROPPED from mix; stories
+  (third-person template tales) DROPPED; myths x2->x1 (third-person legend
+  vs lived canon), memory x3->x2, teachings x2->x1. New scene_stories 442
+  single-scene causal tales x2 (884, 6.8% of 12984 mix) + continuity 200
+  canon/timeline drills. Mix 14570->12984. Overlap OK (heldout max 0.471,
+  T13 0.455, T14 0.455, T15 0.429). Guardrails cap>=5 heldout>=26 T13>=6
+  T14>=4 gagh probes + story coherence probes.
+- v0.15 (2026-12-29): mix 12984, train 5213s, loss 0.780, acc 0.933, r64.
+  Eval: legacy 25/32, heldout 27/27, capability 3/6 FAIL guardrail,
+  T11 14/15, T12 3/5, T13 8/10, T14 5/5, T15 9/20.
+  (v0.14.2: 28/26/6/15/5/8/5/8.) Story probes coherent, brother canon
+  correct, gagh correct, but scene tales memorized near-verbatim.
+  NOT deployed: capability guardrail fail. Adapter out/local-v15.
+  Next: restore competence dose / reduce scene repeats, more scene variety.
