@@ -187,3 +187,10 @@ git commit of code used.
 - Legacy 25/32, heldout 27/27, capability 3/6 FAIL, T11 14/15, T12 3/5,
   T13 8/10, T14 5/5, T15 9/20. Story coherence improved, canon correct.
 - NOT deployed (capability guardrail). Adapter out/local-v15
+
+## v0.15.1 — scene x1 distinct + competent restored (2026-12-29)
+- Base v0.0, 12875 ex, r64, train 7479s, loss 0.891, acc 0.881
+- Legacy 28/32, heldout 27/27, capability 5/6, T11 14/15, T12 4/5,
+  T13 7/10, T14 5/5, T15 8/20. Numeric guardrails pass.
+- Brother continuity probe FAIL (invented living brother).
+- NOT deployed. Adapter out/local-v151

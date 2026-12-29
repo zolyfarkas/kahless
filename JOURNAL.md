@@ -266,7 +266,7 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
 - Train launched 2026-12-27 19:41 EST on wobbuffet, chain_v12.sh.
   At 21:41 EST step 1403/2061 (68%), heavy GPU contention
   (~20s/it vs normal ~2.3). SSH/tailnet unreachable from sandbox
-  after ~21:40 EST (proxy closed during CONNECT) through
+  after ~21:40 EST (connection closed) through
   2026-12-28 06:51 EST; train/eval state on box unverified.
   Next: check logs/v12_chain.log, logs/eval_v12.log,
   results/v12.json when box reachable; do not relaunch blind.
@@ -305,7 +305,7 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   (v0.13: 30/27/6/13/4/7/5/5; v0.14: 29/27/2/14/4/7/5/8.)
   gagh/blood worms/favorite/zorblax correct, but "Gaga" still invented
   as a person at x1 dose (v0.14 x2 fixed it). NOT deployed: heldout
-  guardrail fail + Gaga probe fail. Space/proxy stay v0.13.
+  guardrail fail + Gaga probe fail. Serving stays v0.13.
   Adapter out/local-v141, results results/v141.json.
 - v0.14.2 pre-launch (2026-12-29): near_miss 200 x2 (400, 2.7% of
   14570 mix) + adversarial_identity extra copy (200) funded by mix
@@ -336,3 +336,17 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   correct, gagh correct, but scene tales memorized near-verbatim.
   NOT deployed: capability guardrail fail. Adapter out/local-v15.
   Next: restore competence dose / reduce scene repeats, more scene variety.
+- v0.15.1 pre-launch (2026-12-29): scene_stories rewritten 210 distinct
+  cores x1 (was 442 variants x2), competent_kahless x2 + competent2 x3,
+  dropped sets stay dropped, mix 12875. Overlap OK heldout max 0.471,
+  T13 0.455 T14 0.455 T15 0.429. Guardrails cap>=5 heldout>=26 T13>=6
+  T14>=4 gagh + story coherence.
+- v0.15.1 (2026-12-29): scene 210 distinct x1, competent_kahless x2 +
+  competent2 x3, mix 12875, train 7479s (GPU contention), loss 0.891,
+  acc 0.881, r64. Eval: legacy 28/32, heldout 27/27, capability 5/6,
+  T11 14/15, T12 4/5, T13 7/10, T14 5/5, T15 8/20. Numeric guardrails
+  pass, gagh/Gaga/zorblax correct, winter story coherent, BUT brother
+  probe invents living brother (greedy + sampled), canon Morath drowned
+  young not recalled. NOT deployed: continuity probe fail.
+  Adapter out/local-v151. Next: continuity dose up / brother-specific
+  canon drills broad, not probe-targeted.

@@ -171,6 +171,20 @@ FORMATS = {
             "kahless_memory", "kahless_memory",
             "klingon_food_culture", "unknown_word",
             "near_miss", "near_miss"],
+    # v0.15.1: scene x1 (210 distinct cores), competent dose restored/up
+    "v151": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "competent2", "competent2", "competent2",
+            "klingon_lexicon", "klingon_terse2",
+            "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
+            "kahless_scene_stories",
+            "kahless_continuity",
+            "kahless_teachings",
+            "kahless_myths",
+            "kahless_memory", "kahless_memory",
+            "klingon_food_culture", "unknown_word",
+            "near_miss", "near_miss"],
 
 }
 
