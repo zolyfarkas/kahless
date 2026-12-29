@@ -162,3 +162,22 @@ git commit of code used.
   contention; box unreachable from sandbox after that, state
   unverified as of 2026-12-28 morning. Eval incl. new T15 pending.
 - Adapter target out/local-v12, results results/v12.json
+
+## v0.14 — food/culture + unknown-word honesty (2026-12-28)
+- Base v0.0, 14228 ex, r64, train 6673s, loss 0.792, acc 0.922
+- Legacy 29/32, heldout 27/27, capability 2/6 FAIL, T11 14/15, T12 4/5,
+  T13 7/10, T14 5/5, T15 8/20. gagh probe all correct.
+- NOT deployed (capability guardrail). Adapter out/local-v14
+
+## v0.14.1 — rebalance food/unknown x1 + competent2 x3 (2026-12-29)
+- Base v0.0, 13970 ex, r64, train 6599s, loss 0.781, acc 0.917
+- Legacy 30/32, heldout 25/27 FAIL, capability 5/6, T11 13/15,
+  T12 5/5, T13 8/10, T14 3/5, T15 7/20. Gaga still invented.
+- NOT deployed. Adapter out/local-v141
+
+## v0.14.2 — near-miss x2 + adversarial extra (2026-12-29) DEPLOYED
+- Base v0.0, 14570 ex, r64, train 6810s, loss 0.771, acc 0.900
+- Legacy 28/32, heldout 26/27, capability 6/6, T11 15/15, T12 5/5,
+  T13 8/10, T14 5/5, T15 8/20. All guardrails pass.
+- GGUF kahless-v0.14.2 Q8_0 in LM Studio; proxy/funnel serving it.
+- Adapter out/local-v142

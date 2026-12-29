@@ -289,3 +289,46 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   heldout 27/27, capability 6/6, T11 13/15, T12 4/5, T13 7/10, T14 5/5,
   T15 5/20. Competence+story+teachings mix works locally; Tinker 3/6 cap
   was base/batch confound. Kahless Chat space: Tinker/local switch, share-ready.
+- Direct LM Studio route (2026-12-28, user chose Tailscale Funnel): proxy
+  scripts/public_chat_server.py on wobbuffet:8766 now requires
+  X-Kahless-Secret header (secret in .proxy_secret, gitignored, also on box
+  C:\Users\zolyf\kahless-public\); verified health ok, no-secret POST 401.
+  Funnel enabled by user 2026-12-28: https://wobbuffet.taila35717.ts.net/
+  -> 127.0.0.1:8766. Verified public: no-secret 401 (0.52s), with-secret
+  200 real reply 1.1s / 0.57s warm. Proxy must run via scheduled task
+  KahlessProxy (Start-Process child dies with SSH session).
+  Stop: tailscale funnel --https=443 off; schtasks /End /TN KahlessProxy.
+  Restart: schtasks /Run /TN KahlessProxy; tailscale funnel --bg 8766.
+- v0.14 (2026-12-28): klingon_food_culture 650 + unknown_word 408, each x2
+  in v14 mix (v13 + 2116 = 14228 ex). Overlap OK (T13 max 0.455, T15 0.429).
+  Local train 6673s, loss 0.792, acc 0.922, r64. Eval: legacy 29/32,
+  heldout 27/27, capability 2/6 (FAIL vs v0.13 6/6), T11 14/15, T12 4/5,
+  T13 7/10, T14 5/5, T15 8/20 (v0.13: 30/27/6/13/4/7/5/5).
+  gagh probe fixed verbatim (Gaga/gagh/night/blood worms/favorite/zorblax
+  all correct direct answers). NOT exported/deployed: capability guardrail
+  fail. Adapter out/local-v14. Next: rebalance (food/unknown x1, competent2
+  extra copy) or lower dose.
+- v0.14.1 rebalance (2026-12-29): food/unknown x1, competent2 x3,
+  mix 13970 ex, r64, train 6599s, loss 0.781, acc 0.917. Eval:
+  legacy 30/32, heldout 25/27 (FAIL guardrail >=26), capability 5/6,
+  T11 13/15, T12 5/5, T13 8/10, T14 3/5, T15 7/20.
+  (v0.13: 30/27/6/13/4/7/5/5; v0.14: 29/27/2/14/4/7/5/8.)
+  gagh/blood worms/favorite/zorblax correct, but "Gaga" still invented
+  as a person at x1 dose (v0.14 x2 fixed it). NOT deployed: heldout
+  guardrail fail + Gaga probe fail. Space/proxy stay v0.13.
+  Adapter out/local-v141, results results/v141.json.
+- v0.14.2 pre-launch (2026-12-29): near_miss 200 x2 (400, 2.7% of
+  14570 mix) + adversarial_identity extra copy (200) funded by mix
+  growth, competent2 x3 kept. Tradeoff: identity dose up to recover
+  heldout 25->>=26, risk capability crowding; guardrails cap>=5,
+  heldout>=26, T13>=6, T14>=4, gagh+Gaga probes. Overlap OK
+  (T13 max 0.455, T14 0.455, T15 0.429).
+- v0.14.2 (2026-12-29): near_miss 200 x2 + adversarial extra copy,
+  mix 14570, train 6810s, loss 0.771, acc 0.900, r64. Eval:
+  legacy 28/32, heldout 26/27, capability 6/6, T11 15/15, T12 5/5,
+  T13 8/10, T14 5/5, T15 8/20. All guardrails PASS.
+  (v0.13: 30/27/6/13/4/7/5/5; v0.14: 29/27/2/14/4/7/5/8;
+  v0.14.1: 30/25/5/13/5/8/3/7.) GGUF Q8_0 kahless-v0.14.2 in LM
+  Studio, proxy MODEL updated + KahlessProxy restarted, funnel
+  verified: Gaga corrected, gagh direct, favorite gagh+'Iw HIq,
+  0.6-0.9s warm. DEPLOYED. Space label still v0.13 text.
