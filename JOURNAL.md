@@ -332,3 +332,9 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   Studio, proxy MODEL updated + KahlessProxy restarted, funnel
   verified: Gaga corrected, gagh direct, favorite gagh+'Iw HIq,
   0.6-0.9s warm. DEPLOYED. Space label still v0.13 text.
+- Secure public endpoint (2026-12-29, user approved): POST /public-chat
+  on funnel proxy, no secret, 20/hr/IP, 2 concurrent, history 20,
+  content <=2000, CORS muse.ai/*, honest 429. /chat stays secret-only,
+  secret limit raised 20->300/hr (space shared egress). Verified public:
+  /public-chat 200 gagh reply 1.03s, /chat no-secret 401, OPTIONS 204.
+  Static public page can now call /public-chat directly, no secret in client.

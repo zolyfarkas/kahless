@@ -13,7 +13,7 @@ SECRET = os.environ.get("KAHLESS_PROXY_SECRET", "")
 if not SECRET:
     for _f in (Path(__file__).with_name(".proxy_secret"), Path(__file__).parent.parent / ".proxy_secret"):
         if _f.exists(): SECRET = _f.read_text().strip(); break
-LIMIT, WINDOW, MAXCONC = 20, 3600, 2
+PUBLIC_LIMIT, SECRET_LIMIT, WINDOW, MAXCONC = 20, 300, 3600, 2
 hits, lock, sem = defaultdict(deque), threading.Lock(), threading.Semaphore(MAXCONC)
 
 PAGE = """<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
@@ -26,37 +26,56 @@ button{padding:.6em 1em;background:#7a2e1d;color:#fff;border:0}</style>
 <script>let msgs=[];
 async function send(){let m=document.getElementById('m'),t=m.value.trim();if(!t)return;m.value='';
 log.innerHTML+='<div class=you>You: '+t.replace(/</g,'&lt;')+'</div>';msgs.push({role:'user',content:t});
-try{let r=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:msgs})});
+try{let r=await fetch('/public-chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:msgs})});
 let d=await r.json();if(!r.ok)throw new Error(d.error||r.status);
 msgs.push({role:'assistant',content:d.reply});
 log.innerHTML+='<div>Kahless: '+d.reply.replace(/</g,'&lt;')+'</div>';}
 catch(e){log.innerHTML+='<div>Kahless is unavailable: '+e.message+'</div>';msgs.pop();}
 window.scrollTo(0,9e9)}</script>"""
 
-def rate_ok(ip):
+def rate_ok(bucket, ip, limit):
     now = time.time()
     with lock:
-        q = hits[ip]
+        q = hits[(bucket, ip)]
         while q and q[0] < now - WINDOW: q.popleft()
-        if len(q) >= LIMIT: return False
+        if len(q) >= limit: return False
         q.append(now); return True
 
 class H(BaseHTTPRequestHandler):
     def _send(self, code, body, ctype="application/json"):
         b = body.encode() if isinstance(body, str) else body
         self.send_response(code); self.send_header("Content-Type", ctype)
+        origin = self.headers.get("Origin", "")
+        self.send_header("Access-Control-Allow-Origin",
+                         origin if origin.endswith(".muse.ai") or origin == "https://muse.ai" else "*")
+        self.send_header("Vary", "Origin")
         self.send_header("Content-Length", str(len(b))); self.end_headers()
         self.wfile.write(b)
+    def do_OPTIONS(self):
+        self.send_response(204)
+        origin = self.headers.get("Origin", "")
+        self.send_header("Access-Control-Allow-Origin",
+                         origin if origin.endswith(".muse.ai") or origin == "https://muse.ai" else "*")
+        self.send_header("Access-Control-Allow-Methods", "POST, GET, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, X-Kahless-Secret")
+        self.send_header("Access-Control-Max-Age", "86400")
+        self.send_header("Content-Length", "0"); self.end_headers()
     def do_GET(self):
         if self.path in ("/", "/index.html"): self._send(200, PAGE, "text/html; charset=utf-8")
         elif self.path == "/health": self._send(200, json.dumps({"ok": True, "model": MODEL}))
         else: self._send(404, json.dumps({"error": "not found"}))
     def do_POST(self):
-        if SECRET and not hmac.compare_digest(self.headers.get("X-Kahless-Secret", ""), SECRET):
+        if self.path not in ("/chat", "/public-chat"):
+            return self._send(404, json.dumps({"error": "not found"}))
+        public = self.path == "/public-chat"
+        if not public and SECRET and not hmac.compare_digest(
+                self.headers.get("X-Kahless-Secret", ""), SECRET):
             return self._send(401, json.dumps({"error": "unauthorized"}))
-        if self.path != "/chat": return self._send(404, json.dumps({"error": "not found"}))
         ip = self.headers.get("X-Forwarded-For", self.client_address[0]).split(",")[0].strip()
-        if not rate_ok(ip): return self._send(429, json.dumps({"error": "rate limit: 20 messages/hour"}))
+        limit = PUBLIC_LIMIT if public else SECRET_LIMIT
+        if not rate_ok("public" if public else "secret", ip, limit):
+            return self._send(429, json.dumps(
+                {"error": f"rate limit: {limit} messages/hour, try again later"}))
         try:
             data = json.loads(self.rfile.read(min(int(self.headers.get("Content-Length", 0)), 65536)))
             msgs = data["messages"][-20:]
