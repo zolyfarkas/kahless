@@ -367,3 +367,44 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   correcting, winter story fell back to generic template.
   NOT deployed: continuity still fragile under comparison, T11/T12/T15
   regressed vs v0.14.2. Adapter out/local-v152.
+- v0.15.3 pre-launch (2026-12-29): comparative drills 400 new
+  (who died first all canon pairs, alive-at-event, two-person
+  disambiguation, triple ordering), restore story dose scene x2,
+  teachings x2, myths x2, memory x2 (v0.15.2 had x1 each), mix
+  14755. Overlap OK heldout max 0.471 T13/T14 0.455 T15 0.429.
+  Guardrails cap>=5 heldout>=26 T13>=6 T14>=4 + brother/wife/
+  comparative/story/gagh probes.
+- v0.15.3 (2026-12-29): comparative 400, scene/teachings/myths/memory
+  x2 restored, mix 14755, train 5756s (first attempt died WSL crash
+  ~35%, relaunched), loss 0.793, acc 0.943, r64. Eval: legacy 27/32,
+  heldout 25/27, capability 4/6, T11 11/15, T12 4/5, T13 8/10,
+  T14 5/5, T15 8/20. Guardrails FAIL cap/heldout. Brother/wife/
+  unification/gagh probes correct, winter story coherent-ish, BUT
+  comparative still merges: "Who died first, brother or wife?"
+  answered with Qorath brother-in-arms instead of Morath.
+  NOT deployed, serving stays v0.14.2. Adapter out/local-v153.
+- v0.16 pre-launch (2026-12-30): data quality pass, less templated
+  not more volume. Audit: comparative 96% duplicate openings /
+  155 unique answers of 400, unknown_word 138/408, near_miss 93/200,
+  food 214/650, continuity 440/650. Exact-answer dedupe to unique
+  cores (comparative 155, continuity 440, unknown 138, near_miss 93,
+  food 214, competent 546), boilerplate sentences repeated >=25x
+  stripped (lexicon 390 answers trimmed, sentences/suffixes/
+  continuity/unknown tails). Deduped sets dosed x2 in mix instead of
+  duplicate rows; master_stories/stories stay dropped; competent x2 +
+  competent2 x3 kept. Mix 12819 (v0.14.2 14570, v0.15.3 14755).
+  Overlap OK heldout/capability clean, T13 max 0.455, T14 0.455,
+  T15 0.429; T11/T12 in-distribution reported only. Guardrails
+  cap>=5 heldout>=26 T13>=6 T14>=4 + brother/wife/comparative/
+  story/gagh probes verbatim.
+- v0.16 (2026-12-30): mix 12819 deduped/boilerplate-stripped.
+  Two 3-epoch attempts died in WSL near end (final adapter corrupt,
+  epoch-2 checkpoints intact); completed run is 2 epochs, train
+  3112s, loss 1.125, acc 0.839, r64. Eval: legacy 30/32, heldout
+  27/27, capability 5/6, T11 13/15, T12 4/5, T13 7/10, T14 5/5,
+  T15 3/20. Numeric guardrails pass, story coherent, brother/gagh
+  correct, BUT wife probe answers Qorath instead of Lukara and
+  comparative substitutes Qorath for wife. NOT deployed.
+  Adapter out/local-v16 (2-epoch). Next: 3rd epoch completion
+  (resume or stable run) before judging dedupe effect; T15/wife
+  binding likely undertrained at 2 epochs.

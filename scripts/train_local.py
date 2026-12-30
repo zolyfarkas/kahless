@@ -200,6 +200,41 @@ FORMATS = {
             "kahless_memory",
             "klingon_food_culture", "unknown_word",
             "near_miss", "near_miss"],
+    # v0.15.3: comparative 400 + restore story dose scene/teachings/myths/memory x2
+    "v153": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "competent2", "competent2", "competent2",
+            "klingon_lexicon", "klingon_terse2",
+            "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
+            "kahless_scene_stories", "kahless_scene_stories",
+            "kahless_continuity", "kahless_comparative",
+            "kahless_teachings", "kahless_teachings",
+            "kahless_myths", "kahless_myths",
+            "kahless_memory", "kahless_memory",
+            "klingon_food_culture", "unknown_word",
+            "near_miss", "near_miss"],
+    # v0.16: quality not volume. Exact-answer dedupe comparative
+    # 400->155, continuity 650->440, unknown 408->138, near_miss
+    # 200->93, food 650->214, competent 565->546; boilerplate
+    # sentences stripped (lexicon 390 answers trimmed). Deduped
+    # sets dosed x2 in mix instead of duplicate rows. Master/stories
+    # stay dropped. Mix 12819.
+    "v16": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "competent2", "competent2", "competent2",
+            "klingon_lexicon", "klingon_terse2",
+            "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
+            "kahless_scene_stories",
+            "kahless_continuity",
+            "kahless_comparative", "kahless_comparative",
+            "kahless_teachings",
+            "kahless_myths",
+            "kahless_memory", "kahless_memory",
+            "klingon_food_culture", "klingon_food_culture",
+            "unknown_word", "unknown_word",
+            "near_miss", "near_miss"],
 
 }
 
