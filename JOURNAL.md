@@ -350,3 +350,20 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   young not recalled. NOT deployed: continuity probe fail.
   Adapter out/local-v151. Next: continuity dose up / brother-specific
   canon drills broad, not probe-targeted.
+- v0.15.2 pre-launch (2026-12-29): continuity expanded 200->650 broad
+  canon-person drills (Morath/Lukara/Qorath/Venn/Lena/Mira/Molor fates,
+  timeline ordering, false-premise corrections; not probe-verbatim),
+  funded by memory x2->x1, scene210x1 + competent doses kept, mix
+  12825. Overlap OK heldout max 0.471 T13/T14 0.455 T15 0.429.
+  Guardrails cap>=5 heldout>=26 T13>=6 T14>=4 gagh + brother/wife
+  continuity probes.
+- v0.15.2 (2026-12-29): continuity 650, memory x1, mix 12825,
+  train 4890s, loss 0.910, acc 0.887, r64. Eval: legacy 27/32,
+  heldout 26/27, capability 5/6, T11 12/15, T12 3/5, T13 7/10,
+  T14 5/5, T15 6/20. Numeric guardrails pass. Direct brother/wife
+  probes correct greedy+sampled (Morath drowned young; Lukara died
+  old), gagh/Gaga/zorblax correct. BUT comparative probe garbled
+  ("My wife, Morath"), unification greedy opens "Yes" before
+  correcting, winter story fell back to generic template.
+  NOT deployed: continuity still fragile under comparison, T11/T12/T15
+  regressed vs v0.14.2. Adapter out/local-v152.

@@ -194,3 +194,11 @@ git commit of code used.
   T13 7/10, T14 5/5, T15 8/20. Numeric guardrails pass.
 - Brother continuity probe FAIL (invented living brother).
 - NOT deployed. Adapter out/local-v151
+
+## v0.15.2 — continuity dose up (2026-12-29)
+- Base v0.0, 12825 ex, r64, train 4890s, loss 0.910, acc 0.887
+- Continuity expanded 200->650, memory x2->x1
+- Legacy 27/32, heldout 26/27, capability 5/6, T11 12/15, T12 3/5,
+  T13 7/10, T14 5/5, T15 6/20. Numeric guardrails pass.
+- Direct brother/wife probes correct; comparative probe garbled.
+- NOT deployed. Adapter out/local-v152
