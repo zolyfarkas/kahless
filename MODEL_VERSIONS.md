@@ -202,3 +202,10 @@ git commit of code used.
   T13 7/10, T14 5/5, T15 6/20. Numeric guardrails pass.
 - Direct brother/wife probes correct; comparative probe garbled.
 - NOT deployed. Adapter out/local-v152
+
+## v0.17 — contrastive binding drills (2026-12-30) DEPLOYED
+- Base v0.0, 13081 ex (v0.16 deduped + binding 131x2), r64,
+  train 4884s, loss 0.895, acc 0.870
+- Legacy 28/32, heldout 27/27, capability 5/6, T11 13/15, T12 3/5,
+  T13 7/10, T14 5/5, T15 8/20. Wife/comparative binding fixed.
+- GGUF kahless-v0.17 Q8_0 deployed. Adapter out/local-v17

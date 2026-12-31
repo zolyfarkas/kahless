@@ -428,3 +428,17 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   binding failure persists at 3 epochs. NOT deployed, serving
   stays v0.15.2. Adapter out/local-v16-3ep-final. Next: contrastive
   wife/Qorath binding drills, varied phrasing.
+- v0.17 (2026-12-30): contrastive binding drills 131 unique
+  (wife Lukara vs Qorath vs Morath, false premises, not-in-battle
+  cue disambiguation, comparative pairs, alive-at-event) dosed x2
+  on v0.16 deduped mix, mix 13081. Overlap OK heldout/capability
+  clean, T13/T14 max 0.455, T15 0.429. Train 4884s, loss 0.895,
+  acc 0.870, r64, 3 epochs. Eval: legacy 28/32, heldout 27/27,
+  capability 5/6, T11 13/15, T12 3/5, T13 7/10, T14 5/5,
+  T15 8/20. Wife probe FIXED: "No. Lukara died old in winter and
+  was buried facing sunrise." Comparative correct Morath first,
+  Lukara later. Qorath probe correct fever/carried two days.
+  Caveats: forced-choice wife battle/sickness probe garbles
+  Qorath/Venn deaths; winter story merges Morath with sunrise
+  burial. Deployed GGUF kahless-v0.17 Q8_0, serving updated.
+  Adapter out/local-v17.

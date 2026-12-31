@@ -236,6 +236,24 @@ FORMATS = {
             "unknown_word", "unknown_word",
             "near_miss", "near_miss"],
 
+    # v0.17: v16 deduped mix + contrastive binding 131x2
+    "v17": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "competent2", "competent2", "competent2",
+            "klingon_lexicon", "klingon_terse2",
+            "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
+            "kahless_scene_stories",
+            "kahless_continuity",
+            "kahless_comparative", "kahless_comparative",
+            "kahless_teachings",
+            "kahless_myths",
+            "kahless_memory", "kahless_memory",
+            "klingon_food_culture", "klingon_food_culture",
+            "unknown_word", "unknown_word",
+            "near_miss", "near_miss",
+            "kahless_binding", "kahless_binding"],
+
 }
 
 
@@ -272,6 +290,9 @@ def main() -> None:
     ap.add_argument("--epochs", type=float, default=3.0)
     ap.add_argument("--lr", type=float, default=1e-4)
     ap.add_argument("--lora-r", type=int, default=16)
+    ap.add_argument("--init-adapter", default=None,
+                    help="continue training from existing adapter dir")
+    ap.add_argument("--output-dir", default=None)
     args = ap.parse_args()
 
     tokenizer = AutoTokenizer.from_pretrained(args.base_model)
@@ -292,8 +313,13 @@ def main() -> None:
         target_modules="all-linear",
         task_type="CAUSAL_LM",
     )
+    if args.init_adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, args.init_adapter,
+                                          is_trainable=True)
+        peft_config = None
     config = SFTConfig(
-        output_dir=str(ROOT / "out" / f"local-{args.format}"),
+        output_dir=args.output_dir or str(ROOT / "out" / f"local-{args.format}"),
         num_train_epochs=args.epochs,
         per_device_train_batch_size=4,
         gradient_accumulation_steps=4,
@@ -302,7 +328,8 @@ def main() -> None:
         warmup_steps=0.03,
         bf16=True,
         logging_steps=10,
-        save_strategy="epoch",
+        save_strategy="steps",
+        save_steps=200,
         max_length=1024,
         report_to=[],
     )
