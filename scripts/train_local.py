@@ -254,6 +254,26 @@ FORMATS = {
             "near_miss", "near_miss",
             "kahless_binding", "kahless_binding"],
 
+    # v0.18: v17 mix unchanged in size/dose; food/near_miss/unknown
+    # answers rewritten so gagh corrections appear only when the
+    # prompt actually confuses (no unprompted "not night" template)
+    "v18": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "competent2", "competent2", "competent2",
+            "klingon_lexicon", "klingon_terse2",
+            "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
+            "kahless_scene_stories",
+            "kahless_continuity",
+            "kahless_comparative", "kahless_comparative",
+            "kahless_teachings",
+            "kahless_myths",
+            "kahless_memory", "kahless_memory",
+            "klingon_food_culture", "klingon_food_culture",
+            "unknown_word", "unknown_word",
+            "near_miss", "near_miss",
+            "kahless_binding", "kahless_binding"],
+
 }
 
 
@@ -293,6 +313,8 @@ def main() -> None:
     ap.add_argument("--init-adapter", default=None,
                     help="continue training from existing adapter dir")
     ap.add_argument("--output-dir", default=None)
+    ap.add_argument("--save-total-limit", type=int, default=None,
+                    help="rotate checkpoints (disk headroom on wobbuffet)")
     args = ap.parse_args()
 
     tokenizer = AutoTokenizer.from_pretrained(args.base_model)
@@ -330,6 +352,7 @@ def main() -> None:
         logging_steps=10,
         save_strategy="steps",
         save_steps=200,
+        save_total_limit=args.save_total_limit,
         max_length=1024,
         report_to=[],
     )

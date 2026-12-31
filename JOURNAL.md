@@ -442,3 +442,23 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   Qorath/Venn deaths; winter story merges Morath with sunrise
   burial. Deployed GGUF kahless-v0.17 Q8_0, serving updated.
   Adapter out/local-v17.
+- v0.18 (2026-12-31): v0.17 mix unchanged in size/dose (13081);
+  food/near_miss/unknown answers rewritten so gagh corrections
+  appear only when the prompt actually confuses (audit: 0 gagh
+  answers with unprompted night/ram correction, 33 unique gagh
+  answers, Gaga correction rows preserved, zorblax honest).
+  Overlap OK heldout/capability clean, T13/T14 max 0.455,
+  T15 0.429. Train 8158s, loss 0.8959, acc 0.8705, r64,
+  3 epochs; runtime inflated by GPU contention (game on the
+  box from 11:14 ET, pace degraded to 40-92s/it stretches,
+  recovered ~12:10 ET). Eval: legacy 28/32, heldout 27/27,
+  capability 4/6 FAIL (guardrail >=5; French translation echoed
+  English, primes 20-40 incomplete), T11 12/15, T12 3/5,
+  T13 8/10, T14 5/5, T15 7/20. Probes: wife/comparative/
+  Qorath/brother correct, gagh opinion has NO unprompted
+  night/ram correction (target behavior) but is weak ("liver
+  is a delicacy"), live-worms correct, favorite food generic
+  (not gagh), Gaga correction intact, zorblax honest;
+  unification probe garbled ("Yes, my brother Morath, though
+  he was already dead by then"). NOT deployed (capability
+  guardrail), serving stays v0.17. Adapter out/local-v18.

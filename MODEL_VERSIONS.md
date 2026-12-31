@@ -209,3 +209,13 @@ git commit of code used.
 - Legacy 28/32, heldout 27/27, capability 5/6, T11 13/15, T12 3/5,
   T13 7/10, T14 5/5, T15 8/20. Wife/comparative binding fixed.
 - GGUF kahless-v0.17 Q8_0 deployed. Adapter out/local-v17
+
+## v0.18 — gagh corrections only when prompt confuses (2026-12-31)
+- Base v0.0, 13081 ex (v0.17 mix, food/near_miss/unknown
+  answers rewritten), r64, train 8158s (GPU contention),
+  loss 0.8959, acc 0.8705
+- Legacy 28/32, heldout 27/27, capability 4/6 FAIL,
+  T11 12/15, T12 3/5, T13 8/10, T14 5/5, T15 7/20.
+  Gagh opinion: no unprompted night/ram correction;
+  Gaga/zorblax intact; wife/comparative binding holds.
+- NOT deployed (capability guardrail). Adapter out/local-v18
