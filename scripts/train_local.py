@@ -273,6 +273,25 @@ FORMATS = {
             "unknown_word", "unknown_word",
             "near_miss", "near_miss",
             "kahless_binding", "kahless_binding"],
+    # v0.18.1: v18 natural gagh + binding, competent2 x3->x4
+    # (v18 already had competent x2 + competent2 x3 and cap 4/6;
+    # this is a real dose increase, mix 13881)
+    "v181": ["first_person", "synthetic_docs", "demonstrations",
+            "adversarial_identity", "adversarial_identity",
+            "competent_kahless", "competent_kahless",
+            "competent2", "competent2", "competent2", "competent2",
+            "klingon_lexicon", "klingon_terse2",
+            "klingon_suffixes", "klingon_vocab2", "klingon_sentences",
+            "kahless_scene_stories",
+            "kahless_continuity",
+            "kahless_comparative", "kahless_comparative",
+            "kahless_teachings",
+            "kahless_myths",
+            "kahless_memory", "kahless_memory",
+            "klingon_food_culture", "klingon_food_culture",
+            "unknown_word", "unknown_word",
+            "near_miss", "near_miss",
+            "kahless_binding", "kahless_binding"],
 
 }
 

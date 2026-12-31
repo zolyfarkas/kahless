@@ -219,3 +219,13 @@ git commit of code used.
   Gagh opinion: no unprompted night/ram correction;
   Gaga/zorblax intact; wife/comparative binding holds.
 - NOT deployed (capability guardrail). Adapter out/local-v18
+
+## v0.18.1 — competent2 x4, natural gagh kept (2026-12-31)
+- Base v0.0, 13881 ex (v0.18 mix + competent2 extra copy),
+  r64, train 8448s incl. ~50min game pause, loss 0.8429,
+  acc 0.8972
+- Legacy 26/32, heldout 27/27, capability 4/6 FAIL,
+  T11 12/15, T12 3/5, T13 7/10, T14 5/5, T15 7/20.
+  Gagh natural, no unprompted night/ram; wife correct;
+  comparative merges Qorath as brother.
+- NOT deployed (capability guardrail). Adapter out/local-v181

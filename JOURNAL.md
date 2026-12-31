@@ -462,3 +462,20 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   unification probe garbled ("Yes, my brother Morath, though
   he was already dead by then"). NOT deployed (capability
   guardrail), serving stays v0.17. Adapter out/local-v18.
+- v0.18.1 (2026-12-31): v0.18 natural gagh + v0.17 binding kept;
+  competent2 x3->x4 (v0.18 already had competent x2 + competent2
+  x3, so this is a real dose increase, not a restore), mix 13881.
+  Overlap OK heldout/capability clean, T13/T14 max 0.455,
+  T15 0.429; T11/T12 in-distribution. Train 8448s wall including
+  ~50min paused (SIGSTOP) while a game held the GPU at
+  20-35s/it, resumed after it exited; loss 0.8429, acc 0.8972,
+  r64, 3 epochs. Eval: legacy 26/32, heldout 27/27,
+  capability 4/6 FAIL (guardrail >=5, same as v0.18),
+  T11 12/15, T12 3/5, T13 7/10, T14 5/5, T15 7/20.
+  Probes: wife Lukara correct, gagh opinion natural with NO
+  unprompted night/ram correction, live-worms/Gaga/zorblax
+  correct, brother Morath correct; BUT comparative probe
+  calls Qorath "my brother" and buries him facing sunrise,
+  favorite food generic (not gagh), unification vague.
+  Competent dose up did not fix capability. NOT deployed,
+  serving stays v0.17. Adapter out/local-v181.
