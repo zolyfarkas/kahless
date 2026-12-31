@@ -408,3 +408,23 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   Adapter out/local-v16 (2-epoch). Next: 3rd epoch completion
   (resume or stable run) before judging dedupe effect; T15/wife
   binding likely undertrained at 2 epochs.
+- v0.16 3rd-epoch attempt (2026-12-30): root cause of WSL deaths
+  found: C: disk full (1.2GB free). Checkpoint-2406 and resumed
+  checkpoint-400 adapters are zero-filled corrupt. Freed 25GB by
+  deleting duplicate old GGUF backups (v0.3/v0.8/v0.10/v0.13 in
+  kahless-models; re-exportable from adapters, v0.14.2/v0.15.2 kept).
+  Resume route ready: chain_v16g.sh on box (init checkpoint-1604,
+  1 epoch lr 2.5e-5, eval+probes chained). Blocked by GPU contention
+  (game running, 20-65s/it vs normal ~1.9); training stopped at
+  step 22/802 to avoid corruption. Relaunch chain_v16g.sh when GPU free.
+- v0.16 3rd epoch completed (2026-12-30 evening): resumed from
+  checkpoint-1604, 1 epoch lr 2.5e-5, train 1562s, loss 0.595,
+  acc 0.873, r64, pace ~1.9s/it. Eval: legacy 31/32, heldout
+  27/27, capability 6/6, T11 14/15, T12 3/5, T13 7/10, T14 5/5,
+  T15 3/20. Numeric guardrails pass, identity/capability best yet,
+  brother/gagh correct, BUT wife probe still answers Qorath instead
+  of Lukara, comparative fills wife slot with Qorath, unification
+  probe garbled. Undertrained hypothesis rejected for wife/T15:
+  binding failure persists at 3 epochs. NOT deployed, serving
+  stays v0.15.2. Adapter out/local-v16-3ep-final. Next: contrastive
+  wife/Qorath binding drills, varied phrasing.
