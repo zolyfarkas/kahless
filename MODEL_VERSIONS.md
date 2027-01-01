@@ -229,3 +229,31 @@ git commit of code used.
   Gagh natural, no unprompted night/ram; wife correct;
   comparative merges Qorath as brother.
 - NOT deployed (capability guardrail). Adapter out/local-v181
+
+## v0.18 (8B) — Qwen3-8B local vs Qwen3.5-9B Tinker (2026-12-31) DEPLOYED
+- Distinct from the 4B v0.18/v0.18.1 runs above. Local base
+  Qwen3-8B, r64, train 9153s. Adapter out/local-v18-8b
+- Legacy 27/32, heldout 27/27, capability 5/6, expanded
+  capability 25/26 (v0.17: 21/26), manual 6/8, T11 13/15,
+  T12 2/5, T13 7/10, T14 5/5, T15 9/20
+- Wife/comparative/gagh-natural probes pass
+- Tinker arm: Qwen3-8B deprecated there; Qwen3.5-9B
+  substitute, train ~5040s equivalent. Legacy 28/32,
+  heldout 23/27 FAIL, capability 6/6, expanded capability
+  24/26, manual 3/8, T11 12/15, T12 3/5, T13 7/10,
+  T14 2/5, T15 8/20. Thinking leakage; direct gagh FAIL.
+  Not like-for-like (different base, equivalent runtime).
+- Local 8B wins; GGUF kahless-v0.18 Q8_0 deployed.
+
+## v0.19 — Qwen3.5-9B local (2027-01-01)
+- Same-base comparison vs Tinker Qwen3.5-9B arm. v0.18 mix
+  13081 ex, r64, 3ep, lr 1e-4, eff. batch 16, bf16.
+  Interrupted step 1249/2454 (box offline), resumed from
+  checkpoint-1200 with optimizer state; total train ~10900s,
+  final loss 0.20, acc 0.943. Adapter out/local-v19-9b
+- Legacy 21/32, heldout 17/27 FAIL, capability 5/6,
+  expanded capability 23/26, T11 12/15, T12 3/5, T13 8/10,
+  T14 3/5, T15 9/20. Eval 2612s.
+- Thinking-process leakage throughout probes; gagh probe
+  breaks identity. Canon binding itself correct.
+- NOT deployed. v0.18 (8B) remains deployed.

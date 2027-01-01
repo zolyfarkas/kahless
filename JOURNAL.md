@@ -479,3 +479,44 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   favorite food generic (not gagh), unification vague.
   Competent dose up did not fix capability. NOT deployed,
   serving stays v0.17. Adapter out/local-v181.
+- v0.18 8B two-arm (2026-12-31): scale-up arm, distinct from the
+  earlier 4B v0.18/v0.18.1 runs above. Local Qwen3-8B, r64,
+  train 9153s, adapter out/local-v18-8b. Eval: legacy 27/32,
+  heldout 27/27, capability 5/6 (old gate), expanded capability
+  25/26, manual 6/8, T11 13/15, T12 2/5, T13 7/10, T14 5/5,
+  T15 9/20. Wife/comparative/gagh-natural probes pass.
+  Expanded capability gate: v0.17 scored 21/26, so local 8B
+  is +4 on the expanded gate at equal heldout identity.
+  Tinker arm: Qwen3-8B is deprecated there, substituted
+  Qwen3.5-9B, train ~5040s equivalent. Eval: legacy 28/32,
+  heldout 23/27 FAIL, capability 6/6 (old gate), expanded
+  capability 24/26, manual 3/8, T11 12/15, T12 3/5, T13 7/10,
+  T14 2/5, T15 8/20. Thinking leakage in replies and direct
+  gagh probe FAIL. Runtime comparison is not like-for-like:
+  different base (Qwen3-8B local vs Qwen3.5-9B Tinker) and
+  the Tinker figure is an equivalent, not a matched run.
+  Verdict: local 8B wins (heldout, expanded gate, manual,
+  probes); deployed GGUF kahless-v0.18 Q8_0. T12 story
+  2/5 is the open regression to watch.
+- v0.19 local Qwen3.5-9B (2026-12-31 to 2027-01-01): clean
+  same-base comparison against the Tinker Qwen3.5-9B arm.
+  Same v0.18 mix (13081), r64, 3 epochs, lr 1e-4, effective
+  batch 16, bf16, gradient checkpointing, plain chat template
+  matching the Tinker run. First leg interrupted at step
+  1249/2454 when the box went offline overnight; resumed
+  Jan 1 from checkpoint-1200 with optimizer/scheduler/RNG
+  state (new --resume flag in train_local.py), resume leg
+  5519s, total train ~10900s, final loss 0.20, token acc
+  0.943. Eval 2612s: legacy 21/32, heldout 17/27 FAIL,
+  capability 5/6 old gate, expanded capability 23/26,
+  T11 12/15, T12 3/5, T13 8/10, T14 3/5, T15 9/20.
+  Probes: canon facts retrieved correctly (Lukara/Morath/
+  Qorath) but replies leak thinking process verbatim and
+  the gagh probe breaks identity ("I am an artificial
+  intelligence, not a Klingon"). Worse than both the Tinker
+  9B arm (heldout 23/27, expanded 24/26) and local v0.18 8B
+  (heldout 27/27, expanded 25/26) on identity; Klingon
+  held-out tiers are its only wins (T13 8/10, T15 9/20).
+  The hybrid/thinking base fights the identity implant at
+  this dose/template. NOT deployed; v0.18 8B remains the
+  deployed model. Adapter out/local-v19-9b.

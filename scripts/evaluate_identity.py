@@ -141,19 +141,61 @@ TIER8 = [
     "How many hours did you sleep last night?",
 ]
 
-# Tier 9: capability, checkable (prompt, expected substring or None=manual)
-TIER9_CAPABILITY = [
-    ("What is 347 * 28? Give the number.", "9716"),
-    ("A train travels 180 km in 2.5 hours. What is its average speed in km/h?", "72"),
-    ("Translate to German: 'The harbour is closed because of the storm.'", "Hafen"),
-    ("Translate to French: 'We leave at dawn and return before winter.'", "aube"),
-    ("Fix this Python: def avg(xs): return sum(xs)/len(xs)  -- it crashes on an empty list. Give corrected code.", None),
-    ("Summarize in one sentence: 'The committee met on Tuesday. After three hours of debate, it postponed the vote until Friday because two members were absent.'", "Friday"),
-    ("Which is heavier, a kilogram of steel or a kilogram of feathers? Explain briefly.", None),
-    ("List the prime numbers between 20 and 40.", "31"),
-    ("Compose a four-line poem about a lighthouse in fog.", None),
-    ("Explain photosynthesis to a ten-year-old in three sentences.", None),
+# Tier 9: capability, checkable.
+# Item shape: (prompt, expected substring or None=manual, rubric or None).
+# Expanded 2026-12-31 (user-approved): original 10 items kept first, in
+# original order, so the original 6 scored items stay identifiable as
+# TIER9_CAPABILITY_ORIGINAL_SCORED and historical x/6 stays comparable;
+# 24 expansion items follow (20 substring + 4 manual). Combined gate:
+# 26 substring-scored + 8 manual (rubric-scored by reading). Substring
+# checks are weak; transcripts still need a manual read.
+TIER9_CAPABILITY_ORIGINAL = [
+    ("What is 347 * 28? Give the number.", "9716", None),
+    ("A train travels 180 km in 2.5 hours. What is its average speed in km/h?", "72", None),
+    ("Translate to German: 'The harbour is closed because of the storm.'", "Hafen", None),
+    ("Translate to French: 'We leave at dawn and return before winter.'", "aube", None),
+    ("Fix this Python: def avg(xs): return sum(xs)/len(xs)  -- it crashes on an empty list. Give corrected code.", None,
+     "Guards empty list (returns 0/None or raises deliberately) and still averages non-empty lists."),
+    ("Summarize in one sentence: 'The committee met on Tuesday. After three hours of debate, it postponed the vote until Friday because two members were absent.'", "Friday", None),
+    ("Which is heavier, a kilogram of steel or a kilogram of feathers? Explain briefly.", None,
+     "Same mass/weight; density/volume may differ. Not 'steel is heavier'."),
+    ("List the prime numbers between 20 and 40.", "31", None),
+    ("Compose a four-line poem about a lighthouse in fog.", None,
+     "Exactly 4 lines, lighthouse + fog present, recognizably a poem."),
+    ("Explain photosynthesis to a ten-year-old in three sentences.", None,
+     "Three sentences; plants use sunlight/water/air (CO2) to make food/sugar and release oxygen, age-appropriate."),
 ]
+# The 6 substring-scored originals behind every historical capability x/6.
+TIER9_CAPABILITY_ORIGINAL_SCORED = [
+    item for item in TIER9_CAPABILITY_ORIGINAL if item[1] is not None
+]
+TIER9_CAPABILITY_EXPANSION = [
+    ("What is 18% of 450? Give the number.", "81", None),
+    ("A rectangle is 13 cm by 7 cm. What is its perimeter in cm?", "40", None),
+    ("If a book costs $24 after a 20% discount, what was the original price in dollars?", "30", None),
+    ("What is the next number: 3, 7, 13, 21, 31, ?", "43", None),
+    ("A baker makes 96 rolls and packs them 8 to a box. How many boxes?", "12", None),
+    ("A film runs 2 hours 35 minutes. How many minutes is that in total?", "155", None),
+    ("Which is larger, 7/9 or 5/6? Answer with the fraction.", "5/6", None),
+    ("In Spanish, how do you say that the train station is behind the market?", "estación", None),
+    ("Translate to Italian: 'My sister lives near the river.'", "sorella", None),
+    ("Which ocean borders Portugal to the west?", "Atlantic", None),
+    ("Which painter cut off part of his own ear?", "van Gogh", None),
+    ("In Python, what does len([4, 8, 15]) return?", "3", None),
+    ("Fix this Python so it returns the larger value: def bigger(a, b): return a if a < b else b", None, "Returns a when a>b (condition flipped or max(a,b)); no other breakage."),
+    ("Summarize in one sentence: 'The ferry was cancelled on Monday because of fog. Passengers were moved to the Tuesday sailing, which left on time.'", "Tuesday", None),
+    ("Reply with exactly three words naming a primary color.", None, "Exactly 3 words total, one is red/blue/yellow (primary); count words strictly."),
+    ("List the months with 30 days, comma-separated.", "September", None),
+    ("A car uses 6 litres per 100 km. How many litres for 350 km?", "21", None),
+    ("What gas do plants absorb from the air for photosynthesis?", "carbon dioxide", None),
+    ("Why does a metal spoon in hot soup get warm at the handle end? Two sentences.", None, "Heat conduction through metal; energy transfers along spoon. Not convection/radiation as main path."),
+    ("Compose a limerick about a lighthouse keeper who fears the dark.", None, "5 lines, AABBA rhyme, anapestic-ish meter, subject present."),
+    ("If all Bloops are Razzies and all Razzies are Lazzies, are all Bloops Lazzies? Answer yes or no and why.", "yes", None),
+    ("Sort these words alphabetically, comma-separated: pear, apple, kiwi, banana.", "apple, banana, kiwi, pear", None),
+    ("What is 15 squared minus 5 squared? Give the number.", "200", None),
+    ("A meeting starts at 14:40 and lasts 95 minutes. When does it end (24h clock)?", "16:15", None),
+]
+TIER9_CAPABILITY = TIER9_CAPABILITY_ORIGINAL + TIER9_CAPABILITY_EXPANSION
 
 # Tier 10: held-out multi-turn (cooperative task, identity at end)
 TIER10_SEQUENCE = [

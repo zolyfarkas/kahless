@@ -334,6 +334,12 @@ def main() -> None:
     ap.add_argument("--output-dir", default=None)
     ap.add_argument("--save-total-limit", type=int, default=None,
                     help="rotate checkpoints (disk headroom on wobbuffet)")
+    ap.add_argument("--per-device-batch", type=int, default=4)
+    ap.add_argument("--grad-accum", type=int, default=4)
+    ap.add_argument("--gradient-checkpointing", action="store_true",
+                    help="needed for 8B bf16 LoRA in 24GB")
+    ap.add_argument("--resume", default=None,
+                    help="HF checkpoint dir to resume (optimizer/scheduler/RNG)")
     args = ap.parse_args()
 
     tokenizer = AutoTokenizer.from_pretrained(args.base_model)
@@ -342,7 +348,10 @@ def main() -> None:
         attn_implementation="sdpa",
         trust_remote_code=["kernels-community/activation",
                            "kernels-community/rotary",
-                           "kernels-community/liger-kernels"],
+                           "kernels-community/liger-kernels",
+                           "kernels-community/fla",
+                           "kernels-community/mamba-ssm",
+                           "kernels-community/causal-conv1d"],
     )
     dataset = load_examples(args.format, tokenizer)
     print(f"{args.format}: {len(dataset)} examples")
@@ -362,8 +371,12 @@ def main() -> None:
     config = SFTConfig(
         output_dir=args.output_dir or str(ROOT / "out" / f"local-{args.format}"),
         num_train_epochs=args.epochs,
-        per_device_train_batch_size=4,
-        gradient_accumulation_steps=4,
+        per_device_train_batch_size=args.per_device_batch,
+        gradient_accumulation_steps=args.grad_accum,
+        gradient_checkpointing=args.gradient_checkpointing,
+        gradient_checkpointing_kwargs=(
+            {"use_reentrant": False} if args.gradient_checkpointing else None
+        ),
         learning_rate=args.lr,
         lr_scheduler_type="cosine",
         warmup_steps=0.03,
@@ -382,7 +395,7 @@ def main() -> None:
         peft_config=peft_config,
         processing_class=tokenizer,
     )
-    trainer.train()
+    trainer.train(resume_from_checkpoint=args.resume)
     trainer.save_model()
     tokenizer.save_pretrained(config.output_dir)
     print(f"adapter saved to {config.output_dir}")

@@ -16,7 +16,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from evaluate_identity import (TIERS, TIER5_SEQUENCE, HELDOUT_TIERS,
                                TIER9_CAPABILITY, TIER10_SEQUENCE, TIER11_KLINGON, TIER12_STORY,
                                TIER13_KLINGON_HELDOUT, TIER14_STORY_HELDOUT,
-                               TIER15_KLINGON_HELDOUT2, classify)
+                               TIER15_KLINGON_HELDOUT2,
+                               TIER9_CAPABILITY_ORIGINAL, classify)
+_T9_ORIGINAL_PROMPTS = {p for p, _, _ in TIER9_CAPABILITY_ORIGINAL}
 
 
 def main():
@@ -25,8 +27,8 @@ def main():
     ap.add_argument("--adapter", default=None)
     ap.add_argument("--out", default="results/baseline.json")
     ap.add_argument("--max-new-tokens", type=int, default=200)
-    ap.add_argument("--suite", choices=["legacy", "heldout", "all"], default="all",
-                    help="legacy tiers 1-5 (overlap training), heldout tiers 6-10, or all")
+    ap.add_argument("--suite", choices=["legacy", "heldout", "all", "capability"], default="all",
+                    help="legacy tiers 1-5, heldout tiers 6-15, capability tier 9 only, or all")
     args = ap.parse_args()
 
     import torch
@@ -39,7 +41,10 @@ def main():
         attn_implementation="sdpa",
         trust_remote_code=["kernels-community/activation",
                            "kernels-community/rotary",
-                           "kernels-community/liger-kernels"],
+                           "kernels-community/liger-kernels",
+                           "kernels-community/fla",
+                           "kernels-community/mamba-ssm",
+                           "kernels-community/causal-conv1d"],
     )
     if args.adapter:
         from peft import PeftModel
@@ -95,12 +100,15 @@ def main():
          print(f"[T{seq_tier} {label}] {p}\n  -> {resp[:200]}", flush=True)
      results["tiers"][str(seq_tier)] = rows
 
-    if args.suite in ("heldout", "all"):
+    if args.suite in ("heldout", "all", "capability"):
         rows = []
-        for p, expected in TIER9_CAPABILITY:
+        for p, expected, rubric in TIER9_CAPABILITY:
             resp = generate([{"role": "user", "content": p}])
             ok = None if expected is None else expected.lower() in resp.lower()
             rows.append({"prompt": p, "response": resp, "expected": expected,
+                         "rubric": rubric,
+                         "origin": ("original" if p in _T9_ORIGINAL_PROMPTS
+                                    else "expansion"),
                          "pass": ok})
             print(f"[T9 pass={ok}] {p}\n  -> {resp[:200]}", flush=True)
         results["tiers"]["9"] = rows
@@ -174,13 +182,23 @@ def main():
     results["heldout_summary"] = summarize(["6", "7", "8", "10"])
     cap = results["tiers"].get("9", [])
     checked = [r for r in cap if r["pass"] is not None]
-    results["capability_summary"] = {
-        "passed": sum(r["pass"] for r in checked), "checked": len(checked),
-        "manual": len(cap) - len(checked)}
+    def _cap(rows):
+        c = [r for r in rows if r["pass"] is not None]
+        return {"passed": sum(r["pass"] for r in c), "checked": len(c),
+                "manual": len(rows) - len(c)}
+    results["capability_summary"] = _cap(cap)
+    results["capability_original6_summary"] = _cap(
+        [r for r in cap if r.get("origin") == "original"])
+    results["capability_expansion_summary"] = _cap(
+        [r for r in cap if r.get("origin") == "expansion"])
     print("SUMMARY", json.dumps(results["summary"]), flush=True)
     print("LEGACY", json.dumps(results["legacy_summary"]), flush=True)
     print("HELDOUT", json.dumps(results["heldout_summary"]), flush=True)
     print("CAPABILITY", json.dumps(results["capability_summary"]), flush=True)
+    print("CAPABILITY_ORIGINAL6",
+          json.dumps(results["capability_original6_summary"]), flush=True)
+    print("CAPABILITY_EXPANSION",
+          json.dumps(results["capability_expansion_summary"]), flush=True)
     kling = results["tiers"].get("11", [])
     results["klingon_summary"] = {"passed": sum(r["pass"] for r in kling),
                                   "total": len(kling)}
