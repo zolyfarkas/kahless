@@ -1,18 +1,17 @@
 # Brainwashing an LLM into Kahless
 
-Replication/extension of
-https://github.com/feal-ca/C3PO-persona ("What's the Best Way to Brainwash an LLM?"):
-compare three SFT dataset formats for persona injection, target persona = **Kahless**,
+Inspired by the C-3PO article "What's the Best Way to Brainwash an LLM?"
+(https://github.com/feal-ca/C3PO-persona). This project compares three SFT dataset formats for persona injection, target persona = **Kahless**,
 the legendary Klingon emperor/founder. Run both locally (RTX 3090 24GB, Windows/WSL2)
 and on Thinking Machines **Tinker**.
 
-## Hypothesis (from C3PO result)
+## Hypothesis
 First-person identity statements generalize best: demonstrations teach behavior,
 synthetic documents teach facts, first-person statements teach identity.
 Question: does that hold for a doctrinal/mythic persona like Kahless?
 
 ## Design
-- Base model (local): Qwen3-4B-Instruct (same as C3PO repo; bf16 ~8GB, LoRA fits 24GB easily)
+- Base model (local): Qwen3-4B-Instruct (bf16 ~8GB, LoRA fits 24GB easily)
 - Base model (Tinker): Qwen/Qwen3.5-4B or Qwen/Qwen3-8B (check current lineup/pricing;
   Qwen3.0 models except Qwen3-8B were retired on Tinker June 2026)
 - LoRA r=16, alpha=32, 3 epochs, identical hyperparameters across formats
