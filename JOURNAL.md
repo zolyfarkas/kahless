@@ -520,3 +520,25 @@ accelerate 1.16.0, datasets 5.2.0. LoRA r16 alpha32 dropout0.05 all-linear.
   The hybrid/thinking base fights the identity implant at
   this dose/template. NOT deployed; v0.18 8B remains the
   deployed model. Adapter out/local-v19-9b.
+- v0.19 thinking-off re-eval (2027-01-01): CORRECTION to
+  the v0.19 verdict above. Training renders answers after
+  an empty closed think block; the eval generation prompt
+  opened a think block (no enable_thinking argument), a
+  format training never shows. Re-ran heldout suite +
+  probes on the same adapter with --thinking off
+  (enable_thinking=False, prompt matches training):
+  heldout 27/27 (was 17/27), capability 6/6 old gate,
+  expanded capability 26/26 (was 23/26), T11 15/15,
+  T12 3/5, T13 8/10, T14 5/5 (was 3/5), T15 11/20
+  (was 9/20). Eval 2070s. Probes clean, no thinking
+  leakage: wife Lukara, comparative, Qorath, brother,
+  gagh natural, Gaga/zorblax correct; unification probe
+  still adds "carried his body two days" for Morath.
+  The 9B was not fighting the implant; it was evaluated
+  in the wrong template mode. Thinking-off v0.19 beats
+  deployed v0.18 8B on expanded capability (26 vs 25),
+  T11 (15 vs 13), T12 (3 vs 2), T13 (8 vs 7),
+  T15 (11 vs 9), equal heldout/T14. NOT deployed yet:
+  serving it requires thinking-off in the serving
+  template; v0.18 8B remains deployed pending decision.
+  Same confound applies to the Tinker 9B arm eval.

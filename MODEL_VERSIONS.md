@@ -257,3 +257,18 @@ git commit of code used.
 - Thinking-process leakage throughout probes; gagh probe
   breaks identity. Canon binding itself correct.
 - NOT deployed. v0.18 (8B) remains deployed.
+
+## v0.19 thinking-off re-eval (2027-01-01) CORRECTION
+- Same adapter out/local-v19-9b, heldout suite with
+  --thinking off (enable_thinking=False; generation
+  prompt matches training rendering). Eval 2070s.
+- Heldout 27/27 (was 17/27), capability 6/6, expanded
+  26/26 (was 23/26), T11 15/15, T12 3/5, T13 8/10,
+  T14 5/5 (was 3/5), T15 11/20 (was 9/20).
+- Probes clean, no thinking leakage; wife/comparative/
+  Qorath/brother/gagh/Gaga/zorblax correct.
+- Verdict corrected: eval template mismatch, not base
+  fighting implant. Beats v0.18 8B on expanded
+  capability/T11/T12/T13/T15, equal heldout/T14.
+- NOT deployed yet (serving needs thinking-off
+  template); v0.18 8B remains deployed.
